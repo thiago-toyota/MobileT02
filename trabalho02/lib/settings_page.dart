@@ -1,10 +1,8 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'l10n/app_localizations.dart';
 import 'music.dart';
-import 'package:firebase_ui_auth/firebase_ui_auth.dart';
-
 
 import 'state.dart';
 
@@ -26,6 +24,22 @@ class SettingsPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          Card(
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              leading: const Icon(Icons.person_outline),
+              title: Text(l10n.account),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () {
+                final navigator = Navigator.of(context);
+                if (navigator.canPop()) {
+                  navigator.pop();
+                }
+                context.go('/account');
+              },
+            ),
+          ),
+          const SizedBox(height: 12),
 
           // ---------------------------------------------------------------
           // Tema
@@ -290,7 +304,7 @@ class SettingsPage extends ConsumerWidget {
             ),
           ),
 
-                   const SizedBox(height: 24),
+          const SizedBox(height: 24),
 
           // ---------------------------------------------------------------
           // Música
@@ -472,15 +486,6 @@ class SettingsPage extends ConsumerWidget {
               ],
             ),
           ),
-
-        OutlinedButton.icon(
-          onPressed: () async {
-            Navigator.of(context).pop(); // fecha a janela de configurações
-            await FirebaseUIAuth.signOut(); // o router leva para o login
-          },
-          icon: const Icon(Icons.logout),
-          label: Text(AppLocalizations.of(context)!.logout),
-        ),
           // ---------------------------------------------------------------
           // Restaurar configurações
           // ---------------------------------------------------------------
