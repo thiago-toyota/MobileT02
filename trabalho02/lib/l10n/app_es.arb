@@ -9,7 +9,7 @@
   "alreadySolvedMessage": "Ya resolviste el número {digits}. ¿Quieres resolverlo de nuevo?",
   "solveAgain": "Resolver de nuevo",
   "chooseAnother": "Elegir otro",
-
+  "account": "Cuenta",
   "language": "Idioma", 
   "logout": "Cerrar sesión",
   "systemLanguage": "Idioma del sistema",

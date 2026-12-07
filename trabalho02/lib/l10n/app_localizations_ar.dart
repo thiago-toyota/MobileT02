@@ -32,6 +32,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chooseAnother => 'اختر رقماً آخر';
 
   @override
+  String get account => 'حساب';
+
+  @override
   String get language => 'اللغة';
 
   @override

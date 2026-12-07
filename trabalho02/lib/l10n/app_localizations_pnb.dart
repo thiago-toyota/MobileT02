@@ -32,6 +32,9 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get chooseAnother => 'کوئی ہور چݨو';
 
   @override
+  String get account => 'اکاؤنٹ';
+
+  @override
   String get language => 'بولی';
 
   @override

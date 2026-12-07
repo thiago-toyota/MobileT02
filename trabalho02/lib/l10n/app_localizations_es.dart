@@ -32,6 +32,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get chooseAnother => 'Elegir otro';
 
   @override
+  String get account => 'Cuenta';
+
+  @override
   String get language => 'Idioma';
 
   @override

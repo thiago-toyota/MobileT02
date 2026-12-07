@@ -33,6 +33,9 @@ class AppLocalizationsId extends AppLocalizations {
   String get chooseAnother => 'Pilih yang lain';
 
   @override
+  String get account => 'Akun';
+
+  @override
   String get language => 'Bahasa';
 
   @override

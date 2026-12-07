@@ -32,6 +32,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get chooseAnother => '选择其他';
 
   @override
+  String get account => '帐户';
+
+  @override
   String get language => '语言';
 
   @override

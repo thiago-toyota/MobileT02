@@ -32,6 +32,9 @@ class AppLocalizationsJv extends AppLocalizations {
   String get chooseAnother => 'Pilih liyane';
 
   @override
+  String get account => 'Akun';
+
+  @override
   String get language => 'Basa';
 
   @override

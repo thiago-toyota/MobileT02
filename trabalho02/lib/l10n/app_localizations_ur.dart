@@ -32,6 +32,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get chooseAnother => 'کوئی اور منتخب کریں';
 
   @override
+  String get account => 'اکاؤنٹ';
+
+  @override
   String get language => 'زبان';
 
   @override

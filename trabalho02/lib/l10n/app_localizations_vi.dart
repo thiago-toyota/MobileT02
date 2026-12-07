@@ -32,6 +32,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chooseAnother => 'Chọn số khác';
 
   @override
+  String get account => 'Tài khoản';
+
+  @override
   String get language => 'Ngôn ngữ';
 
   @override

@@ -32,6 +32,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chooseAnother => 'Başka bir tane seç';
 
   @override
+  String get account => 'Hesap';
+
+  @override
   String get language => 'Dil';
 
   @override

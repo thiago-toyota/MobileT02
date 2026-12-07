@@ -32,6 +32,9 @@ class AppLocalizationsFil extends AppLocalizations {
   String get chooseAnother => 'Pumili ng iba';
 
   @override
+  String get account => 'Kuwenta';
+
+  @override
   String get language => 'Wika';
 
   @override

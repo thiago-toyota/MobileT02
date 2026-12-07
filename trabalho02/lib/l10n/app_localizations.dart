@@ -182,6 +182,12 @@ abstract class AppLocalizations {
   /// **'Escolher outro'**
   String get chooseAnother;
 
+  /// No description provided for @account.
+  ///
+  /// In pt, this message translates to:
+  /// **'Conta'**
+  String get account;
+
   /// No description provided for @language.
   ///
   /// In pt, this message translates to:

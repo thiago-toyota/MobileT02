@@ -32,6 +32,9 @@ class AppLocalizationsMl extends AppLocalizations {
   String get chooseAnother => 'മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക';
 
   @override
+  String get account => 'അക്കൗണ്ട്';
+
+  @override
   String get language => 'ഭാഷ';
 
   @override

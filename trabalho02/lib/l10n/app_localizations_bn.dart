@@ -32,6 +32,9 @@ class AppLocalizationsBn extends AppLocalizations {
   String get chooseAnother => 'অন্যটি বেছে নিন';
 
   @override
+  String get account => 'অ্যাকাউন্ট';
+
+  @override
   String get language => 'ভাষা';
 
   @override

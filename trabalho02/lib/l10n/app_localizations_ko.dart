@@ -32,6 +32,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get chooseAnother => '다른 숫자 선택';
 
   @override
+  String get account => '계정';
+
+  @override
   String get language => '언어';
 
   @override

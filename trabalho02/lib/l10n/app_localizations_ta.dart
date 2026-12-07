@@ -33,6 +33,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get chooseAnother => 'வேறொன்றைத் தேர்ந்தெடுக்கவும்';
 
   @override
+  String get account => 'கணக்கு';
+
+  @override
   String get language => 'மொழி';
 
   @override

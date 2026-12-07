@@ -32,6 +32,9 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chooseAnother => 'दूसरा चुनें';
 
   @override
+  String get account => 'खाता';
+
+  @override
   String get language => 'भाषा';
 
   @override

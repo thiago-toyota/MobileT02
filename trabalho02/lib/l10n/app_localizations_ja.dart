@@ -32,6 +32,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chooseAnother => '別の数字を選ぶ';
 
   @override
+  String get account => 'アカウント';
+
+  @override
   String get language => '言語';
 
   @override
