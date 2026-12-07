@@ -1,0 +1,200 @@
+{
+  "@@locale": "fr",
+
+  "loadingSoup": "Préparation de la soupe...",
+  "loadError": "Impossible de charger vos nombres résolus.",
+  "tryAgain": "Réessayer",
+  "alreadySolvedTitle": "Vous avez déjà résolu ce nombre",
+  "alreadySolvedMessage": "Vous avez déjà résolu le nombre {digits}. Voulez-vous réessayer ?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Résoudre à nouveau",
+  "chooseAnother": "En choisir un autre",
+
+  "language": "Langue",
+  "logout": "Se déconnecter",
+  "systemLanguage": "Langue du système",
+  "music": "Musique",
+  "backgroundMusic": "Musique de fond",
+  "tutorialWelcome": "Bienvenue dans le tutoriel",
+  "tutorialObjective": "Objectif : utiliser les 4 chiffres, toujours dans l'ordre où ils apparaissent, pour former une égalité. Ici, les chiffres sont 2 3 3 3.",
+  "example": "Exemple :",
+  "tutorialEqualityCorrect": "Les deux côtés valent 6, l'égalité est donc correcte.",
+  "tutorialStep1": "• Faites glisser les pâtes de l'assiette vers les espaces entre les chiffres.",
+  "tutorialStep2": "• Placez le = et les opérateurs : 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Pour retirer une pâte de la soupe, faites-la glisser vers l'extérieur.",
+  "tutorialStep4": "• Lorsque vous pensez que c'est bon, appuyez sur Vérifier.",
+  "tutorialStep5": "• Ici, il n'y a ni temps ni points : n'hésitez pas à expérimenter.",
+  "showExampleInSoup": "Voir l'exemple dans la soupe",
+  "understood": "Compris",
+  "chickenBroth": "Bouillon de poulet",
+  "blue": "Bleu",
+  "green": "Vert",
+  "red": "Rouge",
+  "purple": "Violet",
+  "orange": "Orange",
+  "turquoise": "Turquoise",
+  "brown": "Marron",
+  "blueGrey": "Gris bleu",
+  "pink": "Rose",
+  "chooseMode": "Choisir le mode",
+  "educational": "Éducatif",
+  "tutorialStepByStep": "Tutoriel avec un exemple étape par étape",
+  "specific": "Spécifique",
+  "chooseFourDigits": "Vous choisissez les 4 chiffres",
+  "random": "Aléatoire",
+  "gameChoosesFourDigits": "Le jeu tire au sort les 4 chiffres",
+  "close": "Fermer",
+  "settings": "Paramètres",
+  "appearance": "Apparence",
+  "appTheme": "Thème de l'application",
+  "system": "Système",
+  "light": "Clair",
+  "dark": "Sombre",
+  "typography": "Typographie",
+  "fontSize": "Taille de police",
+  "small": "Petit",
+  "medium": "Moyen",
+  "large": "Grand",
+  "fontFamily": "Famille de police",
+  "font": "Police",
+  "preview": "Aperçu",
+  "previewTitle": "La soupe de calculs est prête !",
+  "previewDescription": "Ceci est un aperçu de la police sélectionnée.",
+  "appColors": "Couleurs de l'application",
+  "chooseSeedColor": "Choisissez une couleur de base",
+  "seedColorDescription": "La couleur sélectionnée servira à générer la palette de l'application.",
+  "selectedColor": "Couleur sélectionnée : {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Personnalisée",
+  "disableMusic": "Désactiver la musique",
+  "enableMusic": "Activer la musique",
+  "restoreDefaultSettings": "Restaurer les paramètres par défaut",
+  "appTitle": "Soupe de Calculs",
+  "levelPageTitle": "Choisir le niveau",
+  "levelEasy": "Facile",
+  "levelMedium": "Intermédiaire",
+  "levelAdvanced": "Avancé",
+  "levelHard": "Difficile",
+  "helpTitle": "Comment jouer",
+  "helpObjective": "Objectif : former une égalité en utilisant les 4 chiffres dans l'ordre où ils apparaissent. Exemple : 3 × 2 = 3 + 3.",
+  "helpRule1": "• Faites glisser les pâtes de l'assiette vers la soupe, avant, après ou entre les chiffres.",
+  "helpRule2": "• Pour retirer une pâte, faites-la glisser hors de la soupe.",
+  "helpRule3": "• Vous pouvez utiliser jusqu'à 9 symboles au total, y compris les parenthèses et le signe =.",
+  "helpRule4": "• Deux chiffres côte à côte ne forment pas un nombre plus grand : il faut un opérateur entre eux.",
+  "helpRule5": "• Aux niveaux Facile et Intermédiaire, deux × consécutifs (× ×) valent une puissance.",
+  "helpRule6": "• Hors du niveau Facile, les divisions et les résultats non entiers ne sont pas autorisés.",
+  "helpTimeAndPoints": "Temps et points",
+  "helpTimeRule1": "• Vous avez 30 secondes. Appuyez sur Vérifier pour tester.",
+  "helpTimeRule2": "• Si le temps est écoulé, vous perdez 10 points et le chronomètre redémarre.",
+  "helpTimeRule3": "• Chaque symbole dans la soupe rapporte des points : + − × ÷ plancher et plafond valent 10 ; puissance (× ×) et racines valent 20 ; ! et modulo valent 30. Les parenthèses ne valent rien.",
+  "helpUnderstood": "Compris",
+  "digitsPageTitle": "Choisissez les 4 chiffres",
+  "digitsPageStart": "Commencer",
+  "errorNoEquals": "Le signe = est manquant",
+  "errorManyEquals": "Utilisez un seul signe =",
+  "errorEmptySide": "Les deux côtés du = doivent contenir quelque chose",
+  "errorMissingOperator": "Il manque un opérateur entre deux nombres",
+  "errorBadSyntax": "Expression invalide (vérifiez les opérateurs et les parenthèses)",
+  "errorDivisionByZero": "Division par zéro",
+  "errorNonIntegerDivision": "La division non entière n'est pas autorisée à ce niveau",
+  "errorNotInteger": "Le résultat non entier n'est pas autorisé à ce niveau",
+  "errorBadFactorial": "La factorielle ne s'applique qu'aux entiers non négatifs",
+  "errorUndefined": "Ce calcul n'a pas de résultat valide",
+
+  "skipNumberTitle": "Passer ce nombre ?",
+  "skipNumberMessage": "Vous perdez {points} points et recevez un autre nombre.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Annuler",
+  "skip": "Passer",
+  "timeoutMessage": "Temps écoulé : -{points} points",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Nombre suivant",
+  "ok": "OK",
+  "wellDone": "Bien joué !",
+  "correctEquality": "Vous avez formé une égalité correcte.",
+  "correctTitle": "Bravo !",
+  "correctScoreMessage": "L'égalité est correcte. +{points} points",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Limite de {maxOperators} opérateurs dans la soupe",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Les deux côtés sont différents",
+  "noodlePlate": "Assiette de pâtes : glissez vers la soupe ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Retour à l'accueil",
+  "timeRemaining": "Temps : {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Score : {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Explication",
+  "clear": "Effacer",
+  "verify": "Vérifier",
+  "skipWithPenalty": "Passer (-{points} points)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

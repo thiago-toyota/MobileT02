@@ -1,0 +1,210 @@
+{
+  "@@locale": "ru",
+  
+  "loadingSoup": "Готовим суп...",
+  "loadError": "Не удалось загрузить решённые числа.",
+  "tryAgain": "Попробовать снова",
+  "alreadySolvedTitle": "Вы уже решили это число",
+  "alreadySolvedMessage": "Вы уже решили число {digits}. Хотите решить ещё раз?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Решить снова",
+  "chooseAnother": "Выбрать другое",
+
+  "language": "Язык", 
+  "logout": "Выйти из аккаунта",
+  "systemLanguage": "Язык системы",
+  "music": "Музыка",
+  "backgroundMusic": "Фоновая музыка",
+  "tutorialWelcome": "Добро пожаловать в обучение",
+  "tutorialObjective": "Цель: использовать 4 цифры строго в том порядке, в котором они идут, чтобы составить равенство. Здесь цифры: 2 3 3 3.",
+  "example": "Пример:",
+  "tutorialEqualityCorrect": "Обе стороны равны 6, поэтому равенство верное.",
+  "tutorialStep1": "• Перетащите макарошки с тарелки в промежутки между цифрами.",
+  "tutorialStep2": "• Поставьте = и операторы: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Чтобы убрать макарошку из супа, перетащите её наружу.",
+  "tutorialStep4": "• Когда решите, что всё верно, нажмите Проверить.",
+  "tutorialStep5": "• Здесь нет ни времени, ни очков: смело экспериментируйте.",
+  "showExampleInSoup": "Показать пример в супе",
+  "understood": "Понятно",
+  "chickenBroth": "Куриный бульон",
+  "blue": "Синий",
+  "green": "Зелёный",
+  "red": "Красный",
+  "purple": "Фиолетовый",
+  "orange": "Оранжевый",
+  "turquoise": "Бирюзовый",
+  "brown": "Коричневый",
+  "blueGrey": "Серо-синий",
+  "pink": "Розовый",
+  "chooseMode": "Выберите режим",
+  "educational": "Обучающий",
+  "tutorialStepByStep": "Обучение с пошаговым примером",
+  "specific": "Выбор цифр",
+  "chooseFourDigits": "Вы сами выбираете 4 цифры",
+  "random": "Случайный",
+  "gameChoosesFourDigits": "Игра выбирает 4 цифры",
+  "close": "Закрыть",
+  "settings": "Настройки",
+  "appearance": "Внешний вид",
+  "appTheme": "Тема приложения",
+  "system": "Системная",
+  "light": "Светлая",
+  "dark": "Тёмная",
+  "typography": "Типографика",
+  "fontSize": "Размер шрифта",
+  "small": "Маленький",
+  "medium": "Средний",
+  "large": "Большой",
+  "fontFamily": "Семейство шрифтов",
+  "font": "Шрифт",
+  "preview": "Предпросмотр",
+  "previewTitle": "Математический суп готов!",
+  "previewDescription": "Это пример отображения выбранного шрифта.",
+  "appColors": "Цвета приложения",
+  "chooseSeedColor": "Выберите базовый цвет",
+  "seedColorDescription": "Выбранный цвет будет использован для создания палитры приложения.",
+  "selectedColor": "Выбранный цвет: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Свой",
+  "disableMusic": "Выключить музыку",
+  "enableMusic": "Включить музыку",
+  "restoreDefaultSettings": "Сбросить настройки по умолчанию",
+  "@@locale": "ru",
+  "close": "Закрыть",
+  "chooseMode": "Выберите режим",
+  "educational": "Обучающий",
+  "tutorialStepByStep": "Обучение с пошаговым примером",
+  "specific": "Выбор цифр",
+  "chooseFourDigits": "Вы сами выбираете 4 цифры",
+  "random": "Случайный",
+  "gameChoosesFourDigits": "Игра выбирает 4 цифры",
+  "appTitle": "Математический Суп",
+  "levelPageTitle": "Выберите уровень",
+  "levelEasy": "Лёгкий",
+  "levelMedium": "Средний",
+  "levelAdvanced": "Продвинутый",
+  "levelHard": "Сложный",
+  "helpTitle": "Как играть",
+  "helpObjective": "Цель: составить равенство из 4 цифр в том порядке, в котором они идут. Пример: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Перетащите макарошки с тарелки в суп — до, после или между цифрами.",
+  "helpRule2": "• Чтобы убрать макарошку, перетащите её за пределы супа.",
+  "helpRule3": "• Всего можно использовать до 9 символов, включая скобки и знак =.",
+  "helpRule4": "• Две цифры рядом не образуют многозначное число: между ними нужен оператор.",
+  "helpRule5": "• На уровнях Лёгкий и Средний два × подряд (× ×) работают как степень.",
+  "helpRule6": "• Вне уровня Лёгкий деление и нецелые результаты запрещены.",
+  "helpTimeAndPoints": "Время и очки",
+  "helpTimeRule1": "• У вас 30 секунд. Нажмите Проверить, чтобы проверить решение.",
+  "helpTimeRule2": "• Если время выйдет, вы потеряете 10 очков и таймер запустится заново.",
+  "helpTimeRule3": "• Каждый символ в супе даёт очки: + − × ÷, пол и потолок дают 10; степень (× ×), корни дают 20; ! и остаток от деления дают 30. Скобки очков не дают.",
+  "helpUnderstood": "Понятно",
+  "digitsPageTitle": "Выберите 4 цифры",
+  "digitsPageStart": "Начать",
+  "errorNoEquals": "Нет знака =",
+  "errorManyEquals": "Используйте только один знак =",
+  "errorEmptySide": "Обе части равенства = должны содержать выражение",
+  "errorMissingOperator": "Между двумя числами пропущен оператор",
+  "errorBadSyntax": "Некорректное выражение (проверьте операторы и скобки)",
+  "errorDivisionByZero": "Деление на ноль",
+  "errorNonIntegerDivision": "Нецелое деление запрещено на этом уровне",
+  "errorNotInteger": "Нецелый результат запрещён на этом уровне",
+  "errorBadFactorial": "Факториал определён только для неотрицательных целых чисел",
+  "errorUndefined": "У этого выражения нет допустимого значения",
+
+  "skipNumberTitle": "Пропустить это число?",
+  "skipNumberMessage": "Вы потеряете {points} очков и получите другое число.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Отмена",
+  "skip": "Пропустить",
+  "timeoutMessage": "Время вышло: -{points} очков",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Следующее число",
+  "ok": "ОК",
+  "wellDone": "Отлично!",
+  "correctEquality": "Вы составили верное равенство.",
+  "correctTitle": "Верно!",
+  "correctScoreMessage": "Равенство верное. +{points} очков",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Лимит операторов в супе: {maxOperators}",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Обе части не равны друг другу",
+  "noodlePlate": "Тарелка с макарошками: перетащите в суп ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "На главную",
+  "educational": "Обучающий",
+  "timeRemaining": "Время: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Очки: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Объяснение",
+  "clear": "Очистить",
+  "verify": "Проверить",
+  "skipWithPenalty": "Пропустить (-{points} очков)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

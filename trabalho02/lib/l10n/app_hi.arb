@@ -1,0 +1,210 @@
+{
+  "@@locale": "hi",
+  
+  "loadingSoup": "सूप तैयार किया जा रहा है...",
+  "loadError": "आपके हल किए गए अंक लोड नहीं हो सके।",
+  "tryAgain": "फिर से प्रयास करें",
+  "alreadySolvedTitle": "आप इस अंक को पहले ही हल कर चुके हैं",
+  "alreadySolvedMessage": "आप {digits} अंक पहले ही हल कर चुके हैं। क्या आप इसे फिर से हल करना चाहते हैं?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "फिर से हल करें",
+  "chooseAnother": "दूसरा चुनें",
+
+  "language": "भाषा", 
+  "logout": "लॉग आउट करें",
+  "systemLanguage": "सिस्टम की भाषा",
+  "music": "संगीत",
+  "backgroundMusic": "बैकग्राउंड संगीत",
+  "tutorialWelcome": "ट्यूटोरियल में आपका स्वागत है",
+  "tutorialObjective": "उद्देश्य: दिए गए क्रम में ही इन 4 अंकों का उपयोग करके एक समानता (इक्वालिटी) बनाना। यहाँ अंक 2 3 3 3 हैं।",
+  "example": "उदाहरण:",
+  "tutorialEqualityCorrect": "दोनों तरफ़ का मान 6 है, इसलिए समानता सही है।",
+  "tutorialStep1": "• प्लेट से नूडल्स खींचकर अंकों के बीच की खाली जगहों में रखें।",
+  "tutorialStep2": "• = और ऑपरेटर रखें: 2 ? 3 ? 3 ? 3।",
+  "tutorialStep3": "• सूप से नूडल हटाने के लिए उसे बाहर खींचें।",
+  "tutorialStep4": "• जब लगे कि सही है, तो जाँचें पर टैप करें।",
+  "tutorialStep5": "• यहाँ कोई समय या अंक नहीं हैं: बेझिझक आज़माएँ।",
+  "showExampleInSoup": "सूप में उदाहरण दिखाएँ",
+  "understood": "समझ गया",
+  "chickenBroth": "चिकन ब्रॉथ",
+  "blue": "नीला",
+  "green": "हरा",
+  "red": "लाल",
+  "purple": "बैंगनी",
+  "orange": "नारंगी",
+  "turquoise": "फ़िरोज़ा",
+  "brown": "भूरा",
+  "blueGrey": "नीला-स्लेटी",
+  "pink": "गुलाबी",
+  "chooseMode": "मोड चुनें",
+  "educational": "शैक्षणिक",
+  "tutorialStepByStep": "चरण-दर-चरण उदाहरण के साथ ट्यूटोरियल",
+  "specific": "निर्दिष्ट",
+  "chooseFourDigits": "आप 4 अंक चुनेंगे",
+  "random": "रैंडम",
+  "gameChoosesFourDigits": "गेम 4 अंक चुनेगा",
+  "close": "बंद करें",
+  "settings": "सेटिंग्स",
+  "appearance": "दिखावट",
+  "appTheme": "ऐप थीम",
+  "system": "सिस्टम",
+  "light": "हल्का",
+  "dark": "गहरा",
+  "typography": "टाइपोग्राफ़ी",
+  "fontSize": "फ़ॉन्ट आकार",
+  "small": "छोटा",
+  "medium": "मध्यम",
+  "large": "बड़ा",
+  "fontFamily": "फ़ॉन्ट फ़ैमिली",
+  "font": "फ़ॉन्ट",
+  "preview": "पूर्वावलोकन",
+  "previewTitle": "गणित का सूप तैयार है!",
+  "previewDescription": "यह चुने गए फ़ॉन्ट का एक नमूना प्रदर्शन है।",
+  "appColors": "ऐप के रंग",
+  "chooseSeedColor": "आधार रंग चुनें",
+  "seedColorDescription": "चुने गए रंग का उपयोग ऐप का कलर पैलेट बनाने के लिए किया जाएगा।",
+  "selectedColor": "चुना गया रंग: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "कस्टम",
+  "disableMusic": "संगीत बंद करें",
+  "enableMusic": "संगीत चालू करें",
+  "restoreDefaultSettings": "डिफ़ॉल्ट सेटिंग्स पुनर्स्थापित करें",
+  "@@locale": "hi",
+  "close": "बंद करें",
+  "chooseMode": "मोड चुनें",
+  "educational": "शैक्षणिक",
+  "tutorialStepByStep": "चरण-दर-चरण उदाहरण के साथ ट्यूटोरियल",
+  "specific": "निर्दिष्ट",
+  "chooseFourDigits": "आप 4 अंक चुनेंगे",
+  "random": "रैंडम",
+  "gameChoosesFourDigits": "गेम 4 अंक चुनेगा",
+  "appTitle": "गणित का सूप",
+  "levelPageTitle": "स्तर चुनें",
+  "levelEasy": "आसान",
+  "levelMedium": "मध्यम",
+  "levelAdvanced": "उन्नत",
+  "levelHard": "कठिन",
+  "helpTitle": "कैसे खेलें",
+  "helpObjective": "उद्देश्य: जिस क्रम में वे आते हैं उसी क्रम में 4 अंकों का उपयोग करके समानता बनाना। उदाहरण: 3 × 2 = 3 + 3।",
+  "helpRule1": "• प्लेट से नूडल्स खींचकर सूप में डालें — अंकों से पहले, बाद में या बीच में।",
+  "helpRule2": "• नूडल हटाने के लिए उसे सूप के बाहर खींचें।",
+  "helpRule3": "• कोष्ठक और = चिह्न सहित कुल मिलाकर अधिकतम 9 प्रतीक उपयोग किए जा सकते हैं।",
+  "helpRule4": "• साथ-साथ रखे दो अंक बड़ी संख्या नहीं बनाते: उनके बीच एक ऑपरेटर ज़रूरी है।",
+  "helpRule5": "• आसान और मध्यम स्तरों में लगातार दो × (× ×) घात (पावर) माने जाते हैं।",
+  "helpRule6": "• आसान स्तर के बाहर भाग और अपूर्णांक (नॉन-इंटीजर) परिणाम मान्य नहीं हैं।",
+  "helpTimeAndPoints": "समय और अंक",
+  "helpTimeRule1": "• आपके पास 30 सेकंड हैं। जाँचने के लिए जाँचें पर टैप करें।",
+  "helpTimeRule2": "• समय समाप्त होने पर आप 10 अंक खो देंगे और टाइमर फिर से शुरू होगा।",
+  "helpTimeRule3": "• सूप में हर प्रतीक के अंक हैं: + − × ÷, फ़्लोर और सीलिंग के 10 अंक; घात (× ×), वर्गमूल/मूल के 20 अंक; ! और मॉड्यूलो के 30 अंक। कोष्ठकों के कोई अंक नहीं हैं।",
+  "helpUnderstood": "समझ गया",
+  "digitsPageTitle": "4 अंक चुनें",
+  "digitsPageStart": "शुरू करें",
+  "errorNoEquals": "= चिह्न नहीं है",
+  "errorManyEquals": "केवल एक = चिह्न का उपयोग करें",
+  "errorEmptySide": "= के दोनों तरफ़ कुछ होना चाहिए",
+  "errorMissingOperator": "दो संख्याओं के बीच एक ऑपरेटर गायब है",
+  "errorBadSyntax": "अमान्य व्यंजक (ऑपरेटर और कोष्ठक जाँचें)",
+  "errorDivisionByZero": "शून्य से भाग नहीं दिया जा सकता",
+  "errorNonIntegerDivision": "इस स्तर पर अपूर्णांक भाग की अनुमति नहीं है",
+  "errorNotInteger": "इस स्तर पर अपूर्णांक परिणाम की अनुमति नहीं है",
+  "errorBadFactorial": "फ़ैक्टोरियल केवल ऋणात्मक न होने वाले पूर्णांकों के लिए मान्य है",
+  "errorUndefined": "इस गणना का कोई मान्य परिणाम नहीं है",
+
+  "skipNumberTitle": "इस अंक को छोड़ें?",
+  "skipNumberMessage": "आप {points} अंक खो देंगे और आपको दूसरा अंक मिलेगा।",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "रद्द करें",
+  "skip": "छोड़ें",
+  "timeoutMessage": "समय समाप्त: -{points} अंक",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "अगला अंक",
+  "ok": "ठीक है",
+  "wellDone": "बहुत बढ़िया!",
+  "correctEquality": "आपने एक सही समानता बनाई है।",
+  "correctTitle": "सही!",
+  "correctScoreMessage": "समानता सही है। +{points} अंक",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "सूप में अधिकतम {maxOperators} ऑपरेटर की सीमा",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "दोनों तरफ़ अलग हैं",
+  "noodlePlate": "नूडल्स की प्लेट: सूप में खींचें ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "शुरुआत पर लौटें",
+  "educational": "शैक्षणिक",
+  "timeRemaining": "समय: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "स्कोर: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "व्याख्या",
+  "clear": "साफ़ करें",
+  "verify": "जाँचें",
+  "skipWithPenalty": "छोड़ें (-{points} अंक)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

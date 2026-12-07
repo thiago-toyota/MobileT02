@@ -1,0 +1,210 @@
+{
+  "@@locale": "zh",
+  
+  "loadingSoup": "正在准备算式汤...",
+  "loadError": "无法加载你已解出的数字。",
+  "tryAgain": "重试",
+  "alreadySolvedTitle": "你已经解出过这个数字",
+  "alreadySolvedMessage": "你已经解出过数字 {digits}。要再解一次吗？",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "再解一次",
+  "chooseAnother": "选择其他",
+
+  "language": "语言", 
+  "logout": "退出登录",
+  "systemLanguage": "系统语言",
+  "music": "音乐",
+  "backgroundMusic": "背景音乐",
+  "tutorialWelcome": "欢迎来到新手引导",
+  "tutorialObjective": "目标：按顺序使用这 4 个数字组成一个等式。这里的数字是 2 3 3 3。",
+  "example": "示例：",
+  "tutorialEqualityCorrect": "等式两边都等于 6，所以等式成立。",
+  "tutorialStep1": "• 将面条从盘子拖到数字之间的空隙中。",
+  "tutorialStep2": "• 放入 = 号和运算符：2 ? 3 ? 3 ? 3。",
+  "tutorialStep3": "• 要把面条移出汤碗，将其拖到外面即可。",
+  "tutorialStep4": "• 觉得正确后，点击“验证”。",
+  "tutorialStep5": "• 这里没有计时也没有分数：请随意尝试。",
+  "showExampleInSoup": "在汤碗中查看示例",
+  "understood": "知道了",
+  "chickenBroth": "鸡汤",
+  "blue": "蓝色",
+  "green": "绿色",
+  "red": "红色",
+  "purple": "紫色",
+  "orange": "橙色",
+  "turquoise": "绿松石色",
+  "brown": "棕色",
+  "blueGrey": "蓝灰色",
+  "pink": "粉色",
+  "chooseMode": "选择模式",
+  "educational": "教学模式",
+  "tutorialStepByStep": "分步示例新手引导",
+  "specific": "指定数字",
+  "chooseFourDigits": "由你选择 4 个数字",
+  "random": "随机",
+  "gameChoosesFourDigits": "由游戏随机生成 4 个数字",
+  "close": "关闭",
+  "settings": "设置",
+  "appearance": "外观",
+  "appTheme": "应用主题",
+  "system": "跟随系统",
+  "light": "浅色",
+  "dark": "深色",
+  "typography": "字体排印",
+  "fontSize": "字号",
+  "small": "小",
+  "medium": "中",
+  "large": "大",
+  "fontFamily": "字体族",
+  "font": "字体",
+  "preview": "预览",
+  "previewTitle": "算式汤准备好啦！",
+  "previewDescription": "这是所选字体的显示效果示例。",
+  "appColors": "应用配色",
+  "chooseSeedColor": "选择主色调",
+  "seedColorDescription": "所选颜色将用于生成应用的调色板。",
+  "selectedColor": "已选颜色：{color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "自定义",
+  "disableMusic": "关闭音乐",
+  "enableMusic": "开启音乐",
+  "restoreDefaultSettings": "恢复默认设置",
+  "@@locale": "zh",
+  "close": "关闭",
+  "chooseMode": "选择模式",
+  "educational": "教学模式",
+  "tutorialStepByStep": "分步示例新手引导",
+  "specific": "指定数字",
+  "chooseFourDigits": "由你选择 4 个数字",
+  "random": "随机",
+  "gameChoosesFourDigits": "由游戏随机生成 4 个数字",
+  "appTitle": "算式汤",
+  "levelPageTitle": "选择难度",
+  "levelEasy": "简单",
+  "levelMedium": "中等",
+  "levelAdvanced": "进阶",
+  "levelHard": "困难",
+  "helpTitle": "玩法说明",
+  "helpObjective": "目标：按顺序使用这 4 个数字组成一个等式。示例：3 × 2 = 3 + 3。",
+  "helpRule1": "• 将面条从盘子拖入汤碗，可放在数字前、后或中间。",
+  "helpRule2": "• 要移除面条，将其拖出汤碗即可。",
+  "helpRule3": "• 最多可使用 9 个符号（含括号和 = 号）。",
+  "helpRule4": "• 相邻的两个数字不会组成更大的数：中间必须有运算符。",
+  "helpRule5": "• 在“简单”和“中等”难度下，连续两个 ×（× ×）表示乘方。",
+  "helpRule6": "• 除“简单”难度外，不允许除法和非整数结果。",
+  "helpTimeAndPoints": "时间与得分",
+  "helpTimeRule1": "• 你有 30 秒时间。点击“验证”进行测试。",
+  "helpTimeRule2": "• 时间耗尽将扣除 10 分并重新计时。",
+  "helpTimeRule3": "• 汤碗中的每个符号都有分值：+ − × ÷、向下取整和向上取整各得 10 分；乘方（× ×）、开方各得 20 分；! 和取模各得 30 分。括号不得分。",
+  "helpUnderstood": "知道了",
+  "digitsPageTitle": "选择 4 个数字",
+  "digitsPageStart": "开始",
+  "errorNoEquals": "缺少 = 号",
+  "errorManyEquals": "只能使用一个 = 号",
+  "errorEmptySide": "= 号两侧都必须有内容",
+  "errorMissingOperator": "两个数字之间缺少运算符",
+  "errorBadSyntax": "表达式无效（请检查运算符和括号）",
+  "errorDivisionByZero": "不能除以零",
+  "errorNonIntegerDivision": "此难度不允许非整数除法",
+  "errorNotInteger": "此难度不允许非整数结果",
+  "errorBadFactorial": "阶乘仅适用于非负整数",
+  "errorUndefined": "该算式没有有效结果",
+
+  "skipNumberTitle": "跳过这个数字吗？",
+  "skipNumberMessage": "你将扣除 {points} 分并获得下一个数字。",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "取消",
+  "skip": "跳过",
+  "timeoutMessage": "时间到：-{points} 分",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "下一个数字",
+  "ok": "确定",
+  "wellDone": "做得好！",
+  "correctEquality": "你组成了一个正确的等式。",
+  "correctTitle": "答对了！",
+  "correctScoreMessage": "等式正确。+{points} 分",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "汤碗中最多允许 {maxOperators} 个运算符",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "等式两边不相等",
+  "noodlePlate": "面条盘：拖入汤碗（{usedCount}/{maxOperators}）",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "返回首页",
+  "educational": "教学模式",
+  "timeRemaining": "时间：{seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "得分：{points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "解析",
+  "clear": "清除",
+  "verify": "验证",
+  "skipWithPenalty": "跳过（-{points} 分）",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

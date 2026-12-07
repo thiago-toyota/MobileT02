@@ -1,0 +1,200 @@
+{
+  "@@locale": "tr",
+
+  "loadingSoup": "Çorba hazırlanıyor...",
+  "loadError": "Çözdüğünüz sayılar yüklenemedi.",
+  "tryAgain": "Tekrar dene",
+  "alreadySolvedTitle": "Bu sayıyı zaten çözdünüz",
+  "alreadySolvedMessage": "{digits} sayısını zaten çözdünüz. Tekrar çözmek ister misiniz?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Tekrar çöz",
+  "chooseAnother": "Başka bir tane seç",
+
+  "language": "Dil",
+  "logout": "Çıkış Yap",
+  "systemLanguage": "Sistem dili",
+  "music": "Müzik",
+  "backgroundMusic": "Arka plan müziği",
+  "tutorialWelcome": "Öğreticiye hoş geldiniz",
+  "tutorialObjective": "Amaç: bir eşitlik oluşturmak için 4 rakamı göründükleri sırayla kullanın. Burada rakamlar 2 3 3 3.",
+  "example": "Örnek:",
+  "tutorialEqualityCorrect": "İki taraf da 6 ediyor, bu yüzden eşitlik doğru.",
+  "tutorialStep1": "• Erişteleri tabaktan rakamların arasındaki boşluklara sürükleyin.",
+  "tutorialStep2": "• = işaretini ve operatörleri yerleştirin: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Çorbadan bir erişte çıkarmak için onu dışarı sürükleyin.",
+  "tutorialStep4": "• Doğru olduğunu düşündüğünüzde Doğrula seçeneğine dokunun.",
+  "tutorialStep5": "• Burada süre veya puan yoktur: dilediğiniz gibi deneyin.",
+  "showExampleInSoup": "Örneği çorbada göster",
+  "understood": "Anladım",
+  "chickenBroth": "Tavuk suyu",
+  "blue": "Mavi",
+  "green": "Yeşil",
+  "red": "Kırmızı",
+  "purple": "Mor",
+  "orange": "Turuncu",
+  "turquoise": "Turkuaz",
+  "brown": "Kahverengi",
+  "blueGrey": "Mavi gri",
+  "pink": "Pembe",
+  "chooseMode": "Modu seçin",
+  "educational": "Eğitici",
+  "tutorialStepByStep": "Adım adım örnekli öğretici",
+  "specific": "Belirli",
+  "chooseFourDigits": "4 rakamı siz seçersiniz",
+  "random": "Rastgele",
+  "gameChoosesFourDigits": "Oyun 4 rakamı seçer",
+  "close": "Kapat",
+  "settings": "Ayarlar",
+  "appearance": "Görünüm",
+  "appTheme": "Uygulama teması",
+  "system": "Sistem",
+  "light": "Açık",
+  "dark": "Koyu",
+  "typography": "Tipografi",
+  "fontSize": "Yazı tipi boyutu",
+  "small": "Küçük",
+  "medium": "Orta",
+  "large": "Büyük",
+  "fontFamily": "Yazı tipi ailesi",
+  "font": "Yazı tipi",
+  "preview": "Önizleme",
+  "previewTitle": "İşlem çorbası hazır!",
+  "previewDescription": "Bu, seçilen tipografinin bir önizlemesidir.",
+  "appColors": "Uygulama renkleri",
+  "chooseSeedColor": "Bir ana renk seçin",
+  "seedColorDescription": "Seçilen renk uygulama paletini oluşturmak için kullanılacaktır.",
+  "selectedColor": "Seçilen renk: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Özel",
+  "disableMusic": "Müziği kapat",
+  "enableMusic": "Müziği aç",
+  "restoreDefaultSettings": "Varsayılan ayarları geri yükle",
+  "appTitle": "İşlem Çorbası",
+  "levelPageTitle": "Seviyeyi seçin",
+  "levelEasy": "Kolay",
+  "levelMedium": "Orta",
+  "levelAdvanced": "İleri",
+  "levelHard": "Zor",
+  "helpTitle": "Nasıl oynanır",
+  "helpObjective": "Amaç: 4 rakamı göründükleri sırayla kullanarak bir eşitlik oluşturun. Örnek: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Erişteleri tabaktan çorbaya; rakamların önüne, arkasına veya arasına sürükleyin.",
+  "helpRule2": "• Bir erişteyi çıkarmak için çorbanın dışına sürükleyin.",
+  "helpRule3": "• Parantezler ve = işareti dahil toplam en fazla 9 sembol kullanabilirsiniz.",
+  "helpRule4": "• Yan yana iki rakam daha büyük bir sayı oluşturmaz: aralarında bir operatör olmalıdır.",
+  "helpRule5": "• Kolay ve Orta seviyelerde, art arda iki × işareti (× ×) üs alma anlamına gelir.",
+  "helpRule6": "• Kolay seviye dışında bölmeye ve tam sayı olmayan sonuçlara izin verilmez.",
+  "helpTimeAndPoints": "Süre ve puanlar",
+  "helpTimeRule1": "• 30 saniyeniz var. Test etmek için Doğrula seçeneğine dokunun.",
+  "helpTimeRule2": "• Süre dolarsa 10 puan kaybedersiniz ve sayaç yeniden başlar.",
+  "helpTimeRule3": "• Çorbadaki her sembol puan kazandırır: + − × ÷, taban ve tavan 10 puan; üs (× ×), kökler 20 puan; ! ve modülo 30 puan kazandırır. Parantezlerin puanı yoktur.",
+  "helpUnderstood": "Anladım",
+  "digitsPageTitle": "4 rakamı seçin",
+  "digitsPageStart": "Başla",
+  "errorNoEquals": "= işareti eksik",
+  "errorManyEquals": "Yalnızca bir tane = işareti kullanın",
+  "errorEmptySide": "= işaretinin her iki tarafında da bir şey olmalı",
+  "errorMissingOperator": "İki sayı arasında bir operatör eksik",
+  "errorBadSyntax": "Geçersiz ifade (operatörleri ve parantezleri kontrol edin)",
+  "errorDivisionByZero": "Sıfıra bölme",
+  "errorNonIntegerDivision": "Bu seviyede tam sayı olmayan bölmeye izin verilmez",
+  "errorNotInteger": "Bu seviyede tam sayı olmayan sonuca izin verilmez",
+  "errorBadFactorial": "Faktöriyel yalnızca negatif olmayan tam sayılar için geçerlidir",
+  "errorUndefined": "Bu işlemin geçerli bir sonucu yok",
+
+  "skipNumberTitle": "Bu sayı atlansın mı?",
+  "skipNumberMessage": "{points} puan kaybedersiniz ve başka bir sayı alırsınız.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "İptal",
+  "skip": "Atla",
+  "timeoutMessage": "Süre doldu: -{points} puan",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Sonraki sayı",
+  "ok": "Tamam",
+  "wellDone": "Aferin!",
+  "correctEquality": "Doğru bir eşitlik oluşturdunuz.",
+  "correctTitle": "Doğru!",
+  "correctScoreMessage": "Eşitlik doğru. +{points} puan",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Çorbada en fazla {maxOperators} operatör sınırı var",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "İki taraf birbirinden farklı",
+  "noodlePlate": "Erişte tabağı: çorbaya sürükleyin ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Başa dön",
+  "timeRemaining": "Süre: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Puan: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Açıklama",
+  "clear": "Temizle",
+  "verify": "Doğrula",
+  "skipWithPenalty": "Atla (-{points} puan)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

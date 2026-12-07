@@ -1,0 +1,210 @@
+{
+  "@@locale": "de",
+  
+  "loadingSoup": "Suppe wird zubereitet...",
+  "loadError": "Deine gelösten Zahlen konnten nicht geladen werden.",
+  "tryAgain": "Erneut versuchen",
+  "alreadySolvedTitle": "Du hast diese Zahl bereits gelöst",
+  "alreadySolvedMessage": "Du hast die Zahl {digits} bereits gelöst. Noch einmal lösen?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Noch einmal lösen",
+  "chooseAnother": "Andere wählen",
+
+  "language": "Sprache", 
+  "logout": "Abmelden",
+  "systemLanguage": "Systemsprache",
+  "music": "Musik",
+  "backgroundMusic": "Hintergrundmusik",
+  "tutorialWelcome": "Willkommen zum Tutorial",
+  "tutorialObjective": "Ziel: Verwende die 4 Ziffern genau in der angegebenen Reihenfolge, um eine Gleichung zu bilden. Hier sind die Ziffern 2 3 3 3.",
+  "example": "Beispiel:",
+  "tutorialEqualityCorrect": "Beide Seiten ergeben 6, daher ist die Gleichung richtig.",
+  "tutorialStep1": "• Ziehe die Nudeln vom Teller in die Lücken zwischen den Ziffern.",
+  "tutorialStep2": "• Setze das = und die Operatoren: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Um eine Nudel aus der Suppe zu nehmen, ziehe sie nach draußen.",
+  "tutorialStep4": "• Wenn du denkst, dass es stimmt, tippe auf Prüfen.",
+  "tutorialStep5": "• Hier gibt es weder Zeitlimit noch Punkte: Probier es einfach aus.",
+  "showExampleInSoup": "Beispiel in der Suppe zeigen",
+  "understood": "Verstanden",
+  "chickenBroth": "Hühnerbrühe",
+  "blue": "Blau",
+  "green": "Grün",
+  "red": "Rot",
+  "purple": "Lila",
+  "orange": "Orange",
+  "turquoise": "Türkis",
+  "brown": "Braun",
+  "blueGrey": "Blaugrau",
+  "pink": "Rosa",
+  "chooseMode": "Modus wählen",
+  "educational": "Lernmodus",
+  "tutorialStepByStep": "Tutorial mit einem Schritt-für-Schritt-Beispiel",
+  "specific": "Bestimmt",
+  "chooseFourDigits": "Du wählst die 4 Ziffern",
+  "random": "Zufällig",
+  "gameChoosesFourDigits": "Das Spiel wählt die 4 Ziffern",
+  "close": "Schließen",
+  "settings": "Einstellungen",
+  "appearance": "Darstellung",
+  "appTheme": "App-Design",
+  "system": "System",
+  "light": "Hell",
+  "dark": "Dunkel",
+  "typography": "Typografie",
+  "fontSize": "Schriftgröße",
+  "small": "Klein",
+  "medium": "Mittel",
+  "large": "Groß",
+  "fontFamily": "Schriftfamilie",
+  "font": "Schriftart",
+  "preview": "Vorschau",
+  "previewTitle": "Die Rechensuppe ist fertig!",
+  "previewDescription": "Dies ist eine Vorschau der ausgewählten Schriftart.",
+  "appColors": "App-Farben",
+  "chooseSeedColor": "Grundfarbe wählen",
+  "seedColorDescription": "Die ausgewählte Farbe wird verwendet, um die Farbpalette der App zu erzeugen.",
+  "selectedColor": "Ausgewählte Farbe: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Benutzerdefiniert",
+  "disableMusic": "Musik deaktivieren",
+  "enableMusic": "Musik aktivieren",
+  "restoreDefaultSettings": "Standardeinstellungen wiederherstellen",
+  "@@locale": "de",
+  "close": "Schließen",
+  "chooseMode": "Modus wählen",
+  "educational": "Lernmodus",
+  "tutorialStepByStep": "Tutorial mit einem Schritt-für-Schritt-Beispiel",
+  "specific": "Bestimmt",
+  "chooseFourDigits": "Du wählst die 4 Ziffern",
+  "random": "Zufällig",
+  "gameChoosesFourDigits": "Das Spiel wählt die 4 Ziffern",
+  "appTitle": "Rechensuppe",
+  "levelPageTitle": "Stufe wählen",
+  "levelEasy": "Leicht",
+  "levelMedium": "Mittel",
+  "levelAdvanced": "Fortgeschritten",
+  "levelHard": "Schwer",
+  "helpTitle": "Spielanleitung",
+  "helpObjective": "Ziel: Bilde eine Gleichung mit den 4 Ziffern in der Reihenfolge, in der sie erscheinen. Beispiel: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Ziehe die Nudeln vom Teller in die Suppe – vor, nach oder zwischen die Ziffern.",
+  "helpRule2": "• Um eine Nudel zu entfernen, ziehe sie aus der Suppe.",
+  "helpRule3": "• Du kannst insgesamt bis zu 9 Symbole verwenden, einschließlich Klammern und dem =-Zeichen.",
+  "helpRule4": "• Zwei Ziffern nebeneinander bilden keine größere Zahl: Dazwischen muss ein Operator stehen.",
+  "helpRule5": "• Auf den Stufen Leicht und Mittel zählen zwei aufeinanderfolgende × (× ×) als Potenz.",
+  "helpRule6": "• Außerhalb der Stufe Leicht sind Divisionen und Nicht-Ganzzahlen als Ergebnis nicht erlaubt.",
+  "helpTimeAndPoints": "Zeit und Punkte",
+  "helpTimeRule1": "• Du hast 30 Sekunden. Tippe auf Prüfen, um zu testen.",
+  "helpTimeRule2": "• Wenn die Zeit abläuft, verlierst du 10 Punkte und der Timer startet neu.",
+  "helpTimeRule3": "• Jedes Symbol in der Suppe bringt Punkte: + − × ÷, Abrunden und Aufrunden bringen 10; Potenz (× ×), Wurzeln bringen 20; ! und Modulo bringen 30. Klammern bringen keine Punkte.",
+  "helpUnderstood": "Verstanden",
+  "digitsPageTitle": "Wähle die 4 Ziffern",
+  "digitsPageStart": "Starten",
+  "errorNoEquals": "Das =-Zeichen fehlt",
+  "errorManyEquals": "Verwende nur ein =-Zeichen",
+  "errorEmptySide": "Beide Seiten von = müssen einen Ausdruck enthalten",
+  "errorMissingOperator": "Zwischen zwei Zahlen fehlt ein Operator",
+  "errorBadSyntax": "Ungültiger Ausdruck (prüfe Operatoren und Klammern)",
+  "errorDivisionByZero": "Division durch null",
+  "errorNonIntegerDivision": "Divisionen ohne ganzzahliges Ergebnis sind auf dieser Stufe nicht erlaubt",
+  "errorNotInteger": "Nicht-ganzzahlige Ergebnisse sind auf dieser Stufe nicht erlaubt",
+  "errorBadFactorial": "Fakultät ist nur für nicht-negative ganze Zahlen definiert",
+  "errorUndefined": "Diese Rechnung hat kein gültiges Ergebnis",
+
+  "skipNumberTitle": "Diese Zahl überspringen?",
+  "skipNumberMessage": "Du verlierst {points} Punkte und erhältst eine andere Zahl.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Abbrechen",
+  "skip": "Überspringen",
+  "timeoutMessage": "Zeit abgelaufen: -{points} Punkte",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Nächste Zahl",
+  "ok": "OK",
+  "wellDone": "Gut gemacht!",
+  "correctEquality": "Du hast eine richtige Gleichung gebildet.",
+  "correctTitle": "Richtig!",
+  "correctScoreMessage": "Die Gleichung ist richtig. +{points} Punkte",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Limit von {maxOperators} Operatoren in der Suppe",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Beide Seiten sind unterschiedlich",
+  "noodlePlate": "Nudelteller: in die Suppe ziehen ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Zurück zum Start",
+  "educational": "Lernmodus",
+  "timeRemaining": "Zeit: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Punkte: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Erklärung",
+  "clear": "Löschen",
+  "verify": "Prüfen",
+  "skipWithPenalty": "Überspringen (-{points} Punkte)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,398 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Bengali Bangla (`bn`).
+class AppLocalizationsBn extends AppLocalizations {
+  AppLocalizationsBn([String locale = 'bn']) : super(locale);
+
+  @override
+  String get loadingSoup => 'স্যুপ তৈরি করা হচ্ছে...';
+
+  @override
+  String get loadError => 'আপনার সমাধান করা সংখ্যাগুলো লোড করা যায়নি।';
+
+  @override
+  String get tryAgain => 'আবার চেষ্টা করুন';
+
+  @override
+  String get alreadySolvedTitle => 'আপনি ইতিমধ্যে এই সংখ্যাটি সমাধান করেছেন';
+
+  @override
+  String alreadySolvedMessage(String digits) {
+    return 'আপনি ইতিমধ্যে $digits সংখ্যাটি সমাধান করেছেন। আবার সমাধান করতে চান?';
+  }
+
+  @override
+  String get solveAgain => 'আবার সমাধান করুন';
+
+  @override
+  String get chooseAnother => 'অন্যটি বেছে নিন';
+
+  @override
+  String get language => 'ভাষা';
+
+  @override
+  String get logout => 'অ্যাকাউন্ট থেকে লগ আউট';
+
+  @override
+  String get systemLanguage => 'সিস্টেমের ভাষা';
+
+  @override
+  String get music => 'সঙ্গীত';
+
+  @override
+  String get backgroundMusic => 'ব্যাকগ্রাউন্ড মিউজিক';
+
+  @override
+  String get tutorialWelcome => 'টিউটোরিয়ালে স্বাগতম';
+
+  @override
+  String get tutorialObjective =>
+      'লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে ঠিক সেই ক্রমে ব্যবহার করে একটি সমতা তৈরি করা। এখানে অঙ্কগুলো হলো 2 3 3 3।';
+
+  @override
+  String get example => 'উদাহরণ:';
+
+  @override
+  String get tutorialEqualityCorrect => 'উভয় পাশের মান 6, তাই সমতাটি সঠিক।';
+
+  @override
+  String get tutorialStep1 =>
+      '• প্লেট থেকে নুডলস টেনে অঙ্কগুলোর মাঝের ফাঁকা জায়গায় রাখুন।';
+
+  @override
+  String get tutorialStep2 => '• = চিহ্ন এবং অপারেটরগুলো বসান: 2 ? 3 ? 3 ? 3।';
+
+  @override
+  String get tutorialStep3 =>
+      '• স্যুপ থেকে নুডলস সরাতে সেটিকে টেনে বাইরে বের করুন।';
+
+  @override
+  String get tutorialStep4 => '• সঠিক মনে হলে যাচাই করুন-এ ট্যাপ করুন।';
+
+  @override
+  String get tutorialStep5 =>
+      '• এখানে কোনো সময় বা পয়েন্ট নেই: নির্দ্বিধায় চেষ্টা করে দেখুন।';
+
+  @override
+  String get showExampleInSoup => 'স্যুপে উদাহরণ দেখুন';
+
+  @override
+  String get understood => 'বুঝেছি';
+
+  @override
+  String get chickenBroth => 'চিকেন ব্রথ';
+
+  @override
+  String get blue => 'নীল';
+
+  @override
+  String get green => 'সবুজ';
+
+  @override
+  String get red => 'লাল';
+
+  @override
+  String get purple => 'বেগুনি';
+
+  @override
+  String get orange => 'কমলা';
+
+  @override
+  String get turquoise => 'ফিরোজা';
+
+  @override
+  String get brown => 'বাদামী';
+
+  @override
+  String get blueGrey => 'নীলাভ ধূসর';
+
+  @override
+  String get pink => 'গোলাপি';
+
+  @override
+  String get chooseMode => 'মোড বেছে নিন';
+
+  @override
+  String get educational => 'শিক্ষামূলক';
+
+  @override
+  String get tutorialStepByStep => 'ধাপে ধাপে উদাহরণসহ টিউটোরিয়াল';
+
+  @override
+  String get specific => 'নির্দিষ্ট';
+
+  @override
+  String get chooseFourDigits => 'আপনি ৪টি অঙ্ক বেছে নেবেন';
+
+  @override
+  String get random => 'এলোমেলো';
+
+  @override
+  String get gameChoosesFourDigits => 'গেম ৪টি অঙ্ক বেছে নেবে';
+
+  @override
+  String get close => 'বন্ধ করুন';
+
+  @override
+  String get settings => 'সেটিংস';
+
+  @override
+  String get appearance => 'চেহারা';
+
+  @override
+  String get appTheme => 'অ্যাপের থিম';
+
+  @override
+  String get system => 'সিস্টেম';
+
+  @override
+  String get light => 'হালকা';
+
+  @override
+  String get dark => 'ডার্ক';
+
+  @override
+  String get typography => 'টাইপোগ্রাফি';
+
+  @override
+  String get fontSize => 'ফন্টের আকার';
+
+  @override
+  String get small => 'ছোট';
+
+  @override
+  String get medium => 'মাঝারি';
+
+  @override
+  String get large => 'বড়';
+
+  @override
+  String get fontFamily => 'ফন্ট ফ্যামিলি';
+
+  @override
+  String get font => 'ফন্ট';
+
+  @override
+  String get preview => 'প্রিভিউ';
+
+  @override
+  String get previewTitle => 'হিসাবের স্যুপ প্রস্তুত!';
+
+  @override
+  String get previewDescription => 'এটি নির্বাচিত ফন্টের একটি নমুনা প্রদর্শন।';
+
+  @override
+  String get appColors => 'অ্যাপের রঙ';
+
+  @override
+  String get chooseSeedColor => 'একটি মূল রঙ বেছে নিন';
+
+  @override
+  String get seedColorDescription =>
+      'নির্বাচিত রঙটি অ্যাপের কালার প্যালেট তৈরি করতে ব্যবহৃত হবে।';
+
+  @override
+  String selectedColor(Object color) {
+    return 'নির্বাচিত রঙ: $color';
+  }
+
+  @override
+  String get custom => 'কাস্টম';
+
+  @override
+  String get disableMusic => 'সঙ্গীত বন্ধ করুন';
+
+  @override
+  String get enableMusic => 'সঙ্গীত চালু করুন';
+
+  @override
+  String get restoreDefaultSettings => 'ডিফল্ট সেটিংস পুনরুদ্ধার করুন';
+
+  @override
+  String get appTitle => 'হিসাবের স্যুপ';
+
+  @override
+  String get levelPageTitle => 'লেভেল বেছে নিন';
+
+  @override
+  String get levelEasy => 'সহজ';
+
+  @override
+  String get levelMedium => 'মাঝারি';
+
+  @override
+  String get levelAdvanced => 'অ্যাডভান্সড';
+
+  @override
+  String get levelHard => 'কঠিন';
+
+  @override
+  String get helpTitle => 'কীভাবে খেলবেন';
+
+  @override
+  String get helpObjective =>
+      'লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে সেই ক্রমে ব্যবহার করে একটি সমতা তৈরি করা। উদাহরণ: 3 × 2 = 3 + 3।';
+
+  @override
+  String get helpRule1 =>
+      '• প্লেট থেকে নুডলস টেনে স্যুপে রাখুন — অঙ্কগুলোর আগে, পরে বা মাঝখানে।';
+
+  @override
+  String get helpRule2 => '• নুডলস সরাতে সেটিকে টেনে স্যুপের বাইরে নিয়ে যান।';
+
+  @override
+  String get helpRule3 =>
+      '• বন্ধনী এবং = চিহ্নসহ মোট সর্বোচ্চ ৯টি প্রতীক ব্যবহার করতে পারবেন।';
+
+  @override
+  String get helpRule4 =>
+      '• পাশাপাশি দুটি অঙ্ক বড় সংখ্যা তৈরি করে না: মাঝখানে একটি অপারেটর থাকতে হবে।';
+
+  @override
+  String get helpRule5 =>
+      '• সহজ ও মাঝারি লেভেলে পরপর দুটি × (× ×) ঘাত (পাওয়ার) হিসেবে গণ্য হয়।';
+
+  @override
+  String get helpRule6 =>
+      '• সহজ লেভেলের বাইরে ভাগ এবং অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়।';
+
+  @override
+  String get helpTimeAndPoints => 'সময় ও পয়েন্ট';
+
+  @override
+  String get helpTimeRule1 =>
+      '• আপনার হাতে ৩০ সেকেন্ড সময় আছে। পরীক্ষা করতে যাচাই করুন-এ ট্যাপ করুন।';
+
+  @override
+  String get helpTimeRule2 =>
+      '• সময় শেষ হয়ে গেলে আপনি ১০ পয়েন্ট হারাবেন এবং টাইমার আবার শুরু হবে।';
+
+  @override
+  String get helpTimeRule3 =>
+      '• স্যুপের প্রতিটি প্রতীকের পয়েন্ট আছে: + − × ÷, ফ্লোর ও সিলিং ১০ পয়েন্ট; ঘাত (× ×), মূল (রুট) ২০ পয়েন্ট; ! ও মডুলো ৩০ পয়েন্ট। বন্ধনীর কোনো পয়েন্ট নেই।';
+
+  @override
+  String get helpUnderstood => 'বুঝেছি';
+
+  @override
+  String get digitsPageTitle => '৪টি অঙ্ক বেছে নিন';
+
+  @override
+  String get digitsPageStart => 'শুরু করুন';
+
+  @override
+  String get errorNoEquals => '= চিহ্ন নেই';
+
+  @override
+  String get errorManyEquals => 'শুধুমাত্র একটি = চিহ্ন ব্যবহার করুন';
+
+  @override
+  String get errorEmptySide => '= চিহ্নের উভয় পাশে কিছু থাকতে হবে';
+
+  @override
+  String get errorMissingOperator => 'দুটি সংখ্যার মাঝে একটি অপারেটর নেই';
+
+  @override
+  String get errorBadSyntax =>
+      'অবৈধ এক্সপ্রেশন (অপারেটর ও বন্ধনী পরীক্ষা করুন)';
+
+  @override
+  String get errorDivisionByZero => 'শূন্য দিয়ে ভাগ করা যায় না';
+
+  @override
+  String get errorNonIntegerDivision =>
+      'এই লেভেলে অ-পূর্ণসংখ্যা ভাগ অনুমোদিত নয়';
+
+  @override
+  String get errorNotInteger => 'এই লেভেলে অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়';
+
+  @override
+  String get errorBadFactorial =>
+      'ফ্যাক্টোরিয়াল শুধুমাত্র ঋণাত্মক নয় এমন পূর্ণসংখ্যার জন্য প্রযোজ্য';
+
+  @override
+  String get errorUndefined => 'এই হিসাবের কোনো বৈধ মান নেই';
+
+  @override
+  String get skipNumberTitle => 'এই সংখ্যাটি বাদ দেবেন?';
+
+  @override
+  String skipNumberMessage(int points) {
+    return 'আপনি $points পয়েন্ট হারাবেন এবং আরেকটি সংখ্যা পাবেন।';
+  }
+
+  @override
+  String get cancel => 'বাতিল';
+
+  @override
+  String get skip => 'বাদ দিন';
+
+  @override
+  String timeoutMessage(int points) {
+    return 'সময় শেষ: -$points পয়েন্ট';
+  }
+
+  @override
+  String get nextNumber => 'পরবর্তী সংখ্যা';
+
+  @override
+  String get ok => 'ঠিক আছে';
+
+  @override
+  String get wellDone => 'খুব ভালো!';
+
+  @override
+  String get correctEquality => 'আপনি একটি সঠিক সমতা তৈরি করেছেন।';
+
+  @override
+  String get correctTitle => 'সঠিক!';
+
+  @override
+  String correctScoreMessage(int points) {
+    return 'সমতাটি সঠিক। +$points পয়েন্ট';
+  }
+
+  @override
+  String operatorLimitMessage(int maxOperators) {
+    return 'স্যুপে সর্বোচ্চ $maxOperatorsটি অপারেটরের সীমা';
+  }
+
+  @override
+  String get differentSides => 'উভয় পাশ ভিন্ন';
+
+  @override
+  String noodlePlate(int usedCount, int maxOperators) {
+    return 'নুডলসের প্লেট: স্যুপে টেনে আনুন ($usedCount/$maxOperators)';
+  }
+
+  @override
+  String get backToStart => 'শুরুতে ফিরে যান';
+
+  @override
+  String timeRemaining(int seconds) {
+    return 'সময়: $seconds';
+  }
+
+  @override
+  String score(int points) {
+    return 'স্কোর: $points';
+  }
+
+  @override
+  String get explanation => 'ব্যাখ্যা';
+
+  @override
+  String get clear => 'মুছুন';
+
+  @override
+  String get verify => 'যাচাই করুন';
+
+  @override
+  String skipWithPenalty(int points) {
+    return 'বাদ দিন (-$points পয়েন্ট)';
+  }
+}
