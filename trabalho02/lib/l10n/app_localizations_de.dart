@@ -35,6 +35,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get account => 'Konto';
 
   @override
+  String get email => 'E-mail: ';
+
+  @override
   String get language => 'Sprache';
 
   @override

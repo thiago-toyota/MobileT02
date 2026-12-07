@@ -35,6 +35,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get account => '계정';
 
   @override
+  String get email => '이메일: ';
+
+  @override
   String get language => '언어';
 
   @override

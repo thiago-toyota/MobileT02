@@ -35,6 +35,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get account => '帐户';
 
   @override
+  String get email => '电子邮件：';
+
+  @override
   String get language => '语言';
 
   @override

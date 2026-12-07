@@ -35,6 +35,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get account => 'Счет';
 
   @override
+  String get email => 'Электронная почта: ';
+
+  @override
   String get language => 'Язык';
 
   @override

@@ -35,6 +35,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get account => 'Tài khoản';
 
   @override
+  String get email => 'E-mail: ';
+
+  @override
   String get language => 'Ngôn ngữ';
 
   @override

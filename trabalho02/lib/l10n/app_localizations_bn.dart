@@ -35,6 +35,9 @@ class AppLocalizationsBn extends AppLocalizations {
   String get account => 'অ্যাকাউন্ট';
 
   @override
+  String get email => 'ই-মেইল: ';
+
+  @override
   String get language => 'ভাষা';
 
   @override

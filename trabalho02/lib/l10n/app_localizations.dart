@@ -188,6 +188,12 @@ abstract class AppLocalizations {
   /// **'Conta'**
   String get account;
 
+  /// No description provided for @email.
+  ///
+  /// In pt, this message translates to:
+  /// **'E-mail: '**
+  String get email;
+
   /// No description provided for @language.
   ///
   /// In pt, this message translates to:

@@ -36,6 +36,9 @@ class AppLocalizationsId extends AppLocalizations {
   String get account => 'Akun';
 
   @override
+  String get email => 'E-mail: ';
+
+  @override
   String get language => 'Bahasa';
 
   @override

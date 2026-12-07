@@ -36,6 +36,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get account => 'கணக்கு';
 
   @override
+  String get email => 'மின்னஞ்சல்: ';
+
+  @override
   String get language => 'மொழி';
 
   @override

@@ -35,6 +35,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get account => 'Hesap';
 
   @override
+  String get email => 'E-posta: ';
+
+  @override
   String get language => 'Dil';
 
   @override

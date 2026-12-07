@@ -35,6 +35,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get account => 'اکاؤنٹ';
 
   @override
+  String get email => 'ای میل: ';
+
+  @override
   String get language => 'زبان';
 
   @override

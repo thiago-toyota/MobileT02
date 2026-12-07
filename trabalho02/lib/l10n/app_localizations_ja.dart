@@ -35,6 +35,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get account => 'アカウント';
 
   @override
+  String get email => 'メール:';
+
+  @override
   String get language => '言語';
 
   @override
