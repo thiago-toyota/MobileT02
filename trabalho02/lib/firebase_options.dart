@@ -41,46 +41,46 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDamGmCOAY4GweiaWm4ZYfPdXct74pk4gg',
-    appId: '1:205156906686:web:13e505131fec65711a50ef',
-    messagingSenderId: '205156906686',
-    projectId: 'mobile-t01',
-    authDomain: 'mobile-t01.firebaseapp.com',
-    storageBucket: 'mobile-t01.firebasestorage.app',
+    apiKey: 'AIzaSyCSwPN5aJ0vCa29BMpd3lh8DOpcg-d6-eo',
+    appId: '1:42452637044:web:e3dd218b93dd191ead8821',
+    messagingSenderId: '42452637044',
+    projectId: 'mobilet02-17c54',
+    authDomain: 'mobilet02-17c54.firebaseapp.com',
+    storageBucket: 'mobilet02-17c54.firebasestorage.app',
+    measurementId: 'G-SGVH8W2C7G',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDu1hY5kq-6QPCw3DFYNPSxryrtGRGloWY',
-    appId: '1:205156906686:android:47a9d8cc144b19d21a50ef',
-    messagingSenderId: '205156906686',
-    projectId: 'mobile-t01',
-    storageBucket: 'mobile-t01.firebasestorage.app',
+    apiKey: 'AIzaSyD6nAKIvr-Z7juMbm1Vp_g5twzosXYyaYQ',
+    appId: '1:42452637044:android:f24a7bbc57a36184ad8821',
+    messagingSenderId: '42452637044',
+    projectId: 'mobilet02-17c54',
+    storageBucket: 'mobilet02-17c54.firebasestorage.app',
   );
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCdaGnKnw9gwIJlstsJzdBF6qUw_Tuh1x0',
-    appId: '1:205156906686:ios:05028ab007ea671b1a50ef',
-    messagingSenderId: '205156906686',
-    projectId: 'mobile-t01',
-    storageBucket: 'mobile-t01.firebasestorage.app',
-    iosClientId: '205156906686-m9j93mg62n0n9k4clpiu383h835l9rq3.apps.googleusercontent.com',
+    apiKey: 'AIzaSyCag__LHzofB8qJhW7kZylUWrRHyHrP920',
+    appId: '1:42452637044:ios:ab182067a2e71823ad8821',
+    messagingSenderId: '42452637044',
+    projectId: 'mobilet02-17c54',
+    storageBucket: 'mobilet02-17c54.firebasestorage.app',
     iosBundleId: 'com.example.trabalho01',
   );
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCdaGnKnw9gwIJlstsJzdBF6qUw_Tuh1x0',
-    appId: '1:205156906686:ios:05028ab007ea671b1a50ef',
-    messagingSenderId: '205156906686',
-    projectId: 'mobile-t01',
-    storageBucket: 'mobile-t01.firebasestorage.app',
-    iosClientId: '205156906686-m9j93mg62n0n9k4clpiu383h835l9rq3.apps.googleusercontent.com',
+    apiKey: 'AIzaSyCag__LHzofB8qJhW7kZylUWrRHyHrP920',
+    appId: '1:42452637044:ios:ab182067a2e71823ad8821',
+    messagingSenderId: '42452637044',
+    projectId: 'mobilet02-17c54',
+    storageBucket: 'mobilet02-17c54.firebasestorage.app',
     iosBundleId: 'com.example.trabalho01',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDamGmCOAY4GweiaWm4ZYfPdXct74pk4gg',
-    appId: '1:205156906686:web:635304f49e65ff6d1a50ef',
-    messagingSenderId: '205156906686',
-    projectId: 'mobile-t01',
-    authDomain: 'mobile-t01.firebaseapp.com',
-    storageBucket: 'mobile-t01.firebasestorage.app',
+    apiKey: 'AIzaSyCSwPN5aJ0vCa29BMpd3lh8DOpcg-d6-eo',
+    appId: '1:42452637044:web:e269fe8760a06ab3ad8821',
+    messagingSenderId: '42452637044',
+    projectId: 'mobilet02-17c54',
+    authDomain: 'mobilet02-17c54.firebaseapp.com',
+    storageBucket: 'mobilet02-17c54.firebasestorage.app',
+    measurementId: 'G-GBEB2ZLXEX',
   );
 }

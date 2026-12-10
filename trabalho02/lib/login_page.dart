@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'l10n/app_localizations.dart';
 import 'language_selector.dart';
 
-const _googleClientId = '205156906686-61th3155ctov5csc8k2k9hlgedd8oc1t.apps.googleusercontent.com';
+const _googleClientId = '42452637044-phsef2sbd10oj43lntt834flaffjm01d.apps.googleusercontent.com';
 
 const _groupMembers = ['Raul Yoshiyuki Komai', 'Thiago Massayuki Toyota'];
 
