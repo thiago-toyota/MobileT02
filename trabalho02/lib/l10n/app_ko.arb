@@ -1,0 +1,211 @@
+{
+  "@@locale": "ko",
+  
+  "loadingSoup": "수프를 준비하는 중...",
+  "loadError": "해결한 숫자를 불러올 수 없습니다.",
+  "tryAgain": "다시 시도",
+  "alreadySolvedTitle": "이미 해결한 숫자입니다",
+  "alreadySolvedMessage": "숫자 {digits}을(를) 이미 해결했습니다. 다시 풀어보시겠어요?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "다시 풀기",
+  "chooseAnother": "다른 숫자 선택",
+  "account": "계정",
+  "email": "이메일: ",
+  "language": "언어", 
+  "logout": "로그아웃",
+  "systemLanguage": "시스템 언어",
+  "music": "음악",
+  "backgroundMusic": "배경 음악",
+  "tutorialWelcome": "튜토리얼에 오신 것을 환영합니다",
+  "tutorialObjective": "목표: 4개의 숫자를 나타난 순서 그대로 사용하여 등식을 만드세요. 여기서는 숫자가 2 3 3 3입니다.",
+  "example": "예시:",
+  "tutorialEqualityCorrect": "양쪽 모두 6이 되므로 등식이 올바릅니다.",
+  "tutorialStep1": "• 접시에서 국수를 드래그하여 숫자 사이의 빈칸에 놓으세요.",
+  "tutorialStep2": "• = 기호와 연산자를 배치하세요: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• 수프에서 국수를 빼려면 바깥으로 드래그하세요.",
+  "tutorialStep4": "• 맞다고 생각되면 확인을 탭하세요.",
+  "tutorialStep5": "• 여기서는 시간 제한도 점수도 없으니 자유롭게 실험해 보세요.",
+  "showExampleInSoup": "수프에서 예시 보기",
+  "understood": "이해했어요",
+  "chickenBroth": "치킨 육수",
+  "blue": "파랑",
+  "green": "초록",
+  "red": "빨강",
+  "purple": "보라",
+  "orange": "주황",
+  "turquoise": "청록",
+  "brown": "갈색",
+  "blueGrey": "청회색",
+  "pink": "분홍",
+  "chooseMode": "모드 선택",
+  "educational": "학습 모드",
+  "tutorialStepByStep": "단계별 예시가 포함된 튜토리얼",
+  "specific": "직접 선택",
+  "chooseFourDigits": "4개의 숫자를 직접 선택합니다",
+  "random": "무작위",
+  "gameChoosesFourDigits": "게임이 4개의 숫자를 무작위로 선택합니다",
+  "close": "닫기",
+  "settings": "설정",
+  "appearance": "화면 스타일",
+  "appTheme": "앱 테마",
+  "system": "시스템",
+  "light": "라이트",
+  "dark": "다크",
+  "typography": "타이포그래피",
+  "fontSize": "글꼴 크기",
+  "small": "작게",
+  "medium": "보통",
+  "large": "크게",
+  "fontFamily": "글꼴 패밀리",
+  "font": "글꼴",
+  "preview": "미리보기",
+  "previewTitle": "계산 수프가 준비되었습니다!",
+  "previewDescription": "선택한 글꼴의 미리보기 화면입니다.",
+  "appColors": "앱 색상",
+  "chooseSeedColor": "기본 색상 선택",
+  "seedColorDescription": "선택한 색상을 기반으로 앱의 색상 팔레트가 생성됩니다.",
+  "selectedColor": "선택된 색상: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "사용자 지정",
+  "disableMusic": "음악 끄기",
+  "enableMusic": "음악 켜기",
+  "restoreDefaultSettings": "기본 설정으로 복원",
+  "@@locale": "ko",
+  "close": "닫기",
+  "chooseMode": "모드 선택",
+  "educational": "학습 모드",
+  "tutorialStepByStep": "단계별 예시가 포함된 튜토리얼",
+  "specific": "직접 선택",
+  "chooseFourDigits": "4개의 숫자를 직접 선택합니다",
+  "random": "무작위",
+  "gameChoosesFourDigits": "게임이 4개의 숫자를 무작위로 선택합니다",
+  "appTitle": "계산 수프",
+  "levelPageTitle": "난이도 선택",
+  "levelEasy": "쉬움",
+  "levelMedium": "보통",
+  "levelAdvanced": "고급",
+  "levelHard": "어려움",
+  "helpTitle": "게임 방법",
+  "helpObjective": "목표: 4개의 숫자를 나타난 순서 그대로 사용하여 등식을 만드세요. 예: 3 × 2 = 3 + 3.",
+  "helpRule1": "• 접시에서 국수를 드래그해 숫자 앞, 뒤 또는 사이에 넣으세요.",
+  "helpRule2": "• 국수를 제거하려면 수프 바깥으로 드래그하세요.",
+  "helpRule3": "• 괄호와 = 기호를 포함해 최대 9개의 기호를 사용할 수 있습니다.",
+  "helpRule4": "• 나란히 놓인 두 숫자는 더 큰 숫자가 되지 않으므로 사이에 연산자가 필요합니다.",
+  "helpRule5": "• 쉬움 및 보통 난이도에서는 연속된 두 개의 ×(× ×)가 거듭제곱으로 계산됩니다.",
+  "helpRule6": "• 쉬움 난이도 외에는 나눗셈과 정수가 아닌 결과가 허용되지 않습니다.",
+  "helpTimeAndPoints": "시간 및 점수",
+  "helpTimeRule1": "• 제한 시간은 30초입니다. 확인을 탭해 정답을 검사하세요.",
+  "helpTimeRule2": "• 시간이 초과되면 10점을 잃고 타이머가 다시 시작됩니다.",
+  "helpTimeRule3": "• 수프의 각 기호에는 점수가 있습니다: + − × ÷, 내림(floor) 및 올림(ceiling)은 10점; 거듭제곱(× ×), 제곱근/거듭제곱근은 20점; ! 및 나머지(모듈로)는 30점입니다. 괄호는 점수가 없습니다.",
+  "helpUnderstood": "이해했어요",
+  "digitsPageTitle": "4개의 숫자 선택",
+  "digitsPageStart": "시작",
+  "errorNoEquals": "= 기호가 없습니다",
+  "errorManyEquals": "= 기호는 하나만 사용하세요",
+  "errorEmptySide": "= 양쪽 모두 식이 있어야 합니다",
+  "errorMissingOperator": "두 숫자 사이에 연산자가 없습니다",
+  "errorBadSyntax": "잘못된 수식입니다(연산자와 괄호를 확인하세요)",
+  "errorDivisionByZero": "0으로 나눌 수 없습니다",
+  "errorNonIntegerDivision": "이 난이도에서는 정수가 아닌 나눗셈이 허용되지 않습니다",
+  "errorNotInteger": "이 난이도에서는 정수가 아닌 결과가 허용되지 않습니다",
+  "errorBadFactorial": "팩토리얼은 0 이상의 정수에만 적용됩니다",
+  "errorUndefined": "이 계산에는 유효한 결과가 없습니다",
+
+  "skipNumberTitle": "이 숫자를 건너뛸까요?",
+  "skipNumberMessage": "{points}점을 잃고 다른 숫자를 받게 됩니다.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "취소",
+  "skip": "건너뛰기",
+  "timeoutMessage": "시간 초과: -{points}점",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "다음 숫자",
+  "ok": "확인",
+  "wellDone": "잘했어요!",
+  "correctEquality": "올바른 등식을 만들었습니다.",
+  "correctTitle": "정답!",
+  "correctScoreMessage": "등식이 맞습니다. +{points}점",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "수프에는 연산자를 최대 {maxOperators}개까지 넣을 수 있습니다",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "양쪽 값이 서로 다릅니다",
+  "noodlePlate": "국수 접시: 수프로 드래그하세요 ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "처음으로 돌아가기",
+  "educational": "학습 모드",
+  "timeRemaining": "시간: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "점수: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "해설",
+  "clear": "지우기",
+  "verify": "확인",
+  "skipWithPenalty": "건너뛰기 (-{points}점)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,406 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Polish (`pl`).
+class AppLocalizationsPl extends AppLocalizations {
+  AppLocalizationsPl([String locale = 'pl']) : super(locale);
+
+  @override
+  String get loadingSoup => 'Przygotowuję zupę...';
+
+  @override
+  String get loadError => 'Nie udało się wczytać rozwiązanych liczb.';
+
+  @override
+  String get tryAgain => 'Spróbuj ponownie';
+
+  @override
+  String get alreadySolvedTitle => 'Ta liczba została już rozwiązana';
+
+  @override
+  String alreadySolvedMessage(String digits) {
+    return 'Liczba $digits została już rozwiązana. Chcesz rozwiązać ją ponownie?';
+  }
+
+  @override
+  String get solveAgain => 'Rozwiąż ponownie';
+
+  @override
+  String get chooseAnother => 'Wybierz inną';
+
+  @override
+  String get account => 'Konto';
+
+  @override
+  String get email => 'E-mail: ';
+
+  @override
+  String get language => 'Język';
+
+  @override
+  String get logout => 'Wyloguj się';
+
+  @override
+  String get systemLanguage => 'Język systemowy';
+
+  @override
+  String get music => 'Muzyka';
+
+  @override
+  String get backgroundMusic => 'Muzyka w tle';
+
+  @override
+  String get tutorialWelcome => 'Witamy w samouczku';
+
+  @override
+  String get tutorialObjective =>
+      'Cel: użyj 4 cyfr, zawsze w kolejności ich występowania, aby ułożyć równość. Tutaj cyfry to 2 3 3 3.';
+
+  @override
+  String get example => 'Przykład:';
+
+  @override
+  String get tutorialEqualityCorrect =>
+      'Obie strony dają 6, więc równość jest prawidłowa.';
+
+  @override
+  String get tutorialStep1 =>
+      '• Przeciągnij makarony z talerza na miejsca między cyframi.';
+
+  @override
+  String get tutorialStep2 => '• Umieść znak = oraz operatory: 2 ? 3 ? 3 ? 3.';
+
+  @override
+  String get tutorialStep3 =>
+      '• Aby usunąć makaron z zupy, przeciągnij go na zewnątrz.';
+
+  @override
+  String get tutorialStep4 => '• Gdy uznasz, że jest dobrze, stuknij Sprawdź.';
+
+  @override
+  String get tutorialStep5 =>
+      '• Nie ma tu limitu czasu ani punktów: śmiało eksperymentuj.';
+
+  @override
+  String get showExampleInSoup => 'Pokaż przykład w zupie';
+
+  @override
+  String get understood => 'Rozumiem';
+
+  @override
+  String get chickenBroth => 'Bulion z kurczaka';
+
+  @override
+  String get blue => 'Niebieski';
+
+  @override
+  String get green => 'Zielony';
+
+  @override
+  String get red => 'Czerwony';
+
+  @override
+  String get purple => 'Fioletowy';
+
+  @override
+  String get orange => 'Pomarańczowy';
+
+  @override
+  String get turquoise => 'Turkusowy';
+
+  @override
+  String get brown => 'Brązowy';
+
+  @override
+  String get blueGrey => 'Niebieskoszary';
+
+  @override
+  String get pink => 'Różowy';
+
+  @override
+  String get chooseMode => 'Wybierz tryb';
+
+  @override
+  String get educational => 'Edukacyjny';
+
+  @override
+  String get tutorialStepByStep => 'Samouczek z przykładem krok po kroku';
+
+  @override
+  String get specific => 'Własny';
+
+  @override
+  String get chooseFourDigits => 'Ty wybierasz 4 cyfry';
+
+  @override
+  String get random => 'Losowy';
+
+  @override
+  String get gameChoosesFourDigits => 'Gra losuje 4 cyfry';
+
+  @override
+  String get close => 'Zamknij';
+
+  @override
+  String get settings => 'Ustawienia';
+
+  @override
+  String get appearance => 'Wygląd';
+
+  @override
+  String get appTheme => 'Motyw aplikacji';
+
+  @override
+  String get system => 'Systemowy';
+
+  @override
+  String get light => 'Jasny';
+
+  @override
+  String get dark => 'Ciemny';
+
+  @override
+  String get typography => 'Typografia';
+
+  @override
+  String get fontSize => 'Rozmiar czcionki';
+
+  @override
+  String get small => 'Mały';
+
+  @override
+  String get medium => 'Średni';
+
+  @override
+  String get large => 'Duży';
+
+  @override
+  String get fontFamily => 'Krój pisma';
+
+  @override
+  String get font => 'Czcionka';
+
+  @override
+  String get preview => 'Podgląd';
+
+  @override
+  String get previewTitle => 'Zupa rachunkowa jest gotowa!';
+
+  @override
+  String get previewDescription => 'To jest podgląd wybranej typografii.';
+
+  @override
+  String get appColors => 'Kolory aplikacji';
+
+  @override
+  String get chooseSeedColor => 'Wybierz kolor bazowy';
+
+  @override
+  String get seedColorDescription =>
+      'Wybrany kolor posłuży do wygenerowania palety aplikacji.';
+
+  @override
+  String selectedColor(Object color) {
+    return 'Wybrany kolor: $color';
+  }
+
+  @override
+  String get custom => 'Niestandardowy';
+
+  @override
+  String get disableMusic => 'Wyłącz muzykę';
+
+  @override
+  String get enableMusic => 'Włącz muzykę';
+
+  @override
+  String get restoreDefaultSettings => 'Przywróć ustawienia domyślne';
+
+  @override
+  String get appTitle => 'Zupa Rachunkowa';
+
+  @override
+  String get levelPageTitle => 'Wybierz poziom';
+
+  @override
+  String get levelEasy => 'Łatwy';
+
+  @override
+  String get levelMedium => 'Średni';
+
+  @override
+  String get levelAdvanced => 'Zaawansowany';
+
+  @override
+  String get levelHard => 'Trudny';
+
+  @override
+  String get helpTitle => 'Jak grać';
+
+  @override
+  String get helpObjective =>
+      'Cel: ułóż równość, używając 4 cyfr w kolejności ich występowania. Przykład: 3 × 2 = 3 + 3.';
+
+  @override
+  String get helpRule1 =>
+      '• Przeciągnij makarony z talerza do zupy — przed cyframi, po nich lub między nimi.';
+
+  @override
+  String get helpRule2 => '• Aby usunąć makaron, przeciągnij go poza zupę.';
+
+  @override
+  String get helpRule3 =>
+      '• Możesz użyć łącznie do 9 symboli, w tym nawiasów i znaku =.';
+
+  @override
+  String get helpRule4 =>
+      '• Dwie cyfry obok siebie nie tworzą większej liczby: między nimi musi być operator.';
+
+  @override
+  String get helpRule5 =>
+      '• Na poziomach Łatwym i Średnim dwa znaki × pod rząd (× ×) oznaczają potęgowanie.';
+
+  @override
+  String get helpRule6 =>
+      '• Poza poziomem Łatwym dzielenie i wyniki niecałkowite są niedozwolone.';
+
+  @override
+  String get helpTimeAndPoints => 'Czas i punkty';
+
+  @override
+  String get helpTimeRule1 =>
+      '• Masz 30 sekund. Stuknij Sprawdź, aby przetestować.';
+
+  @override
+  String get helpTimeRule2 =>
+      '• Gdy czas się skończy, tracisz 10 punktów, a licznik uruchamia się ponownie.';
+
+  @override
+  String get helpTimeRule3 =>
+      '• Każdy symbol w zupie daje punkty: + − × ÷, podłoga i sufit dają 10 pkt; potęga (× ×) i pierwiastki dają 20 pkt; ! oraz modulo dają 30 pkt. Nawiasy nie dają punktów.';
+
+  @override
+  String get helpUnderstood => 'Rozumiem';
+
+  @override
+  String get digitsPageTitle => 'Wybierz 4 cyfry';
+
+  @override
+  String get digitsPageStart => 'Start';
+
+  @override
+  String get errorNoEquals => 'Brak znaku =';
+
+  @override
+  String get errorManyEquals => 'Użyj tylko jednego znaku =';
+
+  @override
+  String get errorEmptySide => 'Obie strony znaku = muszą coś zawierać';
+
+  @override
+  String get errorMissingOperator => 'Brak operatora między dwiema liczbami';
+
+  @override
+  String get errorBadSyntax =>
+      'Nieprawidłowe wyrażenie (sprawdź operatory i nawiasy)';
+
+  @override
+  String get errorDivisionByZero => 'Dzielenie przez zero';
+
+  @override
+  String get errorNonIntegerDivision =>
+      'Dzielenie niecałkowite jest niedozwolone na tym poziomie';
+
+  @override
+  String get errorNotInteger =>
+      'Wynik niecałkowity jest niedozwolony na tym poziomie';
+
+  @override
+  String get errorBadFactorial =>
+      'Silnia działa tylko dla liczb całkowitych nieujemnych';
+
+  @override
+  String get errorUndefined => 'To działanie nie ma prawidłowego wyniku';
+
+  @override
+  String get skipNumberTitle => 'Pominąć tę liczbę?';
+
+  @override
+  String skipNumberMessage(int points) {
+    return 'Tracisz $points pkt i otrzymujesz kolejną liczbę.';
+  }
+
+  @override
+  String get cancel => 'Anuluj';
+
+  @override
+  String get skip => 'Pomiń';
+
+  @override
+  String timeoutMessage(int points) {
+    return 'Koniec czasu: -$points pkt';
+  }
+
+  @override
+  String get nextNumber => 'Następna liczba';
+
+  @override
+  String get ok => 'OK';
+
+  @override
+  String get wellDone => 'Świetna robota!';
+
+  @override
+  String get correctEquality => 'Równość jest prawidłowa.';
+
+  @override
+  String get correctTitle => 'Brawo!';
+
+  @override
+  String correctScoreMessage(int points) {
+    return 'Równość jest prawidłowa. +$points pkt';
+  }
+
+  @override
+  String operatorLimitMessage(int maxOperators) {
+    return 'Limit w zupie: maks. $maxOperators operatorów';
+  }
+
+  @override
+  String get differentSides => 'Obie strony są różne';
+
+  @override
+  String noodlePlate(int usedCount, int maxOperators) {
+    return 'Talerz z makaronem: przeciągnij do zupy ($usedCount/$maxOperators)';
+  }
+
+  @override
+  String get backToStart => 'Wróć na początek';
+
+  @override
+  String timeRemaining(int seconds) {
+    return 'Czas: $seconds';
+  }
+
+  @override
+  String score(int points) {
+    return 'Wynik: $points';
+  }
+
+  @override
+  String get explanation => 'Wyjaśnienie';
+
+  @override
+  String get clear => 'Wyczyść';
+
+  @override
+  String get verify => 'Sprawdź';
+
+  @override
+  String skipWithPenalty(int points) {
+    return 'Pomiń (-$points pkt)';
+  }
+}

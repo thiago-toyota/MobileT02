@@ -1,0 +1,211 @@
+{
+  "@@locale": "jv",
+  
+  "loadingSoup": "Nyiapake sup...",
+  "loadError": "Ora bisa ngemot angka sing wis kokrampungake.",
+  "tryAgain": "Coba maneh",
+  "alreadySolvedTitle": "Kowe wis ngrampungake angka iki",
+  "alreadySolvedMessage": "Kowe wis ngrampungake angka {digits}. Apa arep dirampungake maneh?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Rampungake maneh",
+  "chooseAnother": "Pilih liyane",
+  "account": "Akun",
+  "language": "Basa",
+  "email": "E-mail: ",
+  "logout": "Metu saka akun",
+  "systemLanguage": "Basa sistem",
+  "music": "Musik",
+  "backgroundMusic": "Musik latar",
+  "tutorialWelcome": "Sugeng rawuh ing tutorial",
+  "tutorialObjective": "Tujuane: gunakake 4 angka, manut urutan sing katon, kanggo nggawe kesamaan (persamaan). Ing kene angkane 2 3 3 3.",
+  "example": "Tuladha:",
+  "tutorialEqualityCorrect": "Kaloro sisih asile 6, dadi kesamaane bener.",
+  "tutorialStep1": "• Seret mi saka piring menyang papan kosong ing antarane angka.",
+  "tutorialStep2": "• Pasang = lan operator: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Kanggo nyingkirake mi saka sup, seret metu.",
+  "tutorialStep4": "• Yen rumangsamu wis bener, tutul Priksa.",
+  "tutorialStep5": "• Ing kene ora ana wektu lan poin: mangga nyoba sakarepe.",
+  "showExampleInSoup": "Tuduhake tuladha ing sup",
+  "understood": "Wis ngerti",
+  "chickenBroth": "Duduh pitik",
+  "blue": "Biru",
+  "green": "Ijo",
+  "red": "Abang",
+  "purple": "Wungu",
+  "orange": "Oranye",
+  "turquoise": "Pirus",
+  "brown": "Soklat",
+  "blueGrey": "Biru klawu",
+  "pink": "Jambon",
+  "chooseMode": "Pilih mode",
+  "educational": "Pendidikan",
+  "tutorialStepByStep": "Tutorial nganggo tuladha langkah demi langkah",
+  "specific": "Tartamtu",
+  "chooseFourDigits": "Kowe milih 4 angka",
+  "random": "Acak",
+  "gameChoosesFourDigits": "Game milih 4 angka kanthi acak",
+  "close": "Tutup",
+  "settings": "Setelan",
+  "appearance": "Tampilan",
+  "appTheme": "Tema aplikasi",
+  "system": "Sistem",
+  "light": "Padhang",
+  "dark": "Peteng",
+  "typography": "Tipografi",
+  "fontSize": "Ukuran aksara",
+  "small": "Cilik",
+  "medium": "Sedhengan",
+  "large": "Gedhe",
+  "fontFamily": "Kulawarga aksara",
+  "font": "Aksara",
+  "preview": "Pratinjau",
+  "previewTitle": "Sup etungan wis siap!",
+  "previewDescription": "Iki conto tampilan aksara sing dipilih.",
+  "appColors": "Werna aplikasi",
+  "chooseSeedColor": "Pilih werna dhasar",
+  "seedColorDescription": "Werna sing dipilih bakal digunakake kanggo gawe palet werna aplikasi.",
+  "selectedColor": "Werna sing dipilih: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Kustom",
+  "disableMusic": "Patèni musik",
+  "enableMusic": "Uripake musik",
+  "restoreDefaultSettings": "Baliake setelan gawan",
+  "@@locale": "jv",
+  "close": "Tutup",
+  "chooseMode": "Pilih mode",
+  "educational": "Pendidikan",
+  "tutorialStepByStep": "Tutorial nganggo tuladha langkah demi langkah",
+  "specific": "Tartamtu",
+  "chooseFourDigits": "Kowe milih 4 angka",
+  "random": "Acak",
+  "gameChoosesFourDigits": "Game milih 4 angka kanthi acak",
+  "appTitle": "Sup Etungan",
+  "levelPageTitle": "Pilih level",
+  "levelEasy": "Gampang",
+  "levelMedium": "Sedhengan",
+  "levelAdvanced": "Lanjutan",
+  "levelHard": "Angel",
+  "helpTitle": "Cara main",
+  "helpObjective": "Tujuane: nggawe kesamaan nggunakake 4 angka manut urutan sing katon. Tuladha: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Seret mi saka piring menyang sup — sadurunge, sawise, utawa ing antarane angka.",
+  "helpRule2": "• Kanggo mbusak mi, seret metu saka sup.",
+  "helpRule3": "• Kowe bisa nggunakake nganti 9 simbol kabehane, kalebu tandha kurung lan tandha =.",
+  "helpRule4": "• Loro angka jejer ora dadi wilangan sing luwih gedhe: kudu ana operator ing antarane.",
+  "helpRule5": "• Ing level Gampang lan Sedhengan, loro × jejer (× ×) dianggep pangkat.",
+  "helpRule6": "• Ing njaba level Gampang, pambagian lan asil dudu wilangan bulat ora diidinake.",
+  "helpTimeAndPoints": "Wektu lan poin",
+  "helpTimeRule1": "• Kowe duwe wektu 30 detik. Tutul Priksa kanggo nguji.",
+  "helpTimeRule2": "• Yen wektune entek, kowe kelangan 10 poin lan timer bakal miwiti maneh.",
+  "helpTimeRule3": "• Saben simbol ing sup duwe poin: + − × ÷, floor lan ceiling aji 10; pangkat (× ×), oyot (akar) aji 20; ! lan modulo aji 30. Tandha kurung ora duwe poin.",
+  "helpUnderstood": "Wis ngerti",
+  "digitsPageTitle": "Pilih 4 angka",
+  "digitsPageStart": "Miwiti",
+  "errorNoEquals": "Kurang tandha =",
+  "errorManyEquals": "Gunakake mung siji tandha =",
+  "errorEmptySide": "Kaloro sisih tandha = kudu ana isine",
+  "errorMissingOperator": "Ana operator sing kurang ing antarane rong angka",
+  "errorBadSyntax": "Ekspresi ora valid (priksa operator lan tandha kurung)",
+  "errorDivisionByZero": "Pambagian karo nol",
+  "errorNonIntegerDivision": "Pambagian dudu wilangan bulat ora diidinake ing level iki",
+  "errorNotInteger": "Asil dudu wilangan bulat ora diidinake ing level iki",
+  "errorBadFactorial": "Faktorial mung kanggo wilangan bulat non-negatif",
+  "errorUndefined": "Etungan iki ora duwe asil sing valid",
+
+  "skipNumberTitle": "Liwati angka iki?",
+  "skipNumberMessage": "Kowe kelangan {points} poin lan entuk angka liyane.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Batal",
+  "skip": "Liwati",
+  "timeoutMessage": "Wektu entek: -{points} poin",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Angka sabanjure",
+  "ok": "OK",
+  "wellDone": "Apik tenan!",
+  "correctEquality": "Kowe nggawe kesamaan sing bener.",
+  "correctTitle": "Bener!",
+  "correctScoreMessage": "Kesamaane bener. +{points} poin",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Watesan {maxOperators} operator ing sup",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Kaloro sisih beda",
+  "noodlePlate": "Piring mi: seret menyang sup ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Bali menyang wiwitan",
+  "educational": "Pendidikan",
+  "timeRemaining": "Wektu: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Skor: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Katrangan",
+  "clear": "Busak",
+  "verify": "Priksa",
+  "skipWithPenalty": "Liwati (-{points} poin)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

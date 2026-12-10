@@ -1,0 +1,201 @@
+{
+  "@@locale": "pl",
+
+  "loadingSoup": "Przygotowuję zupę...",
+  "loadError": "Nie udało się wczytać rozwiązanych liczb.",
+  "tryAgain": "Spróbuj ponownie",
+  "alreadySolvedTitle": "Ta liczba została już rozwiązana",
+  "alreadySolvedMessage": "Liczba {digits} została już rozwiązana. Chcesz rozwiązać ją ponownie?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Rozwiąż ponownie",
+  "chooseAnother": "Wybierz inną",
+  "account": "Konto",
+  "email": "E-mail: ",
+  "language": "Język",
+  "logout": "Wyloguj się",
+  "systemLanguage": "Język systemowy",
+  "music": "Muzyka",
+  "backgroundMusic": "Muzyka w tle",
+  "tutorialWelcome": "Witamy w samouczku",
+  "tutorialObjective": "Cel: użyj 4 cyfr, zawsze w kolejności ich występowania, aby ułożyć równość. Tutaj cyfry to 2 3 3 3.",
+  "example": "Przykład:",
+  "tutorialEqualityCorrect": "Obie strony dają 6, więc równość jest prawidłowa.",
+  "tutorialStep1": "• Przeciągnij makarony z talerza na miejsca między cyframi.",
+  "tutorialStep2": "• Umieść znak = oraz operatory: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Aby usunąć makaron z zupy, przeciągnij go na zewnątrz.",
+  "tutorialStep4": "• Gdy uznasz, że jest dobrze, stuknij Sprawdź.",
+  "tutorialStep5": "• Nie ma tu limitu czasu ani punktów: śmiało eksperymentuj.",
+  "showExampleInSoup": "Pokaż przykład w zupie",
+  "understood": "Rozumiem",
+  "chickenBroth": "Bulion z kurczaka",
+  "blue": "Niebieski",
+  "green": "Zielony",
+  "red": "Czerwony",
+  "purple": "Fioletowy",
+  "orange": "Pomarańczowy",
+  "turquoise": "Turkusowy",
+  "brown": "Brązowy",
+  "blueGrey": "Niebieskoszary",
+  "pink": "Różowy",
+  "chooseMode": "Wybierz tryb",
+  "educational": "Edukacyjny",
+  "tutorialStepByStep": "Samouczek z przykładem krok po kroku",
+  "specific": "Własny",
+  "chooseFourDigits": "Ty wybierasz 4 cyfry",
+  "random": "Losowy",
+  "gameChoosesFourDigits": "Gra losuje 4 cyfry",
+  "close": "Zamknij",
+  "settings": "Ustawienia",
+  "appearance": "Wygląd",
+  "appTheme": "Motyw aplikacji",
+  "system": "Systemowy",
+  "light": "Jasny",
+  "dark": "Ciemny",
+  "typography": "Typografia",
+  "fontSize": "Rozmiar czcionki",
+  "small": "Mały",
+  "medium": "Średni",
+  "large": "Duży",
+  "fontFamily": "Krój pisma",
+  "font": "Czcionka",
+  "preview": "Podgląd",
+  "previewTitle": "Zupa rachunkowa jest gotowa!",
+  "previewDescription": "To jest podgląd wybranej typografii.",
+  "appColors": "Kolory aplikacji",
+  "chooseSeedColor": "Wybierz kolor bazowy",
+  "seedColorDescription": "Wybrany kolor posłuży do wygenerowania palety aplikacji.",
+  "selectedColor": "Wybrany kolor: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Niestandardowy",
+  "disableMusic": "Wyłącz muzykę",
+  "enableMusic": "Włącz muzykę",
+  "restoreDefaultSettings": "Przywróć ustawienia domyślne",
+  "appTitle": "Zupa Rachunkowa",
+  "levelPageTitle": "Wybierz poziom",
+  "levelEasy": "Łatwy",
+  "levelMedium": "Średni",
+  "levelAdvanced": "Zaawansowany",
+  "levelHard": "Trudny",
+  "helpTitle": "Jak grać",
+  "helpObjective": "Cel: ułóż równość, używając 4 cyfr w kolejności ich występowania. Przykład: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Przeciągnij makarony z talerza do zupy — przed cyframi, po nich lub między nimi.",
+  "helpRule2": "• Aby usunąć makaron, przeciągnij go poza zupę.",
+  "helpRule3": "• Możesz użyć łącznie do 9 symboli, w tym nawiasów i znaku =.",
+  "helpRule4": "• Dwie cyfry obok siebie nie tworzą większej liczby: między nimi musi być operator.",
+  "helpRule5": "• Na poziomach Łatwym i Średnim dwa znaki × pod rząd (× ×) oznaczają potęgowanie.",
+  "helpRule6": "• Poza poziomem Łatwym dzielenie i wyniki niecałkowite są niedozwolone.",
+  "helpTimeAndPoints": "Czas i punkty",
+  "helpTimeRule1": "• Masz 30 sekund. Stuknij Sprawdź, aby przetestować.",
+  "helpTimeRule2": "• Gdy czas się skończy, tracisz 10 punktów, a licznik uruchamia się ponownie.",
+  "helpTimeRule3": "• Każdy symbol w zupie daje punkty: + − × ÷, podłoga i sufit dają 10 pkt; potęga (× ×) i pierwiastki dają 20 pkt; ! oraz modulo dają 30 pkt. Nawiasy nie dają punktów.",
+  "helpUnderstood": "Rozumiem",
+  "digitsPageTitle": "Wybierz 4 cyfry",
+  "digitsPageStart": "Start",
+  "errorNoEquals": "Brak znaku =",
+  "errorManyEquals": "Użyj tylko jednego znaku =",
+  "errorEmptySide": "Obie strony znaku = muszą coś zawierać",
+  "errorMissingOperator": "Brak operatora między dwiema liczbami",
+  "errorBadSyntax": "Nieprawidłowe wyrażenie (sprawdź operatory i nawiasy)",
+  "errorDivisionByZero": "Dzielenie przez zero",
+  "errorNonIntegerDivision": "Dzielenie niecałkowite jest niedozwolone na tym poziomie",
+  "errorNotInteger": "Wynik niecałkowity jest niedozwolony na tym poziomie",
+  "errorBadFactorial": "Silnia działa tylko dla liczb całkowitych nieujemnych",
+  "errorUndefined": "To działanie nie ma prawidłowego wyniku",
+
+  "skipNumberTitle": "Pominąć tę liczbę?",
+  "skipNumberMessage": "Tracisz {points} pkt i otrzymujesz kolejną liczbę.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Anuluj",
+  "skip": "Pomiń",
+  "timeoutMessage": "Koniec czasu: -{points} pkt",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Następna liczba",
+  "ok": "OK",
+  "wellDone": "Świetna robota!",
+  "correctEquality": "Równość jest prawidłowa.",
+  "correctTitle": "Brawo!",
+  "correctScoreMessage": "Równość jest prawidłowa. +{points} pkt",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Limit w zupie: maks. {maxOperators} operatorów",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Obie strony są różne",
+  "noodlePlate": "Talerz z makaronem: przeciągnij do zupy ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Wróć na początek",
+  "timeRemaining": "Czas: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Wynik: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Wyjaśnienie",
+  "clear": "Wyczyść",
+  "verify": "Sprawdź",
+  "skipWithPenalty": "Pomiń (-{points} pkt)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

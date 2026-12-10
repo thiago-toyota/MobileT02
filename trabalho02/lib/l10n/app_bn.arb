@@ -1,0 +1,211 @@
+{
+  "@@locale": "bn",
+  
+  "loadingSoup": "স্যুপ তৈরি করা হচ্ছে...",
+  "loadError": "আপনার সমাধান করা সংখ্যাগুলো লোড করা যায়নি।",
+  "tryAgain": "আবার চেষ্টা করুন",
+  "alreadySolvedTitle": "আপনি ইতিমধ্যে এই সংখ্যাটি সমাধান করেছেন",
+  "alreadySolvedMessage": "আপনি ইতিমধ্যে {digits} সংখ্যাটি সমাধান করেছেন। আবার সমাধান করতে চান?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "আবার সমাধান করুন",
+  "chooseAnother": "অন্যটি বেছে নিন",
+  "account": "অ্যাকাউন্ট",
+  "email": "ই-মেইল: ",
+  "language": "ভাষা", 
+  "logout": "অ্যাকাউন্ট থেকে লগ আউট",
+  "systemLanguage": "সিস্টেমের ভাষা",
+  "music": "সঙ্গীত",
+  "backgroundMusic": "ব্যাকগ্রাউন্ড মিউজিক",
+  "tutorialWelcome": "টিউটোরিয়ালে স্বাগতম",
+  "tutorialObjective": "লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে ঠিক সেই ক্রমে ব্যবহার করে একটি সমতা তৈরি করা। এখানে অঙ্কগুলো হলো 2 3 3 3।",
+  "example": "উদাহরণ:",
+  "tutorialEqualityCorrect": "উভয় পাশের মান 6, তাই সমতাটি সঠিক।",
+  "tutorialStep1": "• প্লেট থেকে নুডলস টেনে অঙ্কগুলোর মাঝের ফাঁকা জায়গায় রাখুন।",
+  "tutorialStep2": "• = চিহ্ন এবং অপারেটরগুলো বসান: 2 ? 3 ? 3 ? 3।",
+  "tutorialStep3": "• স্যুপ থেকে নুডলস সরাতে সেটিকে টেনে বাইরে বের করুন।",
+  "tutorialStep4": "• সঠিক মনে হলে যাচাই করুন-এ ট্যাপ করুন।",
+  "tutorialStep5": "• এখানে কোনো সময় বা পয়েন্ট নেই: নির্দ্বিধায় চেষ্টা করে দেখুন।",
+  "showExampleInSoup": "স্যুপে উদাহরণ দেখুন",
+  "understood": "বুঝেছি",
+  "chickenBroth": "চিকেন ব্রথ",
+  "blue": "নীল",
+  "green": "সবুজ",
+  "red": "লাল",
+  "purple": "বেগুনি",
+  "orange": "কমলা",
+  "turquoise": "ফিরোজা",
+  "brown": "বাদামী",
+  "blueGrey": "নীলাভ ধূসর",
+  "pink": "গোলাপি",
+  "chooseMode": "মোড বেছে নিন",
+  "educational": "শিক্ষামূলক",
+  "tutorialStepByStep": "ধাপে ধাপে উদাহরণসহ টিউটোরিয়াল",
+  "specific": "নির্দিষ্ট",
+  "chooseFourDigits": "আপনি ৪টি অঙ্ক বেছে নেবেন",
+  "random": "এলোমেলো",
+  "gameChoosesFourDigits": "গেম ৪টি অঙ্ক বেছে নেবে",
+  "close": "বন্ধ করুন",
+  "settings": "সেটিংস",
+  "appearance": "চেহারা",
+  "appTheme": "অ্যাপের থিম",
+  "system": "সিস্টেম",
+  "light": "হালকা",
+  "dark": "ডার্ক",
+  "typography": "টাইপোগ্রাফি",
+  "fontSize": "ফন্টের আকার",
+  "small": "ছোট",
+  "medium": "মাঝারি",
+  "large": "বড়",
+  "fontFamily": "ফন্ট ফ্যামিলি",
+  "font": "ফন্ট",
+  "preview": "প্রিভিউ",
+  "previewTitle": "হিসাবের স্যুপ প্রস্তুত!",
+  "previewDescription": "এটি নির্বাচিত ফন্টের একটি নমুনা প্রদর্শন।",
+  "appColors": "অ্যাপের রঙ",
+  "chooseSeedColor": "একটি মূল রঙ বেছে নিন",
+  "seedColorDescription": "নির্বাচিত রঙটি অ্যাপের কালার প্যালেট তৈরি করতে ব্যবহৃত হবে।",
+  "selectedColor": "নির্বাচিত রঙ: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "কাস্টম",
+  "disableMusic": "সঙ্গীত বন্ধ করুন",
+  "enableMusic": "সঙ্গীত চালু করুন",
+  "restoreDefaultSettings": "ডিফল্ট সেটিংস পুনরুদ্ধার করুন",
+  "@@locale": "bn",
+  "close": "বন্ধ করুন",
+  "chooseMode": "মোড বেছে নিন",
+  "educational": "শিক্ষামূলক",
+  "tutorialStepByStep": "ধাপে ধাপে উদাহরণসহ টিউটোরিয়াল",
+  "specific": "নির্দিষ্ট",
+  "chooseFourDigits": "আপনি ৪টি অঙ্ক বেছে নেবেন",
+  "random": "এলোমেলো",
+  "gameChoosesFourDigits": "গেম ৪টি অঙ্ক বেছে নেবে",
+  "appTitle": "হিসাবের স্যুপ",
+  "levelPageTitle": "লেভেল বেছে নিন",
+  "levelEasy": "সহজ",
+  "levelMedium": "মাঝারি",
+  "levelAdvanced": "অ্যাডভান্সড",
+  "levelHard": "কঠিন",
+  "helpTitle": "কীভাবে খেলবেন",
+  "helpObjective": "লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে সেই ক্রমে ব্যবহার করে একটি সমতা তৈরি করা। উদাহরণ: 3 × 2 = 3 + 3।",
+  "helpRule1": "• প্লেট থেকে নুডলস টেনে স্যুপে রাখুন — অঙ্কগুলোর আগে, পরে বা মাঝখানে।",
+  "helpRule2": "• নুডলস সরাতে সেটিকে টেনে স্যুপের বাইরে নিয়ে যান।",
+  "helpRule3": "• বন্ধনী এবং = চিহ্নসহ মোট সর্বোচ্চ ৯টি প্রতীক ব্যবহার করতে পারবেন।",
+  "helpRule4": "• পাশাপাশি দুটি অঙ্ক বড় সংখ্যা তৈরি করে না: মাঝখানে একটি অপারেটর থাকতে হবে।",
+  "helpRule5": "• সহজ ও মাঝারি লেভেলে পরপর দুটি × (× ×) ঘাত (পাওয়ার) হিসেবে গণ্য হয়।",
+  "helpRule6": "• সহজ লেভেলের বাইরে ভাগ এবং অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়।",
+  "helpTimeAndPoints": "সময় ও পয়েন্ট",
+  "helpTimeRule1": "• আপনার হাতে ৩০ সেকেন্ড সময় আছে। পরীক্ষা করতে যাচাই করুন-এ ট্যাপ করুন।",
+  "helpTimeRule2": "• সময় শেষ হয়ে গেলে আপনি ১০ পয়েন্ট হারাবেন এবং টাইমার আবার শুরু হবে।",
+  "helpTimeRule3": "• স্যুপের প্রতিটি প্রতীকের পয়েন্ট আছে: + − × ÷, ফ্লোর ও সিলিং ১০ পয়েন্ট; ঘাত (× ×), মূল (রুট) ২০ পয়েন্ট; ! ও মডুলো ৩০ পয়েন্ট। বন্ধনীর কোনো পয়েন্ট নেই।",
+  "helpUnderstood": "বুঝেছি",
+  "digitsPageTitle": "৪টি অঙ্ক বেছে নিন",
+  "digitsPageStart": "শুরু করুন",
+  "errorNoEquals": "= চিহ্ন নেই",
+  "errorManyEquals": "শুধুমাত্র একটি = চিহ্ন ব্যবহার করুন",
+  "errorEmptySide": "= চিহ্নের উভয় পাশে কিছু থাকতে হবে",
+  "errorMissingOperator": "দুটি সংখ্যার মাঝে একটি অপারেটর নেই",
+  "errorBadSyntax": "অবৈধ এক্সপ্রেশন (অপারেটর ও বন্ধনী পরীক্ষা করুন)",
+  "errorDivisionByZero": "শূন্য দিয়ে ভাগ করা যায় না",
+  "errorNonIntegerDivision": "এই লেভেলে অ-পূর্ণসংখ্যা ভাগ অনুমোদিত নয়",
+  "errorNotInteger": "এই লেভেলে অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়",
+  "errorBadFactorial": "ফ্যাক্টোরিয়াল শুধুমাত্র ঋণাত্মক নয় এমন পূর্ণসংখ্যার জন্য প্রযোজ্য",
+  "errorUndefined": "এই হিসাবের কোনো বৈধ মান নেই",
+
+  "skipNumberTitle": "এই সংখ্যাটি বাদ দেবেন?",
+  "skipNumberMessage": "আপনি {points} পয়েন্ট হারাবেন এবং আরেকটি সংখ্যা পাবেন।",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "বাতিল",
+  "skip": "বাদ দিন",
+  "timeoutMessage": "সময় শেষ: -{points} পয়েন্ট",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "পরবর্তী সংখ্যা",
+  "ok": "ঠিক আছে",
+  "wellDone": "খুব ভালো!",
+  "correctEquality": "আপনি একটি সঠিক সমতা তৈরি করেছেন।",
+  "correctTitle": "সঠিক!",
+  "correctScoreMessage": "সমতাটি সঠিক। +{points} পয়েন্ট",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "স্যুপে সর্বোচ্চ {maxOperators}টি অপারেটরের সীমা",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "উভয় পাশ ভিন্ন",
+  "noodlePlate": "নুডলসের প্লেট: স্যুপে টেনে আনুন ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "শুরুতে ফিরে যান",
+  "educational": "শিক্ষামূলক",
+  "timeRemaining": "সময়: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "স্কোর: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "ব্যাখ্যা",
+  "clear": "মুছুন",
+  "verify": "যাচাই করুন",
+  "skipWithPenalty": "বাদ দিন (-{points} পয়েন্ট)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

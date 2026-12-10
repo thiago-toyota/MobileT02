@@ -1,10 +1,8 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'l10n/app_localizations.dart';
 import 'music.dart';
-import 'package:firebase_ui_auth/firebase_ui_auth.dart';
-
 
 import 'state.dart';
 
@@ -26,6 +24,22 @@ class SettingsPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          Card(
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              leading: const Icon(Icons.person_outline),
+              title: Text(l10n.account),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () {
+                final navigator = Navigator.of(context);
+                if (navigator.canPop()) {
+                  navigator.pop();
+                }
+                context.go('/account');
+              },
+            ),
+          ),
+          const SizedBox(height: 12),
 
           // ---------------------------------------------------------------
           // Tema
@@ -290,7 +304,7 @@ class SettingsPage extends ConsumerWidget {
             ),
           ),
 
-                   const SizedBox(height: 24),
+          const SizedBox(height: 24),
 
           // ---------------------------------------------------------------
           // Música
@@ -329,56 +343,149 @@ class SettingsPage extends ConsumerWidget {
           ),
 
           Card(
-          child: RadioGroup<String>(
-            groupValue: settings.locale?.languageCode ?? 'system',
-            onChanged: (value) {
-              if (value == 'system') {
-                notifier.setLocale(null);
-              } else {
-                notifier.setLocale(Locale(value!));
-              }
-            },
-            child: Column(
+            clipBehavior: Clip.antiAlias,
+            child: ExpansionTile(
+              leading: const Icon(Icons.language),
+              title: Text(l10n.language), // ou 'Idioma'
               children: [
-                RadioListTile<String>(
-                  value: 'system',
-                  title: Text(l10n.systemLanguage),
-                  secondary: const Icon(Icons.settings),
-                ),
-
                 const Divider(height: 1),
-
-                RadioListTile<String>(
-                  value: 'pt',
-                  title: const Text('🇧🇷  Português'),
-                ),
-
-                const Divider(height: 1),
-
-                RadioListTile<String>(
-                  value: 'es',
-                  title: const Text('🇪🇸  Español'),
-                ),
-
-                const Divider(height: 1),
-
-                RadioListTile<String>(
-                  value: 'en',
-                  title: const Text('🇺🇸  English'),
+                RadioGroup<String>(
+                  groupValue: settings.locale?.languageCode ?? 'system',
+                  onChanged: (value) {
+                    if (value == 'system') {
+                      notifier.setLocale(null);
+                    } else if (value != null) {
+                      notifier.setLocale(Locale(value));
+                    }
+                  },
+                  child: Column(
+                    children: [
+                      RadioListTile<String>(
+                        value: 'system',
+                        title: Text(l10n.systemLanguage),
+                        secondary: const Icon(Icons.settings),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ar',
+                        title: Text('🇸🇦  العربية'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'bn',
+                        title: Text('🇧🇩  বাংলা'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'de',
+                        title: Text('🇩🇪  Deutsch'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'en',
+                        title: Text('🇺🇸  English'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'es',
+                        title: Text('🇪🇸  Español'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'fil',
+                        title: Text('🇵🇭  Filipino'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'fr',
+                        title: Text('🇫🇷  Français'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'hi',
+                        title: Text('🇮🇳  हिन्दी'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'id',
+                        title: Text('🇮🇩  Bahasa Indonesia'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'it',
+                        title: Text('🇮🇹  Italiano'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ja',
+                        title: Text('🇯🇵  日本語'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'jv',
+                        title: Text('🇮🇩  Basa Jawa'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ko',
+                        title: Text('🇰🇷  한국어'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ml',
+                        title: Text('🇮🇳  മലയാളം'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'pl',
+                        title: Text('🇵🇱  Polski'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'pnb',
+                        title: Text('🇵🇰  پنجابی'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'pt',
+                        title: Text('🇧🇷  Português'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ru',
+                        title: Text('🇷🇺  Русский'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ta',
+                        title: Text('🇮🇳  தமிழ்'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'tr',
+                        title: Text('🇹🇷  Türkçe'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'ur',
+                        title: Text('🇵🇰  اردو'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'vi',
+                        title: Text('🇻🇳  Tiếng Việt'),
+                      ),
+                      const Divider(height: 1),
+                      const RadioListTile<String>(
+                        value: 'zh',
+                        title: Text('🇨🇳  简体中文'),
+                      ),
+                    ],
+                  ),
                 ),
               ],
             ),
           ),
-        ),
-
-        OutlinedButton.icon(
-          onPressed: () async {
-            Navigator.of(context).pop(); // fecha a janela de configurações
-            await FirebaseUIAuth.signOut(); // o router leva para o login
-          },
-          icon: const Icon(Icons.logout),
-          label: Text(AppLocalizations.of(context)!.logout),
-        ),
           // ---------------------------------------------------------------
           // Restaurar configurações
           // ---------------------------------------------------------------

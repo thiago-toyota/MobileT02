@@ -1,0 +1,201 @@
+{
+  "@@locale": "ur",
+
+  "loadingSoup": "سوپ تیار کیا جا رہا ہے...",
+  "loadError": "آپ کے حل کردہ نمبرز لوڈ نہیں ہو سکے۔",
+  "tryAgain": "دوبارہ کوشش کریں",
+  "alreadySolvedTitle": "آپ یہ نمبر پہلے ہی حل کر چکے ہیں",
+  "alreadySolvedMessage": "آپ نمبر {digits} پہلے ہی حل کر چکے ہیں۔ کیا آپ اسے دوبارہ حل کرنا چاہتے ہیں؟",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "دوبارہ حل کریں",
+  "chooseAnother": "کوئی اور منتخب کریں",
+  "account": "اکاؤنٹ",
+  "email": "ای میل: ",
+  "language": "زبان",
+  "logout": "اکاؤنٹ سے لاگ آؤٹ کریں",
+  "systemLanguage": "سسٹم کی زبان",
+  "music": "موسیقی",
+  "backgroundMusic": "پس منظر کی موسیقی",
+  "tutorialWelcome": "ٹیوٹوریل میں خوش آمدید",
+  "tutorialObjective": "مقصد: مساوات بنانے کے لیے 4 ہندسے اسی ترتیب میں استعمال کریں جس ترتیب میں وہ نظر آتے ہیں۔ یہاں ہندسے 2 3 3 3 ہیں۔",
+  "example": "مثال:",
+  "tutorialEqualityCorrect": "دونوں طرف 6 آتا ہے، اس لیے مساوات درست ہے۔",
+  "tutorialStep1": "• پلیٹ سے نوڈلز کھینچ کر ہندسوں کے درمیان خالی جگہوں پر رکھیں۔",
+  "tutorialStep2": "• = کا نشان اور آپریٹرز لگائیں: 2 ? 3 ? 3 ? 3۔",
+  "tutorialStep3": "• سوپ سے نوڈل نکالنے کے لیے اسے باہر کھینچیں۔",
+  "tutorialStep4": "• جب آپ کو لگے کہ یہ درست ہے، تو تصدیق کریں پر ٹیپ کریں۔",
+  "tutorialStep5": "• یہاں کوئی وقت یا پوائنٹس نہیں ہیں: بے جھجک تجربہ کریں۔",
+  "showExampleInSoup": "سوپ میں مثال دکھائیں",
+  "understood": "سمجھ گیا",
+  "chickenBroth": "مرغی کی یخنی",
+  "blue": "نیلا",
+  "green": "سبز",
+  "red": "سرخ",
+  "purple": "جامنی",
+  "orange": "نارنجی",
+  "turquoise": "فیروزی",
+  "brown": "بھورا",
+  "blueGrey": "نیلا سرمئی",
+  "pink": "گلابی",
+  "chooseMode": "موڈ منتخب کریں",
+  "educational": "تعلیمی",
+  "tutorialStepByStep": "مرحلہ وار مثال کے ساتھ ٹیوٹوریل",
+  "specific": "مخصوص",
+  "chooseFourDigits": "آپ 4 ہندسے منتخب کرتے ہیں",
+  "random": "بے ترتیب",
+  "gameChoosesFourDigits": "گیم 4 ہندسے منتخب کرتا ہے",
+  "close": "بند کریں",
+  "settings": "ترتیبات",
+  "appearance": "ظاہری شکل",
+  "appTheme": "ایپ تھیم",
+  "system": "سسٹم",
+  "light": "روشن",
+  "dark": "تاریک",
+  "typography": "ٹائپوگرافی",
+  "fontSize": "فونٹ کا سائز",
+  "small": "چھوٹا",
+  "medium": "درمیانہ",
+  "large": "بڑا",
+  "fontFamily": "فونٹ فیملی",
+  "font": "فونٹ",
+  "preview": "پیش نظارہ",
+  "previewTitle": "حساب کا سوپ تیار ہے!",
+  "previewDescription": "یہ منتخب کردہ ٹائپوگرافی کا ایک نمونہ ہے۔",
+  "appColors": "ایپ کے رنگ",
+  "chooseSeedColor": "بنیادی رنگ منتخب کریں",
+  "seedColorDescription": "منتخب کردہ رنگ ایپ کا رنگ پیلیٹ بنانے کے لیے استعمال کیا جائے گا۔",
+  "selectedColor": "منتخب کردہ رنگ: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "حسب ضرورت",
+  "disableMusic": "موسیقی بند کریں",
+  "enableMusic": "موسیقی چلائیں",
+  "restoreDefaultSettings": "ڈیفالٹ ترتیبات بحال کریں",
+  "appTitle": "حساب کا سوپ",
+  "levelPageTitle": "سطح منتخب کریں",
+  "levelEasy": "آسان",
+  "levelMedium": "درمیانہ",
+  "levelAdvanced": "اعلیٰ",
+  "levelHard": "مشکل",
+  "helpTitle": "کھیلنے کا طریقہ",
+  "helpObjective": "مقصد: 4 ہندسے اسی ترتیب میں استعمال کرتے ہوئے مساوات بنائیں جس ترتیب میں وہ نظر آتے ہیں۔ مثال: 3 × 2 = 3 + 3۔",
+  "helpRule1": "• پلیٹ سے نوڈلز کھینچ کر سوپ میں ڈالیں، ہندسوں سے پہلے، بعد میں یا درمیان میں۔",
+  "helpRule2": "• نوڈل ہٹانے کے لیے اسے سوپ سے باہر کھینچیں۔",
+  "helpRule3": "• آپ بریکٹس اور = کے نشان سمیت کل 9 علامتیں استعمال کر سکتے ہیں۔",
+  "helpRule4": "• ساتھ ساتھ دو ہندسے بڑا نمبر نہیں بناتے: ان کے درمیان آپریٹر ہونا ضروری ہے۔",
+  "helpRule5": "• آسان اور درمیانی سطحوں میں، لگاتار دو × نشان (× ×) طاقت (پاور) کے برابر ہیں۔",
+  "helpRule6": "• آسان سطح کے علاوہ، تقسیم اور غیر صحیح اعداد (نان-انٹیجر) نتائج کی اجازت نہیں ہے۔",
+  "helpTimeAndPoints": "وقت اور پوائنٹس",
+  "helpTimeRule1": "• آپ کے پاس 30 سیکنڈ ہیں۔ جانچنے کے لیے تصدیق کریں پر ٹیپ کریں۔",
+  "helpTimeRule2": "• اگر وقت ختم ہو جائے تو آپ کے 10 پوائنٹس کم ہو جائیں گے اور گھڑی دوبارہ شروع ہو جائے گی۔",
+  "helpTimeRule3": "• سوپ میں موجود ہر علامت کے پوائنٹس ہیں: + − × ÷ فلور اور سیلنگ کے 10 پوائنٹس؛ طاقت (× ×)، جڑیں (روٹس) کے 20 پوائنٹس؛ ! اور ماڈیولو کے 30 پوائنٹس۔ بریکٹس کے کوئی پوائنٹس نہیں ہیں۔",
+  "helpUnderstood": "سمجھ گیا",
+  "digitsPageTitle": "4 ہندسے منتخب کریں",
+  "digitsPageStart": "شروع کریں",
+  "errorNoEquals": "= کا نشان موجود نہیں ہے",
+  "errorManyEquals": "صرف ایک = کا نشان استعمال کریں",
+  "errorEmptySide": "= کے دونوں طرف کچھ ہونا ضروری ہے",
+  "errorMissingOperator": "دو نمبرز کے درمیان آپریٹر موجود نہیں ہے",
+  "errorBadSyntax": "غلط اظہار (آپریٹرز اور بریکٹس چیک کریں)",
+  "errorDivisionByZero": "صفر سے تقسیم",
+  "errorNonIntegerDivision": "اس سطح میں غیر صحیح عدد تقسیم کی اجازت نہیں ہے",
+  "errorNotInteger": "اس سطح میں غیر صحیح عدد نتیجے کی اجازت نہیں ہے",
+  "errorBadFactorial": "فیکٹوریل صرف غیر منفی صحیح اعداد کے لیے درست ہے",
+  "errorUndefined": "اس حساب کا کوئی درست نتیجہ نہیں ہے",
+
+  "skipNumberTitle": "کیا یہ نمبر چھوڑنا ہے؟",
+  "skipNumberMessage": "آپ کے {points} پوائنٹس کم ہو جائیں گے اور آپ کو دوسرا نمبر ملے گا۔",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "منسوخ کریں",
+  "skip": "چھوڑیں",
+  "timeoutMessage": "وقت ختم: -{points} پوائنٹس",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "اگلا نمبر",
+  "ok": "ٹھیک ہے",
+  "wellDone": "بہت خوب!",
+  "correctEquality": "آپ نے درست مساوات بنائی ہے۔",
+  "correctTitle": "درست!",
+  "correctScoreMessage": "مساوات درست ہے۔ +{points} پوائنٹس",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "سوپ میں زیادہ سے زیادہ {maxOperators} آپریٹرز کی حد ہے",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "دونوں طرف مختلف ہیں",
+  "noodlePlate": "نوڈل پلیٹ: سوپ میں کھینچیں ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "شروع پر واپس جائیں",
+  "timeRemaining": "وقت: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "اسکور: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "وضاحت",
+  "clear": "صاف کریں",
+  "verify": "تصدیق کریں",
+  "skipWithPenalty": "چھوڑیں (-{points} پوائنٹس)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

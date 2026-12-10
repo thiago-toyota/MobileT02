@@ -16,7 +16,8 @@
 },
   "solveAgain": "Resolver de novo",
   "chooseAnother": "Escolher outro",
-
+  "account": "Conta",
+  "email": "E-mail: ",
   "language": "Idioma", 
   "logout": "Sair da Conta",
   "systemLanguage": "Idioma do sistema",

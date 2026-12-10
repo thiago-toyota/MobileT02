@@ -1,0 +1,201 @@
+{
+  "@@locale": "vi",
+
+  "loadingSoup": "Đang chuẩn bị súp...",
+  "loadError": "Không thể tải các số bạn đã giải.",
+  "tryAgain": "Thử lại",
+  "alreadySolvedTitle": "Bạn đã giải số này rồi",
+  "alreadySolvedMessage": "Bạn đã giải số {digits} rồi. Bạn có muốn giải lại không?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Giải lại",
+  "chooseAnother": "Chọn số khác",
+  "account": "Tài khoản",
+  "email": "E-mail: ",
+  "language": "Ngôn ngữ",
+  "logout": "Đăng xuất",
+  "systemLanguage": "Ngôn ngữ hệ thống",
+  "music": "Nhạc",
+  "backgroundMusic": "Nhạc nền",
+  "tutorialWelcome": "Chào mừng đến với hướng dẫn",
+  "tutorialObjective": "Mục tiêu: dùng 4 chữ số, luôn theo đúng thứ tự xuất hiện, để tạo thành một đẳng thức. Ở đây các chữ số là 2 3 3 3.",
+  "example": "Ví dụ:",
+  "tutorialEqualityCorrect": "Hai vế đều ra 6, nên đẳng thức đúng.",
+  "tutorialStep1": "• Kéo sợi mì từ đĩa vào các vị trí giữa các chữ số.",
+  "tutorialStep2": "• Đặt dấu = và các toán tử: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Để lấy một sợi mì ra khỏi súp, hãy kéo nó ra ngoài.",
+  "tutorialStep4": "• Khi thấy đã đúng, chạm vào Kiểm tra.",
+  "tutorialStep5": "• Ở đây không có giới hạn thời gian hay điểm số: hãy thoải mái thử nghiệm.",
+  "showExampleInSoup": "Xem ví dụ trong súp",
+  "understood": "Đã hiểu",
+  "chickenBroth": "Nước dùng gà",
+  "blue": "Xanh dương",
+  "green": "Xanh lá",
+  "red": "Đỏ",
+  "purple": "Tím",
+  "orange": "Cam",
+  "turquoise": "Xanh ngọc lam",
+  "brown": "Nâu",
+  "blueGrey": "Xám xanh",
+  "pink": "Hồng",
+  "chooseMode": "Chọn chế độ",
+  "educational": "Giáo dục",
+  "tutorialStepByStep": "Hướng dẫn với ví dụ từng bước",
+  "specific": "Tùy chọn cụ thể",
+  "chooseFourDigits": "Bạn chọn 4 chữ số",
+  "random": "Ngẫu nhiên",
+  "gameChoosesFourDigits": "Trò chơi chọn ngẫu nhiên 4 chữ số",
+  "close": "Đóng",
+  "settings": "Cài đặt",
+  "appearance": "Giao diện",
+  "appTheme": "Chủ đề ứng dụng",
+  "system": "Hệ thống",
+  "light": "Sáng",
+  "dark": "Tối",
+  "typography": "Kiểu chữ",
+  "fontSize": "Cỡ chữ",
+  "small": "Nhỏ",
+  "medium": "Vừa",
+  "large": "Lớn",
+  "fontFamily": "Họ phông chữ",
+  "font": "Phông chữ",
+  "preview": "Xem trước",
+  "previewTitle": "Súp phép tính đã sẵn sàng!",
+  "previewDescription": "Đây là bản minh họa cho kiểu chữ đã chọn.",
+  "appColors": "Màu sắc ứng dụng",
+  "chooseSeedColor": "Chọn màu chủ đạo",
+  "seedColorDescription": "Màu đã chọn sẽ được dùng để tạo bảng màu cho ứng dụng.",
+  "selectedColor": "Màu đã chọn: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Tùy chỉnh",
+  "disableMusic": "Tắt nhạc",
+  "enableMusic": "Bật nhạc",
+  "restoreDefaultSettings": "Khôi phục cài đặt mặc định",
+  "appTitle": "Súp Phép Tính",
+  "levelPageTitle": "Chọn cấp độ",
+  "levelEasy": "Dễ",
+  "levelMedium": "Trung bình",
+  "levelAdvanced": "Nâng cao",
+  "levelHard": "Khó",
+  "helpTitle": "Cách chơi",
+  "helpObjective": "Mục tiêu: tạo một đẳng thức bằng cách dùng 4 chữ số theo đúng thứ tự xuất hiện. Ví dụ: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Kéo sợi mì từ đĩa vào súp — trước, sau hoặc giữa các chữ số.",
+  "helpRule2": "• Để bỏ một sợi mì, hãy kéo nó ra khỏi súp.",
+  "helpRule3": "• Bạn có thể dùng tối đa 9 ký hiệu, bao gồm dấu ngoặc và dấu =.",
+  "helpRule4": "• Hai chữ số cạnh nhau không tạo thành số lớn hơn: cần có toán tử ở giữa.",
+  "helpRule5": "• Ở cấp độ Dễ và Trung bình, hai dấu × liên tiếp (× ×) là lũy thừa.",
+  "helpRule6": "• Ngoài cấp độ Dễ, phép chia và kết quả không nguyên không được phép.",
+  "helpTimeAndPoints": "Thời gian và điểm số",
+  "helpTimeRule1": "• Bạn có 30 giây. Chạm Kiểm tra để thử.",
+  "helpTimeRule2": "• Hết giờ, bạn mất 10 điểm và đồng hồ đếm lại.",
+  "helpTimeRule3": "• Mỗi ký hiệu trong súp có điểm riêng: + − × ÷, làm tròn xuống (floor) và làm tròn lên (ceiling) được 10 điểm; lũy thừa (× ×), căn bậc (roots) được 20 điểm; ! và chia lấy dư (modulo) được 30 điểm. Dấu ngoặc không tính điểm.",
+  "helpUnderstood": "Đã hiểu",
+  "digitsPageTitle": "Chọn 4 chữ số",
+  "digitsPageStart": "Bắt đầu",
+  "errorNoEquals": "Thiếu dấu =",
+  "errorManyEquals": "Chỉ dùng một dấu =",
+  "errorEmptySide": "Cả hai vế của dấu = đều phải có nội dung",
+  "errorMissingOperator": "Thiếu toán tử giữa hai số",
+  "errorBadSyntax": "Biểu thức không hợp lệ (kiểm tra toán tử và dấu ngoặc)",
+  "errorDivisionByZero": "Chia cho không",
+  "errorNonIntegerDivision": "Phép chia không nguyên không được phép ở cấp độ này",
+  "errorNotInteger": "Kết quả không nguyên không được phép ở cấp độ này",
+  "errorBadFactorial": "Giai thừa chỉ áp dụng cho số nguyên không âm",
+  "errorUndefined": "Phép tính này không có kết quả hợp lệ",
+
+  "skipNumberTitle": "Bỏ qua số này?",
+  "skipNumberMessage": "Bạn mất {points} điểm và nhận một số khác.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Hủy",
+  "skip": "Bỏ qua",
+  "timeoutMessage": "Hết giờ: -{points} điểm",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Số tiếp theo",
+  "ok": "OK",
+  "wellDone": "Làm tốt lắm!",
+  "correctEquality": "Bạn đã tạo một đẳng thức đúng.",
+  "correctTitle": "Chính xác!",
+  "correctScoreMessage": "Đẳng thức đúng. +{points} điểm",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Giới hạn tối đa {maxOperators} toán tử trong súp",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Hai vế khác nhau",
+  "noodlePlate": "Đĩa mì: kéo vào súp ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Về màn hình bắt đầu",
+  "timeRemaining": "Thời gian: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Điểm: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Giải thích",
+  "clear": "Xóa",
+  "verify": "Kiểm tra",
+  "skipWithPenalty": "Bỏ qua (-{points} điểm)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

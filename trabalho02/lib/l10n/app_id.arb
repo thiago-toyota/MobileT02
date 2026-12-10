@@ -1,0 +1,211 @@
+{
+  "@@locale": "id",
+  
+  "loadingSoup": "Menyiapkan sup...",
+  "loadError": "Tidak dapat memuat angka yang sudah kamu selesaikan.",
+  "tryAgain": "Coba lagi",
+  "alreadySolvedTitle": "Kamu sudah menyelesaikan angka ini",
+  "alreadySolvedMessage": "Kamu sudah menyelesaikan angka {digits}. Ingin menyelesaikannya lagi?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Selesaikan lagi",
+  "chooseAnother": "Pilih yang lain",
+  "account": "Akun",
+  "email": "E-mail: ",
+  "language": "Bahasa", 
+  "logout": "Keluar dari akun",
+  "systemLanguage": "Bahasa sistem",
+  "music": "Musik",
+  "backgroundMusic": "Musik latar",
+  "tutorialWelcome": "Selamat datang di tutorial",
+  "tutorialObjective": "Tujuan: gunakan 4 digit, selalu dalam urutan kemunculannya, untuk menyusun kesamaan (persamaan). Di sini digitnya adalah 2 3 3 3.",
+  "example": "Contoh:",
+  "tutorialEqualityCorrect": "Kedua sisinya bernilai 6, jadi persamaannya benar.",
+  "tutorialStep1": "• Seret mi dari piring ke ruang kosong di antara digit.",
+  "tutorialStep2": "• Letakkan = dan operator: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Untuk mengeluarkan mi dari sup, seret ke luar.",
+  "tutorialStep4": "• Jika menurutmu sudah benar, ketuk Periksa.",
+  "tutorialStep5": "• Di sini tidak ada batas waktu maupun poin: silakan bereksperimen.",
+  "showExampleInSoup": "Lihat contoh di sup",
+  "understood": "Mengerti",
+  "chickenBroth": "Kaldu ayam",
+  "blue": "Biru",
+  "green": "Hijau",
+  "red": "Merah",
+  "purple": "Ungu",
+  "orange": "Oranye",
+  "turquoise": "Turquoise",
+  "brown": "Cokelat",
+  "blueGrey": "Biru keabu-abuan",
+  "pink": "Merah muda",
+  "chooseMode": "Pilih mode",
+  "educational": "Edukatif",
+  "tutorialStepByStep": "Tutorial dengan contoh langkah demi langkah",
+  "specific": "Spesifik",
+  "chooseFourDigits": "Kamu memilih 4 digit",
+  "random": "Acak",
+  "gameChoosesFourDigits": "Permainan memilih 4 digit secara acak",
+  "close": "Tutup",
+  "settings": "Pengaturan",
+  "appearance": "Tampilan",
+  "appTheme": "Tema aplikasi",
+  "system": "Sistem",
+  "light": "Terang",
+  "dark": "Gelap",
+  "typography": "Tipografi",
+  "fontSize": "Ukuran font",
+  "small": "Kecil",
+  "medium": "Sedang",
+  "large": "Besar",
+  "fontFamily": "Keluarga font",
+  "font": "Font",
+  "preview": "Pratinjau",
+  "previewTitle": "Sup hitungan sudah siap!",
+  "previewDescription": "Ini adalah pratinjau tipografi yang dipilih.",
+  "appColors": "Warna aplikasi",
+  "chooseSeedColor": "Pilih warna dasar",
+  "seedColorDescription": "Warna yang dipilih akan digunakan untuk membuat palet warna aplikasi.",
+  "selectedColor": "Warna terpilih: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Kustom",
+  "disableMusic": "Matikan musik",
+  "enableMusic": "Aktifkan musik",
+  "restoreDefaultSettings": "Pulihkan pengaturan default",
+  "@@locale": "id",
+  "close": "Tutup",
+  "chooseMode": "Pilih mode",
+  "educational": "Edukatif",
+  "tutorialStepByStep": "Tutorial dengan contoh langkah demi langkah",
+  "specific": "Spesifik",
+  "chooseFourDigits": "Kamu memilih 4 digit",
+  "random": "Acak",
+  "gameChoosesFourDigits": "Permainan memilih 4 digit secara acak",
+  "appTitle": "Sup Hitungan",
+  "levelPageTitle": "Pilih level",
+  "levelEasy": "Mudah",
+  "levelMedium": "Menengah",
+  "levelAdvanced": "Lanjutan",
+  "levelHard": "Sulit",
+  "helpTitle": "Cara bermain",
+  "helpObjective": "Tujuan: menyusun kesamaan menggunakan 4 digit sesuai urutan kemunculannya. Contoh: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Seret mi dari piring ke sup — sebelum, sesudah, atau di antara digit.",
+  "helpRule2": "• Untuk menghapus mi, seret ke luar sup.",
+  "helpRule3": "• Kamu bisa memakai hingga 9 simbol secara keseluruhan, termasuk tanda kurung dan tanda =.",
+  "helpRule4": "• Dua digit bersebelahan tidak membentuk angka yang lebih besar: harus ada operator di antaranya.",
+  "helpRule5": "• Di level Mudah dan Menengah, dua × berurutan (× ×) bernilai pangkat.",
+  "helpRule6": "• Di luar level Mudah, pembagian dan hasil bukan bilangan bulat tidak diperbolehkan.",
+  "helpTimeAndPoints": "Waktu dan poin",
+  "helpTimeRule1": "• Kamu punya waktu 30 detik. Ketuk Periksa untuk menguji.",
+  "helpTimeRule2": "• Jika waktu habis, kamu kehilangan 10 poin dan timer dimulai ulang.",
+  "helpTimeRule3": "• Setiap simbol di sup bernilai poin: + − × ÷, floor dan ceiling bernilai 10; pangkat (× ×), akar bernilai 20; ! dan modulo bernilai 30. Tanda kurung tidak bernilai poin.",
+  "helpUnderstood": "Mengerti",
+  "digitsPageTitle": "Pilih 4 digit",
+  "digitsPageStart": "Mulai",
+  "errorNoEquals": "Tanda = tidak ada",
+  "errorManyEquals": "Gunakan hanya satu tanda =",
+  "errorEmptySide": "Kedua sisi tanda = harus berisi sesuatu",
+  "errorMissingOperator": "Ada operator yang hilang di antara dua angka",
+  "errorBadSyntax": "Ekspresi tidak valid (periksa operator dan tanda kurung)",
+  "errorDivisionByZero": "Pembagian dengan nol",
+  "errorNonIntegerDivision": "Pembagian bukan bilangan bulat tidak diperbolehkan di level ini",
+  "errorNotInteger": "Hasil bukan bilangan bulat tidak diperbolehkan di level ini",
+  "errorBadFactorial": "Faktorial hanya berlaku untuk bilangan bulat non-negatif",
+  "errorUndefined": "Perhitungan ini tidak memiliki hasil yang valid",
+
+  "skipNumberTitle": "Lewati angka ini?",
+  "skipNumberMessage": "Kamu kehilangan {points} poin dan mendapatkan angka lain.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Batal",
+  "skip": "Lewati",
+  "timeoutMessage": "Waktu habis: -{points} poin",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Angka berikutnya",
+  "ok": "OK",
+  "wellDone": "Bagus sekali!",
+  "correctEquality": "Kamu menyusun kesamaan yang benar.",
+  "correctTitle": "Tepat!",
+  "correctScoreMessage": "Kesamaan benar. +{points} poin",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Batas {maxOperators} operator di sup",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Kedua sisi berbeda",
+  "noodlePlate": "Piring mi: seret ke sup ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Kembali ke awal",
+  "educational": "Edukatif",
+  "timeRemaining": "Waktu: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Skor: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Penjelasan",
+  "clear": "Hapus",
+  "verify": "Periksa",
+  "skipWithPenalty": "Lewati (-{points} poin)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

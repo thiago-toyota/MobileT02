@@ -32,6 +32,12 @@ class AppLocalizationsPt extends AppLocalizations {
   String get chooseAnother => 'Escolher outro';
 
   @override
+  String get account => 'Conta';
+
+  @override
+  String get email => 'E-mail: ';
+
+  @override
   String get language => 'Idioma';
 
   @override

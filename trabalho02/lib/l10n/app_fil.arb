@@ -1,0 +1,211 @@
+{
+  "@@locale": "fil",
+  
+  "loadingSoup": "Inihahanda ang sopas...",
+  "loadError": "Hindi ma-load ang iyong mga nasagutang numero.",
+  "tryAgain": "Subukan ulit",
+  "alreadySolvedTitle": "Nasagutan mo na ang numerong ito",
+  "alreadySolvedMessage": "Nasagutan mo na ang numerong {digits}. Gusto mo bang sagutan ulit?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Sagutan ulit",
+  "chooseAnother": "Pumili ng iba",
+  "account": "Kuwenta",
+  "email": "E-mail: ",
+  "language": "Wika", 
+  "logout": "Mag-log out",
+  "systemLanguage": "Wika ng system",
+  "music": "Musika",
+  "backgroundMusic": "Background music",
+  "tutorialWelcome": "Maligayang pagdating sa tutorial",
+  "tutorialObjective": "Layunin: gamitin ang 4 na digit, sa eksaktong pagkakasunod-sunod nila, upang makabuo ng pagkakapantay (equality). Narito ang mga digit: 2 3 3 3.",
+  "example": "Halimbawa:",
+  "tutorialEqualityCorrect": "Parehong 6 ang magkabilang panig, kaya tama ang equality.",
+  "tutorialStep1": "• I-drag ang mga pansit mula sa plato papunta sa mga patlang sa pagitan ng mga digit.",
+  "tutorialStep2": "• Ilagay ang = at ang mga operator: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Upang mag-alis ng pansit mula sa sopas, i-drag ito palabas.",
+  "tutorialStep4": "• Kapag sa tingin mo ay tama na, i-tap ang I-verify.",
+  "tutorialStep5": "• Walang oras at walang puntos dito: huwag mag-atubiling mag-eksperimento.",
+  "showExampleInSoup": "Ipakita ang halimbawa sa sopas",
+  "understood": "Naintindihan ko",
+  "chickenBroth": "Sabaw ng manok",
+  "blue": "Asul",
+  "green": "Berde",
+  "red": "Pula",
+  "purple": "Lila",
+  "orange": "Kahel",
+  "turquoise": "Turkesa",
+  "brown": "Kayumanggi",
+  "blueGrey": "Asul-abo",
+  "pink": "Rosas",
+  "chooseMode": "Pumili ng mode",
+  "educational": "Pang-edukasyon",
+  "tutorialStepByStep": "Tutorial na may hakbang-hakbang na halimbawa",
+  "specific": "Partikular",
+  "chooseFourDigits": "Ikaw ang pipili ng 4 na digit",
+  "random": "Random",
+  "gameChoosesFourDigits": "Ang laro ang pipili ng 4 na digit",
+  "close": "Isara",
+  "settings": "Mga Setting",
+  "appearance": "Hitsura",
+  "appTheme": "Tema ng app",
+  "system": "System",
+  "light": "Maliwanag",
+  "dark": "Madilim",
+  "typography": "Tipograpiya",
+  "fontSize": "Laki ng font",
+  "small": "Maliit",
+  "medium": "Katamtaman",
+  "large": "Malaki",
+  "fontFamily": "Pamilya ng font",
+  "font": "Font",
+  "preview": "Preview",
+  "previewTitle": "Handa na ang sopas ng mga kwenta!",
+  "previewDescription": "Isa itong pagpapakita ng napiling tipograpiya.",
+  "appColors": "Mga kulay ng app",
+  "chooseSeedColor": "Pumili ng base color",
+  "seedColorDescription": "Gagamitin ang napiling kulay upang mabuo ang color palette ng app.",
+  "selectedColor": "Napiling kulay: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Custom",
+  "disableMusic": "I-off ang musika",
+  "enableMusic": "I-on ang musika",
+  "restoreDefaultSettings": "Ibalik sa default na mga setting",
+  "@@locale": "fil",
+  "close": "Isara",
+  "chooseMode": "Pumili ng mode",
+  "educational": "Pang-edukasyon",
+  "tutorialStepByStep": "Tutorial na may hakbang-hakbang na halimbawa",
+  "specific": "Partikular",
+  "chooseFourDigits": "Ikaw ang pipili ng 4 na digit",
+  "random": "Random",
+  "gameChoosesFourDigits": "Ang laro ang pipili ng 4 na digit",
+  "appTitle": "Sopas ng Kwenta",
+  "levelPageTitle": "Piliin ang antas",
+  "levelEasy": "Madali",
+  "levelMedium": "Katamtaman",
+  "levelAdvanced": "Advanced",
+  "levelHard": "Mahirap",
+  "helpTitle": "Paano maglaro",
+  "helpObjective": "Layunin: bumuo ng equality gamit ang 4 na digit sa pagkakasunod-sunod na lumalabas ang mga ito. Halimbawa: 3 × 2 = 3 + 3.",
+  "helpRule1": "• I-drag ang mga pansit mula sa plato papunta sa sopas — bago, pagkatapos, o sa pagitan ng mga digit.",
+  "helpRule2": "• Upang mag-alis ng pansit, i-drag ito palabas ng sopas.",
+  "helpRule3": "• Maaari kang gumamit ng hanggang 9 na simbolo sa kabuuan, kasama ang mga panaklong at ang = sign.",
+  "helpRule4": "• Ang dalawang digit na magkatabi ay hindi bumubuo ng mas malaking numero: kailangan ng operator sa pagitan nila.",
+  "helpRule5": "• Sa mga antas na Madali at Katamtaman, ang dalawang magkasunod na × (× ×) ay katumbas ng exponent (power).",
+  "helpRule6": "• Sa labas ng antas na Madali, hindi pinapayagan ang division at mga hindi buumbilang (non-integer) na sagot.",
+  "helpTimeAndPoints": "Oras at mga puntos",
+  "helpTimeRule1": "• Mayroon kang 30 segundo. I-tap ang I-verify upang subukan.",
+  "helpTimeRule2": "• Kapag naubos ang oras, mawawalan ka ng 10 puntos at magre-reset ang timer.",
+  "helpTimeRule3": "• May puntos ang bawat simbolo sa sopas: + − × ÷, floor at ceiling ay 10 puntos; exponent (× ×), roots ay 20 puntos; ! at modulo ay 30 puntos. Walang puntos ang mga panaklong.",
+  "helpUnderstood": "Naintindihan ko",
+  "digitsPageTitle": "Piliin ang 4 na digit",
+  "digitsPageStart": "Magsimula",
+  "errorNoEquals": "KulAng ng = sign",
+  "errorManyEquals": "Gumamit lamang ng isang = sign",
+  "errorEmptySide": "Dapat may laman ang magkabilang panig ng =",
+  "errorMissingOperator": "May kulang na operator sa pagitan ng dalawang numero",
+  "errorBadSyntax": "Hindi wastong expression (suriin ang mga operator at panaklong)",
+  "errorDivisionByZero": "Paghahati sa zero",
+  "errorNonIntegerDivision": "Hindi pinapayagan ang hindi buumbilang na division sa antas na ito",
+  "errorNotInteger": "Hindi pinapayagan ang hindi buumbilang na sagot sa antas na ito",
+  "errorBadFactorial": "Para lamang sa mga hindi negatibong buumbilang ang factorial",
+  "errorUndefined": "Walang wastong resulta ang kwentang ito",
+
+  "skipNumberTitle": "Laktawan ang numerong ito?",
+  "skipNumberMessage": "Mawawalan ka ng {points} puntos at makakakuha ng ibang numero.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Kanselahin",
+  "skip": "Laktawan",
+  "timeoutMessage": "Ubos na ang oras: -{points} puntos",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Susunod na numero",
+  "ok": "OK",
+  "wellDone": "Magaling!",
+  "correctEquality": "Nakabuo ka ng tamang equality.",
+  "correctTitle": "Tama!",
+  "correctScoreMessage": "Tama ang equality. +{points} puntos",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Hanggang {maxOperators} operator lang sa sopas",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "Magkaiba ang magkabilang panig",
+  "noodlePlate": "Plato ng pansit: i-drag sa sopas ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Bumalik sa simula",
+  "educational": "Pang-edukasyon",
+  "timeRemaining": "Oras: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Puntos: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Paliwanag",
+  "clear": "I-clear",
+  "verify": "I-verify",
+  "skipWithPenalty": "Laktawan (-{points} puntos)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

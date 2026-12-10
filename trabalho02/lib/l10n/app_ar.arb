@@ -1,0 +1,211 @@
+{
+  "@@locale": "ar",
+  
+  "loadingSoup": "جارٍ تحضير الحساء...",
+  "loadError": "تعذّر تحميل الأرقام التي قمت بحلّها.",
+  "tryAgain": "حاول مجدداً",
+  "alreadySolvedTitle": "لقد قمت بحلّ هذا الرقم مسبقاً",
+  "alreadySolvedMessage": "لقد قمت بحلّ الرقم {digits} مسبقاً. هل تريد حلّه مرة أخرى؟",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "حلّ مرة أخرى",
+  "chooseAnother": "اختر رقماً آخر",
+  "account": "حساب",
+  "email": "بريد إلكتروني: ",
+  "language": "اللغة", 
+  "logout": "تسجيل الخروج",
+  "systemLanguage": "لغة النظام",
+  "music": "الموسيقى",
+  "backgroundMusic": "موسيقى الخلفية",
+  "tutorialWelcome": "مرحباً بك في الشرح التعليمي",
+  "tutorialObjective": "الهدف: استخدام الأرقام الأربعة بالترتيب الذي تظهر به لتكوين معادلة متساوية. الأرقام هنا هي 2 3 3 3.",
+  "example": "مثال:",
+  "tutorialEqualityCorrect": "الطرفان يساويان 6، لذا فالمعادلة صحيحة.",
+  "tutorialStep1": "• اسحب حبات المعكرونة من الطبق إلى المسافات بين الأرقام.",
+  "tutorialStep2": "• ضع علامة = والمعاملات الحسابية: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• لإزالة حبة معكرونة من الحساء، اسحبها إلى الخارج.",
+  "tutorialStep4": "• عندما تظن أن الحل صحيح، اضغط على تحقّق.",
+  "tutorialStep5": "• لا يوجد هنا وقت ولا نقاط: خذ راحتك في التجربة.",
+  "showExampleInSoup": "عرض المثال في الحساء",
+  "understood": "فهمت",
+  "chickenBroth": "مرق الدجاج",
+  "blue": "أزرق",
+  "green": "أخضر",
+  "red": "أحمر",
+  "purple": "بنفسجي",
+  "orange": "برتقالي",
+  "turquoise": "فيروزي",
+  "brown": "بني",
+  "blueGrey": "أزرق رمادي",
+  "pink": "وردي",
+  "chooseMode": "اختر النمط",
+  "educational": "تعليمي",
+  "tutorialStepByStep": "شرح تعليمي مع مثال خطوة بخطوة",
+  "specific": "محدّد",
+  "chooseFourDigits": "أنت تختار الأرقام الأربعة",
+  "random": "عشوائي",
+  "gameChoosesFourDigits": "اللعبة تختار الأرقام الأربعة عشوائياً",
+  "close": "إغلاق",
+  "settings": "الإعدادات",
+  "appearance": "المظهر",
+  "appTheme": "سمة التطبيق",
+  "system": "النظام",
+  "light": "فاتح",
+  "dark": "داكن",
+  "typography": "الخطوط والطباعة",
+  "fontSize": "حجم الخط",
+  "small": "صغير",
+  "medium": "متوسط",
+  "large": "كبير",
+  "fontFamily": "عائلة الخط",
+  "font": "الخط",
+  "preview": "معاينة",
+  "previewTitle": "حساء العمليات الحسابية جاهز!",
+  "previewDescription": "هذا عرض توضيحي للخط المختار.",
+  "appColors": "ألوان التطبيق",
+  "chooseSeedColor": "اختر لوناً أساسياً",
+  "seedColorDescription": "سيُستخدم اللون المختار لتوليد لوحة ألوان التطبيق.",
+  "selectedColor": "اللون المختار: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "مخصّص",
+  "disableMusic": "إيقاف الموسيقى",
+  "enableMusic": "تشغيل الموسيقى",
+  "restoreDefaultSettings": "استعادة الإعدادات الافتراضية",
+  "@@locale": "ar",
+  "close": "إغلاق",
+  "chooseMode": "اختر النمط",
+  "educational": "تعليمي",
+  "tutorialStepByStep": "شرح تعليمي مع مثال خطوة بخطوة",
+  "specific": "محدّد",
+  "chooseFourDigits": "أنت تختار الأرقام الأربعة",
+  "random": "عشوائي",
+  "gameChoosesFourDigits": "اللعبة تختار الأرقام الأربعة عشوائياً",
+  "appTitle": "حساء الحساب",
+  "levelPageTitle": "اختر المستوى",
+  "levelEasy": "سهل",
+  "levelMedium": "متوسط",
+  "levelAdvanced": "متقدّم",
+  "levelHard": "صعب",
+  "helpTitle": "كيفية اللعب",
+  "helpObjective": "الهدف: تكوين معادلة متساوية باستخدام الأرقام الأربعة بالترتيب الذي تظهر به. مثال: 3 × 2 = 3 + 3.",
+  "helpRule1": "• اسحب حبات المعكرونة من الطبق إلى الحساء، قبل الأرقام أو بعدها أو بينها.",
+  "helpRule2": "• لإزالة حبة معكرونة، اسحبها إلى خارج الحساء.",
+  "helpRule3": "• يمكنك استخدام ما يصل إلى 9 رموز إجمالاً، بما في ذلك الأقواس وعلامة =.",
+  "helpRule4": "• رقمان متجاوران لا يكوّنان عدداً أكبر: يلزم وضع معامل حسابي بينهما.",
+  "helpRule5": "• في المستويين السهل والمتوسط، علامتا × متتاليتان (× ×) تعادلان أُسّاً (قوة).",
+  "helpRule6": "• خارج المستوى السهل، لا يُسمح بالقسمة ولا بالنتائج غير الصحيحة (الكسور/العشرية).",
+  "helpTimeAndPoints": "الوقت والنقاط",
+  "helpTimeRule1": "• لديك 30 ثانية. اضغط على تحقّق لاختبار حلك.",
+  "helpTimeRule2": "• إذا انتهى الوقت، ستفقد 10 نقاط ويُعاد ضبط المؤقّت.",
+  "helpTimeRule3": "• كل رمز في الحساء له نقاط: + − × ÷ والتقريب للأسفل وللأعلى تساوي 10 نقاط؛ الأسّ (× ×) والجذور تساوي 20 نقطة؛ ! وباقي القسمة (المودولو) يساوي 30 نقطة. الأقواس لا تمنح نقاطاً.",
+  "helpUnderstood": "فهمت",
+  "digitsPageTitle": "اختر الأرقام الأربعة",
+  "digitsPageStart": "ابدأ",
+  "errorNoEquals": "علامة = مفقودة",
+  "errorManyEquals": "استخدم علامة = واحدة فقط",
+  "errorEmptySide": "يجب أن يحتوي طرفا علامة = على تعبير",
+  "errorMissingOperator": "يوجد معامل حسابي مفقود بين رقمين",
+  "errorBadSyntax": "تعبير غير صالح (تحقّق من المعاملات الحسابية والأقواس)",
+  "errorDivisionByZero": "القسمة على صفر",
+  "errorNonIntegerDivision": "القسمة غير الصحيحة غير مسموحة في هذا المستوى",
+  "errorNotInteger": "النتيجة غير الصحيحة غير مسموحة في هذا المستوى",
+  "errorBadFactorial": "العاملي (!) معرّف للأعداد الصحيحة غير السالبة فقط",
+  "errorUndefined": "هذا الحساب ليس له قيمة صحيحة معرّفة",
+
+  "skipNumberTitle": "تخطّي هذا الرقم؟",
+  "skipNumberMessage": "ستفقد {points} نقاط وتحصل على رقم آخر.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "إلغاء",
+  "skip": "تخطّي",
+  "timeoutMessage": "انتهى الوقت: -{points} نقاط",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "الرقم التالي",
+  "ok": "حسناً",
+  "wellDone": "أحسنت!",
+  "correctEquality": "لقد كوّنت معادلة صحيحة.",
+  "correctTitle": "صحيح!",
+  "correctScoreMessage": "المعادلة صحيحة. +{points} نقاط",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "الحد الأقصى للمعاملات الحسابية في الحساء هو {maxOperators}",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "الطرفان غير متساويين",
+  "noodlePlate": "طبق المعكرونة: اسحب إلى الحساء ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "العودة إلى البداية",
+  "educational": "تعليمي",
+  "timeRemaining": "الوقت: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "النقاط: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "الشرح",
+  "clear": "مسح",
+  "verify": "تحقّق",
+  "skipWithPenalty": "تخطّي (-{points} نقاط)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

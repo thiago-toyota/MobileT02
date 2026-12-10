@@ -1,0 +1,201 @@
+{
+  "@@locale": "pnb",
+
+  "loadingSoup": "سوپ تیار کیتا جا رہیا اے...",
+  "loadError": "تہاڈے حل کیتے گئے نمبر لوڈ نہیں ہو سکے۔",
+  "tryAgain": "فیر کوشش کرو",
+  "alreadySolvedTitle": "تساں ایہہ نمبر پہلاں ای حل کر چکے او",
+  "alreadySolvedMessage": "تساں نمبر {digits} پہلاں ای حل کر چکے او۔ کیہہ تساں ایہنوں فیر حل کرنا چاہندے او؟",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "فیر حل کرو",
+  "chooseAnother": "کوئی ہور چݨو",
+  "account": "اکاؤنٹ",
+  "email": "ای میل: ",
+  "language": "بولی",
+  "logout": "اکاؤنٹ توں باہر نکلو",
+  "systemLanguage": "سسٹم دی بولی",
+  "music": "سنگیت",
+  "backgroundMusic": "پچھوکڑ سنگیت",
+  "tutorialWelcome": "ٹیوٹوریل وچ جی آیاں نوں",
+  "tutorialObjective": "مقصد: برابر دا نشان (=) بݨاؤݨ لئی 4 ہندسے اوسے ترتیب نال ورتو جس ترتیب وچ اوہ دسدے نیں۔ ایتھے ہندسے 2 3 3 3 نیں۔",
+  "example": "مثال:",
+  "tutorialEqualityCorrect": "دووے پاسے 6 آؤندے نیں، ایس لئی برابری ٹھیک اے۔",
+  "tutorialStep1": "• پلیٹ توں نُوڈل کھچ کے ہندسیاں دے وچکار خالی تھاواں تے رکھو۔",
+  "tutorialStep2": "• = دا نشان تے آپریٹر لاؤ: 2 ? 3 ? 3 ? 3۔",
+  "tutorialStep3": "• سوپ وچوں کوئی نُوڈل کڈھݨ لئی، اوہنوں باہر کھچو۔",
+  "tutorialStep4": "• جدوں تہانوں لگے کہ ٹھیک اے، تے پڑتال کرو تے ٹیپ کرو۔",
+  "tutorialStep5": "• ایتھے کوئی ویلہ یا پوائنٹ نہیں نیں: بے فکر ہو کے تجربہ کرو۔",
+  "showExampleInSoup": "سوپ وچ مثال ویکھو",
+  "understood": "سمجھ آ گئی",
+  "chickenBroth": "ککڑ دی یخنی",
+  "blue": "نیلا",
+  "green": "ہرا",
+  "red": "رتا",
+  "purple": "جامݨی",
+  "orange": "مالٹے ورگا",
+  "turquoise": "فیروزی",
+  "brown": "بھورا",
+  "blueGrey": "نیلا سرمئی",
+  "pink": "گلابی",
+  "chooseMode": "موڈ چݨو",
+  "educational": "سکھیا والا",
+  "tutorialStepByStep": "قدم بہ قدم مثال نال ٹیوٹوریل",
+  "specific": "خاص",
+  "chooseFourDigits": "تساں 4 ہندسے چݨدے او",
+  "random": "بے ترتیب",
+  "gameChoosesFourDigits": "کھیڈ 4 ہندسے چݨدی اے",
+  "close": "بند کرو",
+  "settings": "سیٹنگز",
+  "appearance": "دکھ",
+  "appTheme": "ایپ تھیم",
+  "system": "سسٹم",
+  "light": "چانݨا",
+  "dark": "ہنیرا",
+  "typography": "لکھت دی سجاوٹ",
+  "fontSize": "اکھر دا ناپ",
+  "small": "ننھا",
+  "medium": "درمیانہ",
+  "large": "وڈا",
+  "fontFamily": "اکھر ٹبر",
+  "font": "فونٹ",
+  "preview": "مُڈھلی جھلک",
+  "previewTitle": "حساب دا سوپ تیار اے!",
+  "previewDescription": "ایہہ چݨے گئے اکھر سٹائل دا اک نمونہ اے۔",
+  "appColors": "ایپ دے رنگ",
+  "chooseSeedColor": "اک مُڈھلا رنگ چݨو",
+  "seedColorDescription": "چݨیا ہویا رنگ ایپ دی رنگت بݨاؤݨ لئی ورتیا جاوے گا۔",
+  "selectedColor": "چݨیا گیا رنگ: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "اپݨی مرضی دا",
+  "disableMusic": "سنگیت بند کرو",
+  "enableMusic": "سنگیت چالو کرو",
+  "restoreDefaultSettings": "مُڈھلیاں سیٹنگز بحال کرو",
+  "appTitle": "حساب دا سوپ",
+  "levelPageTitle": "پدھر چݨو",
+  "levelEasy": "سوکھا",
+  "levelMedium": "درمیانہ",
+  "levelAdvanced": "اگلا پدھر",
+  "levelHard": "اوکھا",
+  "helpTitle": "کھیڈݨ دا طریقہ",
+  "helpObjective": "مقصد: 4 ہندسے اوسے ترتیب نال ورت کے اک برابری بݨاؤݨی جس وچ اوہ دسدے نیں۔ مثال: 3 × 2 = 3 + 3۔",
+  "helpRule1": "• پلیٹ توں نُوڈل کھچ کے سوپ وچ پاؤ، ہندسیاں توں پہلاں، بعد وچ یا وچکار۔",
+  "helpRule2": "• کوئی نُوڈل کڈھݨ لئی، اوہنوں سوپ توں باہر کھچو۔",
+  "helpRule3": "• تساں بریکٹاں تے = دے نشان سمیت کل 9 نشان ورت سکدے او۔",
+  "helpRule4": "• نال نال کھڑے دو ہندسے وڈا نمبر نہیں بݨاؤندے: ایہناں دے وچکار اک آپریٹر چاہیدا اے۔",
+  "helpRule5": "• سوکھے تے درمیانے پدھراں وچ، نال نال دو × (× ×) اک طاقت (پاور) گݨے جاندے نیں۔",
+  "helpRule6": "• سوکھے پدھر توں بغیر، ونڈ تے غیر مکمل عدد (نان-انٹیجر) نتیجے نہیں ورتے جا سکدے۔",
+  "helpTimeAndPoints": "ویلہ تے پوائنٹ",
+  "helpTimeRule1": "• تہاڈے کول 30 سیکنڈ نیں۔ پرکھݨ لئی پڑتال کرو تے ٹیپ کرو۔",
+  "helpTimeRule2": "• جے ویلہ مک جاوے، تے تہاڈے 10 پوائنٹ کٹ لئے جاندے نیں تے گھڑی مڑ شروع ہوندی اے۔",
+  "helpTimeRule3": "• سوپ وچ ہر نشان دے پوائنٹ نیں: + − × ÷ فلور تے سیلنگ دے 10 پوائنٹ نیں؛ طاقت (× ×)، جڑھاں (روٹس) دے 20 پوائنٹ نیں؛ ! تے ماڈیولو دے 30 پوائنٹ نیں۔ بریکٹاں دا کوئی پوائنٹ نہیں۔",
+  "helpUnderstood": "سمجھ آ گئی",
+  "digitsPageTitle": "4 ہندسے چݨو",
+  "digitsPageStart": "شروع کرو",
+  "errorNoEquals": "= دا نشان نہیں لبھیا",
+  "errorManyEquals": "صرف اک = دا نشان ورتو",
+  "errorEmptySide": "= دے دووے پاسے کجھ ہونا چاہیدا اے",
+  "errorMissingOperator": "دو نمبراں دے وچکار اک آپریٹر نہیں اے",
+  "errorBadSyntax": "غلط لکھی گئی عبارت (آپریٹر تے بریکٹ ویکھو)",
+  "errorDivisionByZero": "صفر نال ونڈ نہیں ہو سکدی",
+  "errorNonIntegerDivision": "ایس پدھر وچ غیر مکمل عدد ونڈ نہیں ورتی جا سکدی",
+  "errorNotInteger": "ایس پدھر وچ غیر مکمل عدد نتیجہ نہیں ورتیا جا سکدا",
+  "errorBadFactorial": "فیکٹوریل صرف غیر منفی مکمل عدداں لئی ٹھیک اے",
+  "errorUndefined": "ایس حساب دا کوئی ٹھیک نتیجہ نہیں اے",
+
+  "skipNumberTitle": "ایہہ نمبر چھڈݨا اے؟",
+  "skipNumberMessage": "تہاڈے {points} پوائنٹ کٹ لئے جاݨ گے تے تہانوں ہور نمبر ملے گا۔",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "منسوخ کرو",
+  "skip": "چھڈو",
+  "timeoutMessage": "ویلہ مک گیا: -{points} پوائنٹ",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "اگلا نمبر",
+  "ok": "ٹھیک اے",
+  "wellDone": "بہت ودھیا!",
+  "correctEquality": "تساں اک ٹھیک برابری بݨا لئی اے۔",
+  "correctTitle": "ٹھیک اے!",
+  "correctScoreMessage": "برابری ٹھیک اے۔ +{points} پوائنٹ",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "سوپ وچ ودھ توں ودھ {maxOperators} آپریٹر ورتے جا سکدے نیں",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "دووے پاسے وکھرے نیں",
+  "noodlePlate": "نُوڈل پلیٹ: سوپ وچ کھچو ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "شروع تے واپس جاؤ",
+  "timeRemaining": "ویلہ: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "سکور: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "وضاحت",
+  "clear": "صاف کرو",
+  "verify": "پڑتال کرو",
+  "skipWithPenalty": "چھڈو (-{points} پوائنٹ)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

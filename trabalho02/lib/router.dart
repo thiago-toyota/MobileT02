@@ -1,9 +1,12 @@
 // As páginas (rotas) do aplicativo.
+import 'dart:async';
 import 'dart:math';
 
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import 'account_page.dart';
 import 'digits_page.dart';
 import 'game_loader.dart';
 import 'level_page.dart';
@@ -12,10 +15,6 @@ import 'mode_page.dart';
 import 'settings_page.dart';
 import 'shell_page.dart';
 import 'soup_bowl.dart';
-
-import 'dart:async';
-import 'package:firebase_auth/firebase_auth.dart';
-
 
 // Monta uma página com fundo próprio e transição circular.
 // A página nova aparece dentro de um círculo que cresce a partir do centro
@@ -54,7 +53,8 @@ class _CircleReveal extends CustomClipper<Path> {
   @override
   Path getClip(Size size) {
     // Raio que cobre a tela toda: metade da diagonal.
-    final maxRadius = sqrt(size.width * size.width + size.height * size.height) / 2;
+    final maxRadius =
+        sqrt(size.width * size.width + size.height * size.height) / 2;
     return Path()
       ..addOval(
         Rect.fromCircle(
@@ -122,8 +122,7 @@ GoRouter buildRouter({required String initialLocation}) {
       // Login e cadastro (a tela do firebase_ui_auth faz os dois)
       GoRoute(
         path: '/login',
-        pageBuilder: (context, state) =>
-            _page(state, const LoginPage()),
+        pageBuilder: (context, state) => _page(state, const LoginPage()),
       ),
 
       // Demais páginas protegidas.
@@ -133,18 +132,15 @@ GoRouter buildRouter({required String initialLocation}) {
         routes: [
           GoRoute(
             path: '/modes',
-            pageBuilder: (context, state) =>
-                _page(state, const ModePage()),
+            pageBuilder: (context, state) => _page(state, const ModePage()),
           ),
           GoRoute(
             path: '/levels',
-            pageBuilder: (context, state) =>
-                _page(state, const LevelPage()),
+            pageBuilder: (context, state) => _page(state, const LevelPage()),
           ),
           GoRoute(
             path: '/digits',
-            pageBuilder: (context, state) =>
-                _page(state, const DigitsPage()),
+            pageBuilder: (context, state) => _page(state, const DigitsPage()),
           ),
           GoRoute(
             path: '/game',
@@ -155,6 +151,11 @@ GoRouter buildRouter({required String initialLocation}) {
             path: '/settings',
             pageBuilder: (context, state) =>
                 _page(state, const SettingsPage()),
+          ),
+          GoRoute(
+            path: '/account',
+            pageBuilder: (context, state) =>
+                _page(state, const AccountPage()),
           ),
         ],
       ),

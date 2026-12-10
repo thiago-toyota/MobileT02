@@ -1,0 +1,211 @@
+{
+  "@@locale": "it",
+  
+  "loadingSoup": "Preparazione della zuppa...",
+  "loadError": "Impossibile caricare i numeri risolti.",
+  "tryAgain": "Riprova",
+  "alreadySolvedTitle": "Hai già risolto questo numero",
+  "alreadySolvedMessage": "Hai già risolto il numero {digits}. Vuoi risolverlo di nuovo?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "solveAgain": "Risolvi di nuovo",
+  "chooseAnother": "Scegline un altro",
+  "account": "Account",
+  "email": "E-mail: ",
+  "language": "Lingua", 
+  "logout": "Esci dall'account",
+  "systemLanguage": "Lingua di sistema",
+  "music": "Musica",
+  "backgroundMusic": "Musica di sottofondo",
+  "tutorialWelcome": "Benvenuto al tutorial",
+  "tutorialObjective": "Obiettivo: usare le 4 cifre, sempre nell'ordine in cui appaiono, per formare un'uguaglianza. Qui le cifre sono 2 3 3 3.",
+  "example": "Esempio:",
+  "tutorialEqualityCorrect": "Entrambi i lati fanno 6, quindi l'uguaglianza è corretta.",
+  "tutorialStep1": "• Trascina la pastina dal piatto negli spazi tra le cifre.",
+  "tutorialStep2": "• Inserisci l'= e gli operatori: 2 ? 3 ? 3 ? 3.",
+  "tutorialStep3": "• Per togliere una pastina dalla zuppa, trascinala fuori.",
+  "tutorialStep4": "• Quando pensi che sia giusto, tocca Verifica.",
+  "tutorialStep5": "• Qui non ci sono né tempo né punti: sentiti libero di provare.",
+  "showExampleInSoup": "Vedi l'esempio nella zuppa",
+  "understood": "Capito",
+  "chickenBroth": "Brodo di pollo",
+  "blue": "Blu",
+  "green": "Verde",
+  "red": "Rosso",
+  "purple": "Viola",
+  "orange": "Arancione",
+  "turquoise": "Turchese",
+  "brown": "Marrone",
+  "blueGrey": "Blu-grigio",
+  "pink": "Rosa",
+  "chooseMode": "Scegli la modalità",
+  "educational": "Educativo",
+  "tutorialStepByStep": "Tutorial con un esempio passo dopo passo",
+  "specific": "Specifico",
+  "chooseFourDigits": "Scegli tu le 4 cifre",
+  "random": "Casuale",
+  "gameChoosesFourDigits": "Il gioco estrae le 4 cifre",
+  "close": "Chiudi",
+  "settings": "Impostazioni",
+  "appearance": "Aspetto",
+  "appTheme": "Tema dell'app",
+  "system": "Sistema",
+  "light": "Chiaro",
+  "dark": "Scuro",
+  "typography": "Tipografia",
+  "fontSize": "Dimensione carattere",
+  "small": "Piccolo",
+  "medium": "Medio",
+  "large": "Grande",
+  "fontFamily": "Famiglia di caratteri",
+  "font": "Carattere",
+  "preview": "Anteprima",
+  "previewTitle": "La zuppa di conti è pronta!",
+  "previewDescription": "Questa è una dimostrazione della tipografia selezionata.",
+  "appColors": "Colori dell'app",
+  "chooseSeedColor": "Scegli un colore base",
+  "seedColorDescription": "Il colore selezionato verrà utilizzato per generare la palette dell'app.",
+  "selectedColor": "Colore selezionato: {color}",
+  "@selectedColor": {
+    "placeholders": {
+      "color": {}
+    }
+  },
+  "custom": "Personalizzato",
+  "disableMusic": "Disattiva musica",
+  "enableMusic": "Attiva musica",
+  "restoreDefaultSettings": "Ripristina impostazioni predefinite",
+  "@@locale": "it",
+  "close": "Chiudi",
+  "chooseMode": "Scegli la modalità",
+  "educational": "Educativo",
+  "tutorialStepByStep": "Tutorial con un esempio passo dopo passo",
+  "specific": "Specifico",
+  "chooseFourDigits": "Scegli tu le 4 cifre",
+  "random": "Casuale",
+  "gameChoosesFourDigits": "Il gioco estrae le 4 cifre",
+  "appTitle": "Zuppa di Conti",
+  "levelPageTitle": "Scegli il livello",
+  "levelEasy": "Facile",
+  "levelMedium": "Intermedio",
+  "levelAdvanced": "Avanzato",
+  "levelHard": "Difficile",
+  "helpTitle": "Come giocare",
+  "helpObjective": "Obiettivo: formare un'uguaglianza usando le 4 cifre nell'ordine in cui appaiono. Esempio: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Trascina la pastina dal piatto nella zuppa, prima, dopo o tra le cifre.",
+  "helpRule2": "• Per togliere una pastina, trascinala fuori dalla zuppa.",
+  "helpRule3": "• Puoi usare fino a 9 simboli in totale, incluse le parentesi e il segno =.",
+  "helpRule4": "• Due cifre affiancate non formano un numero più grande: serve un operatore tra di loro.",
+  "helpRule5": "• Nei livelli Facile e Intermedio, due × consecutivi (× ×) valgono una potenza.",
+  "helpRule6": "• Fuori dal livello Facile, le divisioni e i risultati non interi non sono ammessi.",
+  "helpTimeAndPoints": "Tempo e punti",
+  "helpTimeRule1": "• Hai 30 secondi. Tocca Verifica per controllare.",
+  "helpTimeRule2": "• Se il tempo scade, perdi 10 punti e il timer si azzera.",
+  "helpTimeRule3": "• Ogni simbolo nella zuppa vale punti: + − × ÷ pavimento e soffitto valgono 10; potenza (× ×), radici valgono 20; ! e modulo valgono 30. Le parentesi non valgono nulla.",
+  "helpUnderstood": "Capito",
+  "digitsPageTitle": "Scegli le 4 cifre",
+  "digitsPageStart": "Inizia",
+  "errorNoEquals": "Manca il segno =",
+  "errorManyEquals": "Usa un solo segno =",
+  "errorEmptySide": "Entrambi i lati di = devono contenere qualcosa",
+  "errorMissingOperator": "Manca un operatore tra due numeri",
+  "errorBadSyntax": "Espressione non valida (controlla operatori e parentesi)",
+  "errorDivisionByZero": "Divisione per zero",
+  "errorNonIntegerDivision": "La divisione non intera non è consentita in questo livello",
+  "errorNotInteger": "Il risultato non intero non è consentito in questo livello",
+  "errorBadFactorial": "Il fattoriale vale solo per interi non negativi",
+  "errorUndefined": "Questo calcolo non ha un risultato valido",
+
+  "skipNumberTitle": "Saltare questo numero?",
+  "skipNumberMessage": "Perdi {points} punti e ricevi un altro numero.",
+  "@skipNumberMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "cancel": "Annulla",
+  "skip": "Salta",
+  "timeoutMessage": "Tempo scaduto: -{points} punti",
+  "@timeoutMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "nextNumber": "Prossimo numero",
+  "ok": "OK",
+  "wellDone": "Ben fatto!",
+  "correctEquality": "Hai formato un'uguaglianza corretta.",
+  "correctTitle": "Esatto!",
+  "correctScoreMessage": "L'uguaglianza è corretta. +{points} punti",
+  "@correctScoreMessage": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "operatorLimitMessage": "Limite di {maxOperators} operatori nella zuppa",
+  "@operatorLimitMessage": {
+    "placeholders": {
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "differentSides": "I due lati sono diversi",
+  "noodlePlate": "Piatto di pastina: trascina nella zuppa ({usedCount}/{maxOperators})",
+  "@noodlePlate": {
+    "placeholders": {
+      "usedCount": {
+        "type": "int"
+      },
+      "maxOperators": {
+        "type": "int"
+      }
+    }
+  },
+
+  "backToStart": "Torna all'inizio",
+  "educational": "Educativo",
+  "timeRemaining": "Tempo: {seconds}",
+  "@timeRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "score": "Punteggio: {points}",
+  "@score": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+
+  "explanation": "Spiegazione",
+  "clear": "Cancella",
+  "verify": "Verifica",
+  "skipWithPenalty": "Salta (-{points} punti)",
+  "@skipWithPenalty": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -9,8 +9,9 @@
   "alreadySolvedMessage": "You already solved {digits}. Do you want to solve it again?",
   "solveAgain": "Solve again",
   "chooseAnother": "Choose another",
-
-  "language": "Language", 
+  "account": "Account",
+  "language": "Language",
+  "email": "E-mail: ",
   "logout": "Sign out",
   "systemLanguage": "System language",
   "music": "Music",
