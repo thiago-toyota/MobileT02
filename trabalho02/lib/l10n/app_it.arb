@@ -207,5 +207,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Classifica",
+  "yourScore": "Il tuo punteggio",
+  "notRankedYet": "Risolvi un numero per entrare in classifica.",
+  "you": "tu",
+  "leaderboardError": "Impossibile caricare la classifica.",
+  "guest": "Ospite",
+  "playAsGuest": "Continua come ospite",
+  "guestNotice": "Come ospite non viene salvato nulla e non compari in classifica. Per cambiare, esci e accedi con un account."
 }

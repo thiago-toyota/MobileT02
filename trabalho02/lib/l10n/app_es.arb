@@ -200,5 +200,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Clasificación",
+  "yourScore": "Tu puntuación",
+  "notRankedYet": "Resuelve un número para entrar en la clasificación.",
+  "you": "tú",
+  "leaderboardError": "No se pudo cargar la clasificación.",
+  "guest": "Invitado",
+  "playAsGuest": "Entrar como invitado",
+  "guestNotice": "Como invitado, nada se guarda y no apareces en la clasificación. Para eso, cierra sesión e inicia con una cuenta."
 }

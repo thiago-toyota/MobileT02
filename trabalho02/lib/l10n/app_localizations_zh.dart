@@ -385,4 +385,28 @@ class AppLocalizationsZh extends AppLocalizations {
   String skipWithPenalty(int points) {
     return '跳过（-$points 分）';
   }
+
+  @override
+  String get leaderboard => '排行榜';
+
+  @override
+  String get yourScore => '你的得分';
+
+  @override
+  String get notRankedYet => '解出一个数字即可进入排行榜。';
+
+  @override
+  String get you => '你';
+
+  @override
+  String get leaderboardError => '无法加载排行榜。';
+
+  @override
+  String get guest => '访客';
+
+  @override
+  String get playAsGuest => '以访客身份继续';
+
+  @override
+  String get guestNotice => '以访客身份游玩时不会保存任何内容，也不会进入排行榜。如需更改，请退出登录后使用账号登录。';
 }

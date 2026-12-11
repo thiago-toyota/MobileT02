@@ -207,5 +207,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Papan peringkat",
+  "yourScore": "Skormu",
+  "notRankedYet": "Rampungna sawijining angka kanggo melu ing papan peringkat.",
+  "you": "kowe",
+  "leaderboardError": "Papan peringkat ora bisa dimuat.",
+  "guest": "Tamu",
+  "playAsGuest": "Terusake dadi tamu",
+  "guestNotice": "Dadi tamu, ora ana sing disimpen lan kowe ora melu peringkat. Kanggo ngowahi, metua banjur mlebua nganggo akun."
 }

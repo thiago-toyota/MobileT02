@@ -403,4 +403,29 @@ class AppLocalizationsPl extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Pomiń (-$points pkt)';
   }
+
+  @override
+  String get leaderboard => 'Ranking';
+
+  @override
+  String get yourScore => 'Twój wynik';
+
+  @override
+  String get notRankedYet => 'Rozwiąż liczbę, aby znaleźć się w rankingu.';
+
+  @override
+  String get you => 'ty';
+
+  @override
+  String get leaderboardError => 'Nie udało się wczytać rankingu.';
+
+  @override
+  String get guest => 'Gość';
+
+  @override
+  String get playAsGuest => 'Kontynuuj jako gość';
+
+  @override
+  String get guestNotice =>
+      'Jako gość nic nie jest zapisywane i nie trafiasz do rankingu. Aby to zmienić, wyloguj się i zaloguj na konto.';
 }

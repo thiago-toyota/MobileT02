@@ -197,5 +197,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Ranking",
+  "yourScore": "Twój wynik",
+  "notRankedYet": "Rozwiąż liczbę, aby znaleźć się w rankingu.",
+  "you": "ty",
+  "leaderboardError": "Nie udało się wczytać rankingu.",
+  "guest": "Gość",
+  "playAsGuest": "Kontynuuj jako gość",
+  "guestNotice": "Jako gość nic nie jest zapisywane i nie trafiasz do rankingu. Aby to zmienić, wyloguj się i zaloguj na konto."
 }

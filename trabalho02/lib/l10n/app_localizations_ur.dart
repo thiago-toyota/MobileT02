@@ -402,4 +402,29 @@ class AppLocalizationsUr extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'چھوڑیں (-$points پوائنٹس)';
   }
+
+  @override
+  String get leaderboard => 'لیڈر بورڈ';
+
+  @override
+  String get yourScore => 'آپ کا اسکور';
+
+  @override
+  String get notRankedYet => 'لیڈر بورڈ میں آنے کے لیے ایک نمبر حل کریں۔';
+
+  @override
+  String get you => 'آپ';
+
+  @override
+  String get leaderboardError => 'لیڈر بورڈ لوڈ نہیں ہو سکا۔';
+
+  @override
+  String get guest => 'مہمان';
+
+  @override
+  String get playAsGuest => 'مہمان کے طور پر جاری رکھیں';
+
+  @override
+  String get guestNotice =>
+      'مہمان کے طور پر کچھ بھی محفوظ نہیں ہوتا اور آپ رینکنگ میں شامل نہیں ہوتے۔ اسے بدلنے کے لیے سائن آؤٹ کر کے اکاؤنٹ سے سائن اِن کریں۔';
 }

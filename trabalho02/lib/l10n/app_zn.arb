@@ -207,5 +207,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "排行榜",
+  "yourScore": "你的得分",
+  "notRankedYet": "解出一个数字即可进入排行榜。",
+  "you": "你",
+  "leaderboardError": "无法加载排行榜。",
+  "guest": "访客",
+  "playAsGuest": "以访客身份继续",
+  "guestNotice": "以访客身份游玩时不会保存任何内容，也不会进入排行榜。如需更改，请退出登录后使用账号登录。"
 }

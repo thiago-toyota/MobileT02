@@ -408,4 +408,30 @@ class AppLocalizationsId extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Lewati (-$points poin)';
   }
+
+  @override
+  String get leaderboard => 'Papan peringkat';
+
+  @override
+  String get yourScore => 'Skormu';
+
+  @override
+  String get notRankedYet =>
+      'Selesaikan sebuah angka untuk masuk ke papan peringkat.';
+
+  @override
+  String get you => 'kamu';
+
+  @override
+  String get leaderboardError => 'Papan peringkat tidak dapat dimuat.';
+
+  @override
+  String get guest => 'Tamu';
+
+  @override
+  String get playAsGuest => 'Lanjutkan sebagai tamu';
+
+  @override
+  String get guestNotice =>
+      'Sebagai tamu, tidak ada yang disimpan dan kamu tidak masuk peringkat. Untuk mengubahnya, keluar lalu masuk dengan akun.';
 }

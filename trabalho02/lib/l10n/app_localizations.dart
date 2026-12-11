@@ -853,6 +853,54 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Pular (-{points} pontos)'**
   String skipWithPenalty(int points);
+
+  /// No description provided for @leaderboard.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ranking'**
+  String get leaderboard;
+
+  /// No description provided for @yourScore.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua pontuação'**
+  String get yourScore;
+
+  /// No description provided for @notRankedYet.
+  ///
+  /// In pt, this message translates to:
+  /// **'Resolva um número para entrar no ranking.'**
+  String get notRankedYet;
+
+  /// No description provided for @you.
+  ///
+  /// In pt, this message translates to:
+  /// **'você'**
+  String get you;
+
+  /// No description provided for @leaderboardError.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não foi possível carregar o ranking.'**
+  String get leaderboardError;
+
+  /// No description provided for @guest.
+  ///
+  /// In pt, this message translates to:
+  /// **'Visitante'**
+  String get guest;
+
+  /// No description provided for @playAsGuest.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar como visitante'**
+  String get playAsGuest;
+
+  /// No description provided for @guestNotice.
+  ///
+  /// In pt, this message translates to:
+  /// **'Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta.'**
+  String get guestNotice;
 }
 
 class _AppLocalizationsDelegate

@@ -1,5 +1,7 @@
+import 'package:firebase_auth/firebase_auth.dart' show FirebaseAuth, Persistence;
 import 'package:firebase_ui_auth/firebase_ui_auth.dart';
 import 'package:firebase_ui_oauth_google/firebase_ui_oauth_google.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import 'l10n/app_localizations.dart';
@@ -59,12 +61,37 @@ class LoginPage extends StatelessWidget {
       // Embaixo do formulário: escolha do idioma (a especificação pede
       // o seletor também na página de login).
       footerBuilder: (context, action) {
-        return const Padding(
-          padding: EdgeInsets.only(top: 24, bottom: 24),
-          child: LanguageSelector(),
+        return Padding(
+          padding: const EdgeInsets.only(top: 16, bottom: 24),
+          child: Column(
+            children: [
+              OutlinedButton.icon(
+                onPressed: () => _signInAsGuest(context),
+                icon: const Icon(Icons.person_outline),
+                label: Text(AppLocalizations.of(context)!.playAsGuest),
+              ),
+              const SizedBox(height: 16),
+              const LanguageSelector(),
+            ],
+          ),
         );
       },
     );
+  }
+}
+
+// Entra como visitante (login anônimo). Na web a sessão não é guardada:
+// recarregar a página ou fechar a aba encerra o visitante.
+Future<void> _signInAsGuest(BuildContext context) async {
+  final messenger = ScaffoldMessenger.of(context);
+  try {
+    if (kIsWeb) {
+      await FirebaseAuth.instance.setPersistence(Persistence.NONE);
+    }
+    await FirebaseAuth.instance.signInAnonymously();
+    // O redirect do roteador leva para /modes.
+  } catch (error) {
+    messenger.showSnackBar(SnackBar(content: Text('$error')));
   }
 }
 

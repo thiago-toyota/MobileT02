@@ -197,5 +197,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Bảng xếp hạng",
+  "yourScore": "Điểm của bạn",
+  "notRankedYet": "Hãy giải một số để vào bảng xếp hạng.",
+  "you": "bạn",
+  "leaderboardError": "Không thể tải bảng xếp hạng.",
+  "guest": "Khách",
+  "playAsGuest": "Tiếp tục với tư cách khách",
+  "guestNotice": "Với tư cách khách, không có gì được lưu và bạn sẽ không có trong bảng xếp hạng. Để thay đổi, hãy đăng xuất rồi đăng nhập bằng tài khoản."
 }

@@ -208,5 +208,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Ranking",
+  "yourScore": "Sua pontuação",
+  "notRankedYet": "Resolva um número para entrar no ranking.",
+  "you": "você",
+  "leaderboardError": "Não foi possível carregar o ranking.",
+  "guest": "Visitante",
+  "playAsGuest": "Entrar como visitante",
+  "guestNotice": "Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta."
 }

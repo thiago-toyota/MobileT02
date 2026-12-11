@@ -387,4 +387,29 @@ class AppLocalizationsKo extends AppLocalizations {
   String skipWithPenalty(int points) {
     return '건너뛰기 (-$points점)';
   }
+
+  @override
+  String get leaderboard => '순위표';
+
+  @override
+  String get yourScore => '내 점수';
+
+  @override
+  String get notRankedYet => '숫자를 하나 해결하면 순위표에 오를 수 있습니다.';
+
+  @override
+  String get you => '나';
+
+  @override
+  String get leaderboardError => '순위표를 불러올 수 없습니다.';
+
+  @override
+  String get guest => '게스트';
+
+  @override
+  String get playAsGuest => '게스트로 계속하기';
+
+  @override
+  String get guestNotice =>
+      '게스트로는 아무것도 저장되지 않으며 순위에도 오르지 않습니다. 바꾸려면 로그아웃한 뒤 계정으로 로그인하세요.';
 }

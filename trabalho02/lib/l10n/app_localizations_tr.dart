@@ -408,4 +408,29 @@ class AppLocalizationsTr extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Atla (-$points puan)';
   }
+
+  @override
+  String get leaderboard => 'Sıralama';
+
+  @override
+  String get yourScore => 'Puanınız';
+
+  @override
+  String get notRankedYet => 'Sıralamaya girmek için bir sayı çözün.';
+
+  @override
+  String get you => 'siz';
+
+  @override
+  String get leaderboardError => 'Sıralama yüklenemedi.';
+
+  @override
+  String get guest => 'Misafir';
+
+  @override
+  String get playAsGuest => 'Misafir olarak devam et';
+
+  @override
+  String get guestNotice =>
+      'Misafir olarak hiçbir şey kaydedilmez ve sıralamada yer almazsınız. Bunu değiştirmek için çıkış yapıp bir hesapla giriş yapın.';
 }

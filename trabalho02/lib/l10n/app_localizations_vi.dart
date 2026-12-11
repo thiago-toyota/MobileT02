@@ -400,4 +400,29 @@ class AppLocalizationsVi extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Bỏ qua (-$points điểm)';
   }
+
+  @override
+  String get leaderboard => 'Bảng xếp hạng';
+
+  @override
+  String get yourScore => 'Điểm của bạn';
+
+  @override
+  String get notRankedYet => 'Hãy giải một số để vào bảng xếp hạng.';
+
+  @override
+  String get you => 'bạn';
+
+  @override
+  String get leaderboardError => 'Không thể tải bảng xếp hạng.';
+
+  @override
+  String get guest => 'Khách';
+
+  @override
+  String get playAsGuest => 'Tiếp tục với tư cách khách';
+
+  @override
+  String get guestNotice =>
+      'Với tư cách khách, không có gì được lưu và bạn sẽ không có trong bảng xếp hạng. Để thay đổi, hãy đăng xuất rồi đăng nhập bằng tài khoản.';
 }

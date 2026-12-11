@@ -1,5 +1,8 @@
 // Pontuação do jogo.
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import 'leaderboard_service.dart';
 
 // Pontos que cada símbolo vale quando está na sopa.
 // Símbolos que não aparecem aqui (algarismos, parênteses, '=' e os símbolos
@@ -42,12 +45,28 @@ class ScoreNotifier extends Notifier<int> {
   @override
   int build() => 0;
 
-  void add(int points) => state += points;
+  // Lê a pontuação guardada no Firestore (chamado quando o jogador entra).
+  Future<void> load() async {
+    if (isGuestUser()) return; // visitante começa do zero
+    try {
+      final score = await fetchMyScore();
+      if (score != null) state = score;
+    } catch (error) {
+      debugPrint('Não foi possível carregar a pontuação: $error');
+    }
+  }
+
+  // Ganha pontos: muda na memória na hora e envia a diferença ao Firestore.
+  void add(int points) {
+    state += points;
+    saveScoreDelta(points);
+  }
 
   // Perde pontos. A pontuação pode ficar negativa.
-  // (Para impedir isso, troque por: state = max(0, state - points)
-  // e coloque "import 'dart:math';" no topo do arquivo.)
-  void penalize(int points) => state -= points;
+  void penalize(int points) {
+    state -= points;
+    saveScoreDelta(-points);
+  }
 }
 
 final scoreProvider = NotifierProvider<ScoreNotifier, int>(ScoreNotifier.new);

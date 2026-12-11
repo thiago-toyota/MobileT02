@@ -200,5 +200,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Leaderboard",
+  "yourScore": "Your score",
+  "notRankedYet": "Solve a number to join the leaderboard.",
+  "you": "you",
+  "leaderboardError": "Could not load the leaderboard.",
+  "guest": "Guest",
+  "playAsGuest": "Continue as guest",
+  "guestNotice": "As a guest, nothing is saved and you are not ranked. To change that, sign out and sign in with an account."
 }

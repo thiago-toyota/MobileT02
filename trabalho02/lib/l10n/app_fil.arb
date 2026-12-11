@@ -207,5 +207,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Leaderboard",
+  "yourScore": "Iyong iskor",
+  "notRankedYet": "Sagutan ang isang numero para makapasok sa leaderboard.",
+  "you": "ikaw",
+  "leaderboardError": "Hindi ma-load ang leaderboard.",
+  "guest": "Bisita",
+  "playAsGuest": "Magpatuloy bilang bisita",
+  "guestNotice": "Bilang bisita, walang nase-save at hindi ka mapapasama sa ranking. Para magbago iyon, mag-sign out at mag-sign in gamit ang account."
 }

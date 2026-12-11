@@ -409,4 +409,30 @@ class AppLocalizationsFr extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Passer (-$points points)';
   }
+
+  @override
+  String get leaderboard => 'Classement';
+
+  @override
+  String get yourScore => 'Votre score';
+
+  @override
+  String get notRankedYet =>
+      'Résolvez un nombre pour entrer dans le classement.';
+
+  @override
+  String get you => 'vous';
+
+  @override
+  String get leaderboardError => 'Impossible de charger le classement.';
+
+  @override
+  String get guest => 'Invité';
+
+  @override
+  String get playAsGuest => 'Continuer en tant qu\'invité';
+
+  @override
+  String get guestNotice =>
+      'En tant qu\'invité, rien n\'est enregistré et vous n\'apparaissez pas dans le classement. Pour changer cela, déconnectez-vous puis connectez-vous avec un compte.';
 }

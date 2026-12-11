@@ -409,4 +409,30 @@ class AppLocalizationsFil extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Laktawan (-$points puntos)';
   }
+
+  @override
+  String get leaderboard => 'Leaderboard';
+
+  @override
+  String get yourScore => 'Iyong iskor';
+
+  @override
+  String get notRankedYet =>
+      'Sagutan ang isang numero para makapasok sa leaderboard.';
+
+  @override
+  String get you => 'ikaw';
+
+  @override
+  String get leaderboardError => 'Hindi ma-load ang leaderboard.';
+
+  @override
+  String get guest => 'Bisita';
+
+  @override
+  String get playAsGuest => 'Magpatuloy bilang bisita';
+
+  @override
+  String get guestNotice =>
+      'Bilang bisita, walang nase-save at hindi ka mapapasama sa ranking. Para magbago iyon, mag-sign out at mag-sign in gamit ang account.';
 }

@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'extra_localizations.dart';
 import 'persistence.dart';
 import 'router.dart';
 import 'state.dart';
@@ -145,6 +146,8 @@ class SoupApp extends ConsumerWidget {
     return MaterialApp.router(
       locale: settings.locale,
       localizationsDelegates: [
+        // Primeiro: idiomas que o Flutter/Firebase UI não trazem (jv, pnb...).
+        ...extraLocalizationDelegates,
         ...AppLocalizations.localizationsDelegates,
         // Traduz os textos da tela de login do Firebase UI.
         FirebaseUILocalizations.delegate,

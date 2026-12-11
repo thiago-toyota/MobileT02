@@ -405,4 +405,29 @@ class AppLocalizationsRu extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Пропустить (-$points очков)';
   }
+
+  @override
+  String get leaderboard => 'Рейтинг';
+
+  @override
+  String get yourScore => 'Ваш счёт';
+
+  @override
+  String get notRankedYet => 'Решите число, чтобы попасть в рейтинг.';
+
+  @override
+  String get you => 'вы';
+
+  @override
+  String get leaderboardError => 'Не удалось загрузить рейтинг.';
+
+  @override
+  String get guest => 'Гость';
+
+  @override
+  String get playAsGuest => 'Продолжить как гость';
+
+  @override
+  String get guestNotice =>
+      'В режиме гостя ничего не сохраняется, и вы не попадаете в рейтинг. Чтобы это изменить, выйдите и войдите в аккаунт.';
 }

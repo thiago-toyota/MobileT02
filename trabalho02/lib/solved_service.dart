@@ -5,6 +5,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'leaderboard_service.dart';
 import 'level.dart';
 
 // Números que o jogador já resolveu, guardados no Firestore.
@@ -33,6 +34,8 @@ class SolvedNotifier extends Notifier<Set<String>> {
 
   // Lê tudo do Firestore. Quem chama espera (await) e trata o erro.
   Future<void> load() async {
+    // Visitante: nada é guardado, vale só o que está na memória.
+    if (isGuestUser()) return;
     final snapshot = await _solvedCollection().get();
     state = {for (final doc in snapshot.docs) doc.id};
   }
@@ -40,6 +43,7 @@ class SolvedNotifier extends Notifier<Set<String>> {
   // Marca como resolvido: na memória na hora, e no Firestore em seguida.
   Future<void> markSolved(String digits, Level level) async {
     state = {...state, digits};
+    if (isGuestUser()) return;
     try {
       await _solvedCollection().doc(digits).set({
         'digits': digits,

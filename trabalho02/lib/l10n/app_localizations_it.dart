@@ -406,4 +406,29 @@ class AppLocalizationsIt extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Salta (-$points punti)';
   }
+
+  @override
+  String get leaderboard => 'Classifica';
+
+  @override
+  String get yourScore => 'Il tuo punteggio';
+
+  @override
+  String get notRankedYet => 'Risolvi un numero per entrare in classifica.';
+
+  @override
+  String get you => 'tu';
+
+  @override
+  String get leaderboardError => 'Impossibile caricare la classifica.';
+
+  @override
+  String get guest => 'Ospite';
+
+  @override
+  String get playAsGuest => 'Continua come ospite';
+
+  @override
+  String get guestNotice =>
+      'Come ospite non viene salvato nulla e non compari in classifica. Per cambiare, esci e accedi con un account.';
 }

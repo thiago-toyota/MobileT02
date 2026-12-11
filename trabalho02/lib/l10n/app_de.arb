@@ -207,5 +207,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Bestenliste",
+  "yourScore": "Dein Punktestand",
+  "notRankedYet": "Löse eine Zahl, um in die Bestenliste zu kommen.",
+  "you": "du",
+  "leaderboardError": "Die Bestenliste konnte nicht geladen werden.",
+  "guest": "Gast",
+  "playAsGuest": "Als Gast fortfahren",
+  "guestNotice": "Als Gast wird nichts gespeichert und du erscheinst nicht in der Bestenliste. Melde dich dafür ab und mit einem Konto an."
 }

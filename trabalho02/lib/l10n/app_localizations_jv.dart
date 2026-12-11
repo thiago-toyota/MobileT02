@@ -404,4 +404,30 @@ class AppLocalizationsJv extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Liwati (-$points poin)';
   }
+
+  @override
+  String get leaderboard => 'Papan peringkat';
+
+  @override
+  String get yourScore => 'Skormu';
+
+  @override
+  String get notRankedYet =>
+      'Rampungna sawijining angka kanggo melu ing papan peringkat.';
+
+  @override
+  String get you => 'kowe';
+
+  @override
+  String get leaderboardError => 'Papan peringkat ora bisa dimuat.';
+
+  @override
+  String get guest => 'Tamu';
+
+  @override
+  String get playAsGuest => 'Terusake dadi tamu';
+
+  @override
+  String get guestNotice =>
+      'Dadi tamu, ora ana sing disimpen lan kowe ora melu peringkat. Kanggo ngowahi, metua banjur mlebua nganggo akun.';
 }

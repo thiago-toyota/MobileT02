@@ -411,4 +411,29 @@ class AppLocalizationsTa extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'தவிர்க்கவும் (-$points புள்ளிகள்)';
   }
+
+  @override
+  String get leaderboard => 'தரவரிசை';
+
+  @override
+  String get yourScore => 'உங்கள் மதிப்பெண்';
+
+  @override
+  String get notRankedYet => 'தரவரிசையில் இடம்பெற ஒரு எண்ணைத் தீர்க்கவும்.';
+
+  @override
+  String get you => 'நீங்கள்';
+
+  @override
+  String get leaderboardError => 'தரவரிசையை ஏற்ற முடியவில்லை.';
+
+  @override
+  String get guest => 'விருந்தினர்';
+
+  @override
+  String get playAsGuest => 'விருந்தினராகத் தொடரவும்';
+
+  @override
+  String get guestNotice =>
+      'விருந்தினராக எதுவும் சேமிக்கப்படாது, தரவரிசையிலும் இடம்பெற மாட்டீர்கள். இதை மாற்ற வெளியேறி, ஒரு கணக்கில் உள்நுழையவும்.';
 }

@@ -399,4 +399,29 @@ class AppLocalizationsHi extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'छोड़ें (-$points अंक)';
   }
+
+  @override
+  String get leaderboard => 'लीडरबोर्ड';
+
+  @override
+  String get yourScore => 'आपका स्कोर';
+
+  @override
+  String get notRankedYet => 'लीडरबोर्ड में आने के लिए एक संख्या हल करें।';
+
+  @override
+  String get you => 'आप';
+
+  @override
+  String get leaderboardError => 'लीडरबोर्ड लोड नहीं हो सका।';
+
+  @override
+  String get guest => 'अतिथि';
+
+  @override
+  String get playAsGuest => 'अतिथि के रूप में जारी रखें';
+
+  @override
+  String get guestNotice =>
+      'अतिथि के रूप में कुछ भी सहेजा नहीं जाता और आप रैंकिंग में नहीं आते। इसे बदलने के लिए साइन आउट करें और किसी खाते से साइन इन करें।';
 }

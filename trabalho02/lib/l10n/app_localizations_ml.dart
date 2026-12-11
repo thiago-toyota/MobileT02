@@ -410,4 +410,29 @@ class AppLocalizationsMl extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'ഒഴിവാക്കുക (-$points പോയിന്റ്)';
   }
+
+  @override
+  String get leaderboard => 'ലീഡർബോർഡ്';
+
+  @override
+  String get yourScore => 'നിങ്ങളുടെ സ്കോർ';
+
+  @override
+  String get notRankedYet => 'ലീഡർബോർഡിൽ ചേരാൻ ഒരു സംഖ്യ പരിഹരിക്കുക.';
+
+  @override
+  String get you => 'നിങ്ങൾ';
+
+  @override
+  String get leaderboardError => 'ലീഡർബോർഡ് ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല.';
+
+  @override
+  String get guest => 'അതിഥി';
+
+  @override
+  String get playAsGuest => 'അതിഥിയായി തുടരുക';
+
+  @override
+  String get guestNotice =>
+      'അതിഥിയായി ഒന്നും സംരക്ഷിക്കപ്പെടില്ല, റാങ്കിങ്ങിലും ഉൾപ്പെടില്ല. ഇത് മാറ്റാൻ സൈൻ ഔട്ട് ചെയ്ത് ഒരു അക്കൗണ്ട് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക.';
 }

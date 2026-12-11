@@ -197,5 +197,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Sıralama",
+  "yourScore": "Puanınız",
+  "notRankedYet": "Sıralamaya girmek için bir sayı çözün.",
+  "you": "siz",
+  "leaderboardError": "Sıralama yüklenemedi.",
+  "guest": "Misafir",
+  "playAsGuest": "Misafir olarak devam et",
+  "guestNotice": "Misafir olarak hiçbir şey kaydedilmez ve sıralamada yer almazsınız. Bunu değiştirmek için çıkış yapıp bir hesapla giriş yapın."
 }

@@ -207,5 +207,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Papan peringkat",
+  "yourScore": "Skormu",
+  "notRankedYet": "Selesaikan sebuah angka untuk masuk ke papan peringkat.",
+  "you": "kamu",
+  "leaderboardError": "Papan peringkat tidak dapat dimuat.",
+  "guest": "Tamu",
+  "playAsGuest": "Lanjutkan sebagai tamu",
+  "guestNotice": "Sebagai tamu, tidak ada yang disimpan dan kamu tidak masuk peringkat. Untuk mengubahnya, keluar lalu masuk dengan akun."
 }

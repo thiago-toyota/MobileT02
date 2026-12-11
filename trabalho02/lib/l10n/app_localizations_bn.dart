@@ -401,4 +401,29 @@ class AppLocalizationsBn extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'বাদ দিন (-$points পয়েন্ট)';
   }
+
+  @override
+  String get leaderboard => 'লিডারবোর্ড';
+
+  @override
+  String get yourScore => 'আপনার স্কোর';
+
+  @override
+  String get notRankedYet => 'লিডারবোর্ডে আসতে একটি সংখ্যা সমাধান করুন।';
+
+  @override
+  String get you => 'আপনি';
+
+  @override
+  String get leaderboardError => 'লিডারবোর্ড লোড করা যায়নি।';
+
+  @override
+  String get guest => 'অতিথি';
+
+  @override
+  String get playAsGuest => 'অতিথি হিসেবে চালিয়ে যান';
+
+  @override
+  String get guestNotice =>
+      'অতিথি হিসেবে কিছুই সংরক্ষিত হয় না এবং আপনি র‍্যাঙ্কিংয়ে আসবেন না। এটি বদলাতে সাইন আউট করে একটি অ্যাকাউন্ট দিয়ে সাইন ইন করুন।';
 }

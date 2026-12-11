@@ -402,4 +402,29 @@ class AppLocalizationsAr extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'تخطّي (-$points نقاط)';
   }
+
+  @override
+  String get leaderboard => 'لوحة المتصدرين';
+
+  @override
+  String get yourScore => 'نتيجتك';
+
+  @override
+  String get notRankedYet => 'حلّ رقمًا لتدخل لوحة المتصدرين.';
+
+  @override
+  String get you => 'أنت';
+
+  @override
+  String get leaderboardError => 'تعذّر تحميل لوحة المتصدرين.';
+
+  @override
+  String get guest => 'زائر';
+
+  @override
+  String get playAsGuest => 'المتابعة كزائر';
+
+  @override
+  String get guestNotice =>
+      'كزائر، لا يتم حفظ أي شيء ولن تظهر في الترتيب. لتغيير ذلك، سجّل الخروج ثم سجّل الدخول بحساب.';
 }

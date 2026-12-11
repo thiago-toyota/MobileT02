@@ -406,4 +406,29 @@ class AppLocalizationsEn extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Skip (-$points points)';
   }
+
+  @override
+  String get leaderboard => 'Leaderboard';
+
+  @override
+  String get yourScore => 'Your score';
+
+  @override
+  String get notRankedYet => 'Solve a number to join the leaderboard.';
+
+  @override
+  String get you => 'you';
+
+  @override
+  String get leaderboardError => 'Could not load the leaderboard.';
+
+  @override
+  String get guest => 'Guest';
+
+  @override
+  String get playAsGuest => 'Continue as guest';
+
+  @override
+  String get guestNotice =>
+      'As a guest, nothing is saved and you are not ranked. To change that, sign out and sign in with an account.';
 }

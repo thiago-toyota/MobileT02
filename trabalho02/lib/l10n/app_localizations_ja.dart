@@ -386,4 +386,29 @@ class AppLocalizationsJa extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'スキップ（-$points ポイント）';
   }
+
+  @override
+  String get leaderboard => 'ランキング';
+
+  @override
+  String get yourScore => 'あなたのスコア';
+
+  @override
+  String get notRankedYet => '数字を解くとランキングに参加できます。';
+
+  @override
+  String get you => 'あなた';
+
+  @override
+  String get leaderboardError => 'ランキングを読み込めませんでした。';
+
+  @override
+  String get guest => 'ゲスト';
+
+  @override
+  String get playAsGuest => 'ゲストとして続ける';
+
+  @override
+  String get guestNotice =>
+      'ゲストの場合、何も保存されず、ランキングにも載りません。変更するには、ログアウトしてアカウントでログインしてください。';
 }

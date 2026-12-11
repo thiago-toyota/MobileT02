@@ -403,4 +403,29 @@ class AppLocalizationsPnb extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'چھڈو (-$points پوائنٹ)';
   }
+
+  @override
+  String get leaderboard => 'لیڈر بورڈ';
+
+  @override
+  String get yourScore => 'تہاڈا سکور';
+
+  @override
+  String get notRankedYet => 'لیڈر بورڈ وچ آؤن لئی اک نمبر حل کرو۔';
+
+  @override
+  String get you => 'تسیں';
+
+  @override
+  String get leaderboardError => 'لیڈر بورڈ لوڈ نہیں ہو سکیا۔';
+
+  @override
+  String get guest => 'مہمان';
+
+  @override
+  String get playAsGuest => 'مہمان دے طور تے جاری رکھو';
+
+  @override
+  String get guestNotice =>
+      'مہمان دے طور تے کجھ وی محفوظ نہیں ہوندا تے تسیں رینکنگ وچ نہیں آؤندے۔ اینوں بدلن لئی سائن آؤٹ ہو کے اکاؤنٹ نال سائن اِن کرو۔';
 }

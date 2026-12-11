@@ -197,5 +197,13 @@
         "type": "int"
       }
     }
-  }
+  },
+  "leaderboard": "Classement",
+  "yourScore": "Votre score",
+  "notRankedYet": "Résolvez un nombre pour entrer dans le classement.",
+  "you": "vous",
+  "leaderboardError": "Impossible de charger le classement.",
+  "guest": "Invité",
+  "playAsGuest": "Continuer en tant qu'invité",
+  "guestNotice": "En tant qu'invité, rien n'est enregistré et vous n'apparaissez pas dans le classement. Pour changer cela, déconnectez-vous puis connectez-vous avec un compte."
 }

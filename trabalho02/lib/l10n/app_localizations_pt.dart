@@ -406,4 +406,29 @@ class AppLocalizationsPt extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Pular (-$points pontos)';
   }
+
+  @override
+  String get leaderboard => 'Ranking';
+
+  @override
+  String get yourScore => 'Sua pontuação';
+
+  @override
+  String get notRankedYet => 'Resolva um número para entrar no ranking.';
+
+  @override
+  String get you => 'você';
+
+  @override
+  String get leaderboardError => 'Não foi possível carregar o ranking.';
+
+  @override
+  String get guest => 'Visitante';
+
+  @override
+  String get playAsGuest => 'Entrar como visitante';
+
+  @override
+  String get guestNotice =>
+      'Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta.';
 }

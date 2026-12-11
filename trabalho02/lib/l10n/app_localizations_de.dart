@@ -409,4 +409,29 @@ class AppLocalizationsDe extends AppLocalizations {
   String skipWithPenalty(int points) {
     return 'Überspringen (-$points Punkte)';
   }
+
+  @override
+  String get leaderboard => 'Bestenliste';
+
+  @override
+  String get yourScore => 'Dein Punktestand';
+
+  @override
+  String get notRankedYet => 'Löse eine Zahl, um in die Bestenliste zu kommen.';
+
+  @override
+  String get you => 'du';
+
+  @override
+  String get leaderboardError => 'Die Bestenliste konnte nicht geladen werden.';
+
+  @override
+  String get guest => 'Gast';
+
+  @override
+  String get playAsGuest => 'Als Gast fortfahren';
+
+  @override
+  String get guestNotice =>
+      'Als Gast wird nichts gespeichert und du erscheinst nicht in der Bestenliste. Melde dich dafür ab und mit einem Konto an.';
 }
