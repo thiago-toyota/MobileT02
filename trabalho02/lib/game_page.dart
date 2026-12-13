@@ -94,7 +94,7 @@ class _GamePageState extends ConsumerState<GamePage>
     _level = ref.read(levelProvider);
     final mode = ref.read(modeProvider);
     _tutorial = mode == GameMode.educational;
-    _isRandomMode = mode == GameMode.random;
+    _isRandomMode = mode.isRandom;
     _tray = buildTray(_level);
     final digits = ref.read(digitsProvider);
     _items.addAll(digits.split(''));
@@ -140,17 +140,20 @@ class _GamePageState extends ConsumerState<GamePage>
   }
 
   // Modo Aleatório: coloca um novo número na sopa (ao pular ou ao acertar).
-  void _loadNewNumber() {
-    // Sorteia outro número, diferente do atual.
+  Future<void> _loadNewNumber() async {
     final old = ref.read(digitsProvider);
-    var digits = pickUnsolvedDigits(ref.read(solvedProvider));
-    while (digits == old) {
-      digits = pickUnsolvedDigits(ref.read(solvedProvider));
-    }
+    final mode = ref.read(modeProvider);
+    final solved = ref.read(solvedProvider);
+
+    final digits = await pickDigitsForMode(
+      mode,
+      solved,
+      currentDigits: old,
+    );
+    if (!mounted) return;
+
     ref.read(digitsProvider.notifier).set(digits);
 
-    // A sopa volta a ter só os algarismos novos (os símbolos usados somem,
-    // junto com os pontos deles) e o relógio recomeça do início.
     setState(() {
       _items
         ..clear()

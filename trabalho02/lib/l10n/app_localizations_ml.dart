@@ -18,12 +18,40 @@ class AppLocalizationsMl extends AppLocalizations {
   String get tryAgain => 'വീണ്ടും ശ്രമിക്കുക';
 
   @override
-  String get alreadySolvedTitle => 'നിങ്ങൾ ഈ സംഖ്യ ഇതിനകം പരിഹരിച്ചതാണ്';
+  String get alreadySolvedTitle => 'നിങ്ങൾ ഈ സംഖ്യ ഇതിനകം പരിഹരിച്ചിട്ടുണ്ട്';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return '$digits എന്ന സംഖ്യ നിങ്ങൾ ഇതിനകം പരിഹരിച്ചതാണ്. വീണ്ടും പരിഹരിക്കണോ?';
+    return 'നിങ്ങൾ $digits എന്ന സംഖ്യ ഇതിനകം പരിഹരിച്ചിട്ടുണ്ട്. വീണ്ടും പരിഹരിക്കണോ?';
   }
+
+  @override
+  String get randomEasy => 'റാൻഡം - എളുപ്പം';
+
+  @override
+  String get randomMedium => 'റാൻഡം - ഇടത്തരം';
+
+  @override
+  String get randomAdvanced => 'റാൻഡം - അഡ്വാൻസ്ഡ്';
+
+  @override
+  String get randomHard => 'റാൻഡം - കഠിനം';
+
+  @override
+  String get gameChoosesFourDigitsEasy =>
+      'ഗെയിം 4 എളുപ്പമുള്ള അക്കങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'ഗെയിം 4 ഇടത്തരം അക്കങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'ഗെയിം 4 അഡ്വാൻസ്ഡ് അക്കങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
+
+  @override
+  String get gameChoosesFourDigitsHard =>
+      'ഗെയിം 4 കഠിനമായ അക്കങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
 
   @override
   String get solveAgain => 'വീണ്ടും പരിഹരിക്കുക';
@@ -35,13 +63,13 @@ class AppLocalizationsMl extends AppLocalizations {
   String get account => 'അക്കൗണ്ട്';
 
   @override
-  String get email => 'ഇ-മെയിൽ: ';
+  String get email => 'ഇമെയിൽ: ';
 
   @override
   String get language => 'ഭാഷ';
 
   @override
-  String get logout => 'ലോഗൗട്ട് ചെയ്യുക';
+  String get logout => 'ലോഗ് ഔട്ട്';
 
   @override
   String get systemLanguage => 'സിസ്റ്റം ഭാഷ';
@@ -57,18 +85,18 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'ലക്ഷ്യം: ഒരു സമവാക്യം (equality) നിർമ്മിക്കുന്നതിനായി 4 അക്കങ്ങളും അവ കാണുന്ന അതേ ക്രമത്തിൽ തന്നെ ഉപയോഗിക്കുക. ഇവിടെ അക്കങ്ങൾ 2 3 3 3 എന്നിവയാണ്.';
+      'ലക്ഷ്യം: ഒരു സമവാക്യം രൂപീകരിക്കാൻ 4 അക്കങ്ങൾ അവ കാണപ്പെടുന്ന അതേ ക്രമത്തിൽ തന്നെ ഉപയോഗിക്കുക. ഇവിടെ അക്കങ്ങൾ 2 3 3 3 ആണ്.';
 
   @override
   String get example => 'ഉദാഹരണം:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'ഇരുവശത്തും ഉത്തരം 6 ലഭിക്കുന്നു, അതിനാൽ സമവാക്യം ശരിയാണ്.';
+      'രണ്ട് വശങ്ങളുടെയും മൂല്യം 6 ആണ്, അതിനാൽ സമവാക്യം ശരിയാണ്.';
 
   @override
   String get tutorialStep1 =>
-      '• പ്ലേറ്റിൽ നിന്ന് നൂഡിൽസ് വലിച്ച് അക്കങ്ങൾക്കിടയിലുള്ള സ്ഥലങ്ങളിലേക്ക് ഇടുക.';
+      '• പ്ലേറ്റിൽ നിന്ന് നൂഡിൽസ് വലിച്ച് അക്കങ്ങൾക്കിടയിലുള്ള വിടവുകളിൽ ഇടുക.';
 
   @override
   String get tutorialStep2 =>
@@ -76,18 +104,18 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• സൂപ്പിൽ നിന്ന് ഒരു നൂഡിൽ ഒഴിവാക്കാൻ, അത് പുറത്തേക്ക് വലിച്ചിടുക.';
+      '• സൂപ്പിൽ നിന്ന് ഒരു നൂഡിൽ മാറ്റാൻ അത് പുറത്തേക്ക് വലിക്കുക.';
 
   @override
   String get tutorialStep4 =>
-      '• ശരിയാണെന്ന് തോന്നുമ്പോൾ, \'പരിശോധിക്കുക\' (Verify) എന്നതിൽ ടാപ്പ് ചെയ്യുക.';
+      '• ശരിയാണെന്ന് തോന്നുമ്പോൾ പരിശോധിക്കുക ടാപ്പ് ചെയ്യുക.';
 
   @override
   String get tutorialStep5 =>
-      '• ഇവിടെ സമയപരിധിയോ പോയിന്റുകളോ ഇല്ല: സ്വതന്ത്രമായി പരീക്ഷിച്ചു നോക്കൂ.';
+      '• ഇവിടെ സമയമോ പോയിന്റുകളോ ഇല്ല: സന്തോഷത്തോടെ പരീക്ഷിച്ചു നോക്കുക.';
 
   @override
-  String get showExampleInSoup => 'സൂപ്പിലെ ഉദാഹരണം കാണുക';
+  String get showExampleInSoup => 'സൂപ്പിൽ ഉദാഹരണം കാണുക';
 
   @override
   String get understood => 'മനസ്സിലായി';
@@ -111,13 +139,13 @@ class AppLocalizationsMl extends AppLocalizations {
   String get orange => 'ഓറഞ്ച്';
 
   @override
-  String get turquoise => 'ടർക്കോയ്‌സ്';
+  String get turquoise => 'ടർക്കോയ്സ്';
 
   @override
   String get brown => 'തവിട്ട്';
 
   @override
-  String get blueGrey => 'നീല കലർന്ന ചാരനിറം';
+  String get blueGrey => 'നീല-ചാരനിറം';
 
   @override
   String get pink => 'പിങ്ക്';
@@ -126,20 +154,20 @@ class AppLocalizationsMl extends AppLocalizations {
   String get chooseMode => 'മോഡ് തിരഞ്ഞെടുക്കുക';
 
   @override
-  String get educational => 'പഠന മോഡ്';
+  String get educational => 'വിദ്യാഭ്യാസം';
 
   @override
   String get tutorialStepByStep =>
       'ഘട്ടം ഘട്ടമായുള്ള ഉദാഹരണത്തോടുകൂടിയ ട്യൂട്ടോറിയൽ';
 
   @override
-  String get specific => 'നിർദ്ദിഷ്ടം';
+  String get specific => 'പ്രത്യേകം';
 
   @override
-  String get chooseFourDigits => '4 അക്കങ്ങൾ നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
+  String get chooseFourDigits => 'നിങ്ങൾ 4 അക്കങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
 
   @override
-  String get random => 'ക്രമരഹിതം';
+  String get random => 'റാൻഡം';
 
   @override
   String get gameChoosesFourDigits => 'ഗെയിം 4 അക്കങ്ങൾ തിരഞ്ഞെടുക്കുന്നു';
@@ -151,7 +179,7 @@ class AppLocalizationsMl extends AppLocalizations {
   String get settings => 'ക്രമീകരണങ്ങൾ';
 
   @override
-  String get appearance => 'രൂപഭാവം';
+  String get appearance => 'രൂപഭംഗി';
 
   @override
   String get appTheme => 'ആപ്പ് തീം';
@@ -160,10 +188,10 @@ class AppLocalizationsMl extends AppLocalizations {
   String get system => 'സിസ്റ്റം';
 
   @override
-  String get light => 'ലൈറ്റ്';
+  String get light => 'വെളിച്ചം';
 
   @override
-  String get dark => 'ഡാർക്ക്';
+  String get dark => 'ഇരുട്ട്';
 
   @override
   String get typography => 'ടൈപ്പോഗ്രാഫി';
@@ -181,7 +209,7 @@ class AppLocalizationsMl extends AppLocalizations {
   String get large => 'വലുത്';
 
   @override
-  String get fontFamily => 'ഫോണ്ട് കുടുംബം';
+  String get fontFamily => 'ഫോണ്ട് ഫാമിലി';
 
   @override
   String get font => 'ഫോണ്ട്';
@@ -190,21 +218,21 @@ class AppLocalizationsMl extends AppLocalizations {
   String get preview => 'പ്രിവ്യൂ';
 
   @override
-  String get previewTitle => 'കണക്ക് സൂപ്പ് തയ്യാറായിക്കഴിഞ്ഞു!';
+  String get previewTitle => 'കണക്ക് സൂപ്പ് തയ്യാർ!';
 
   @override
   String get previewDescription =>
-      'തിരഞ്ഞെടുത്ത ടൈപ്പോഗ്രാഫിയുടെ ഒരു മാതൃകയാണിത്.';
+      'തിരഞ്ഞെടുത്ത ടൈപ്പോഗ്രാഫിയുടെ ഒരു പ്രിവ്യൂ ആണിത്.';
 
   @override
   String get appColors => 'ആപ്പിന്റെ നിറങ്ങൾ';
 
   @override
-  String get chooseSeedColor => 'ഒരു അടിസ്ഥാന നിറം (Seed color) തിരഞ്ഞെടുക്കുക';
+  String get chooseSeedColor => 'ഒരു അടിസ്ഥാന നിറം തിരഞ്ഞെടുക്കുക';
 
   @override
   String get seedColorDescription =>
-      'ആപ്പിന്റെ വർണ്ണ ശൈലി തയ്യാറാക്കാൻ തിരഞ്ഞെടുത്ത നിറം ഉപയോഗിക്കും.';
+      'ആപ്പിന്റെ കളർ പാലറ്റ് നിർമ്മിക്കാൻ തിരഞ്ഞെടുത്ത നിറം ഉപയോഗിക്കും.';
 
   @override
   String selectedColor(Object color) {
@@ -212,7 +240,7 @@ class AppLocalizationsMl extends AppLocalizations {
   }
 
   @override
-  String get custom => 'ഇഷ്ടാനുസൃതം';
+  String get custom => 'കസ്റ്റം';
 
   @override
   String get disableMusic => 'സംഗീതം ഓഫാക്കുക';
@@ -242,50 +270,50 @@ class AppLocalizationsMl extends AppLocalizations {
   String get levelHard => 'കഠിനം';
 
   @override
-  String get helpTitle => 'കളിക്കേണ്ട വിധം';
+  String get helpTitle => 'എങ്ങനെ കളിക്കാം';
 
   @override
   String get helpObjective =>
-      'ലക്ഷ്യം: 4 അക്കങ്ങളും അവ കാണുന്ന ക്രമത്തിൽ ഉപയോഗിച്ച് ഒരു സമവാക്യം ഉണ്ടാക്കുക. ഉദാഹരണം: 3 × 2 = 3 + 3.';
+      'ലക്ഷ്യം: 4 അക്കങ്ങൾ അവ കാണപ്പെടുന്ന ക്രമത്തിൽ ഉപയോഗിച്ച് ഒരു സമവാക്യം രൂപീകരിക്കുക. ഉദാഹരണം: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• പ്ലേറ്റിൽ നിന്ന് നൂഡിൽസ് വലിച്ച് അക്കങ്ങൾക്ക് മുന്നിലോ പിന്നിലോ ഇടയിലോ ആയി സൂപ്പിലേക്ക് ഇടുക.';
+      '• പ്ലേറ്റിൽ നിന്ന് നൂഡിൽസ് വലിച്ച് സൂപ്പിൽ ഇടുക—അക്കങ്ങൾക്ക് മുമ്പോ ശേഷമോ ഇടയിലോ.';
 
   @override
   String get helpRule2 =>
-      '• ഒരു നൂഡിൽ ഒഴിവാക്കാൻ, അത് സൂപ്പിന് പുറത്തേക്ക് വലിച്ചിടുക.';
+      '• ഒരു നൂഡിൽ മാറ്റാൻ അത് സൂപ്പിന് പുറത്തേക്ക് വലിക്കുക.';
 
   @override
   String get helpRule3 =>
-      '• ബ്രാക്കറ്റുകളും = ചിഹ്നവും ഉൾപ്പെടെ ആകെ 9 ചിഹ്നങ്ങൾ വരെ നിങ്ങൾക്ക് ഉപയോഗിക്കാം.';
+      '• ബ്രാക്കറ്റുകളും = ചിഹ്നവും ഉൾപ്പെടെ ആകെ 9 ചിഹ്നങ്ങൾ വരെ ഉപയോഗിക്കാം.';
 
   @override
   String get helpRule4 =>
-      '• അടുത്തടുത്തുള്ള രണ്ട് അക്കങ്ങൾ ചേർന്ന് വലിയൊരു സംഖ്യയാകില്ല: അവയ്ക്കിടയിൽ ഒരു ഓപ്പറേറ്റർ നിർബന്ധമാണ്.';
+      '• അടുത്തടുത്തുള്ള രണ്ട് അക്കങ്ങൾ ചേർന്ന് വലിയൊരു സംഖ്യ ഉണ്ടാകില്ല; അവയ്ക്കിടയിൽ ഒരു ഓപ്പറേറ്റർ ആവശ്യമാണ്.';
 
   @override
   String get helpRule5 =>
-      '• \'എളുപ്പം\', \'ഇടത്തരം\' ലെവലുകളിൽ, തുടർച്ചയായ രണ്ട് × ചിഹ്നങ്ങൾ (× ×) ഘാതത്തെ (power) സൂചിപ്പിക്കുന്നു.';
+      '• എളുപ്പം, ഇടത്തരം ലെവലുകളിൽ തുടർച്ചയായ രണ്ട് × (× ×) ഒരു കൃതിയായി (പവർ) കണക്കാക്കുന്നു.';
 
   @override
   String get helpRule6 =>
-      '• \'എളുപ്പം\' ലെവലിന് പുറത്ത്, ഹരണവും പൂർണ്ണസംഖ്യയല്ലാത്ത ഉത്തരങ്ങളും അനുവദനീയമല്ല.';
+      '• എളുപ്പം ലെവൽ ഒഴികെ, ഹരണവും പൂർണ്ണസംഖ്യയല്ലാത്ത ഉത്തരങ്ങളും അനുവദനീയമല്ല.';
 
   @override
   String get helpTimeAndPoints => 'സമയവും പോയിന്റുകളും';
 
   @override
   String get helpTimeRule1 =>
-      '• നിങ്ങൾക്ക് 30 സെക്കൻഡ് സമയമുണ്ട്. പരിശോധിക്കാൻ \'പരിശോധിക്കുക\' (Verify) ടാപ്പ് ചെയ്യുക.';
+      '• നിങ്ങൾക്ക് 30 സെക്കൻഡ് സമയമുണ്ട്. പരിശോധിക്കാൻ പരിശോധിക്കുക ടാപ്പ് ചെയ്യുക.';
 
   @override
   String get helpTimeRule2 =>
-      '• സമയം തീർന്നാൽ, നിങ്ങൾക്ക് 10 പോയിന്റ് നഷ്ടപ്പെടുകയും സമയം വീണ്ടും തുടങ്ങുകയും ചെയ്യും.';
+      '• സമയം കഴിഞ്ഞാൽ നിങ്ങൾക്ക് 10 പോയിന്റ് നഷ്ടപ്പെടുകയും ടൈമർ വീണ്ടും ആരംഭിക്കുകയും ചെയ്യും.';
 
   @override
   String get helpTimeRule3 =>
-      '• സൂപ്പിലെ ഓരോ ചിഹ്നത്തിനും പോയിന്റുകളുണ്ട്: + − × ÷ ഫ്ലോർ (floor), സീലിംഗ് (ceiling) എന്നിവയ്ക്ക് 10 പോയിന്റ്; ഘാതം (× ×), വർഗ്ഗമൂലം (roots) എന്നിവയ്ക്ക് 20 പോയിന്റ്; !, മോഡുലോ എന്നിവയ്ക്ക് 30 പോയിന്റ്. ബ്രാക്കറ്റുകൾക്ക് പോയിന്റുകളില്ല.';
+      '• സൂപ്പിലെ ഓരോ ചിഹ്നത്തിനും പോയിന്റുകളുണ്ട്: + − × ÷ ഫ്ലോർ, സീലിംഗ് എന്നിവയ്ക്ക് 10 പോയിന്റ്; കൃതി (× ×), വർഗ്ഗമൂലം/മൂലങ്ങൾ എന്നിവയ്ക്ക് 20 പോയിന്റ്; !, മോഡുലോ എന്നിവയ്ക്ക് 30 പോയിന്റ്. ബ്രാക്കറ്റുകൾക്ക് പോയിന്റില്ല.';
 
   @override
   String get helpUnderstood => 'മനസ്സിലായി';
@@ -308,29 +336,29 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get errorMissingOperator =>
-      'രണ്ട് സംഖ്യകൾക്കിടയിൽ ഒരു ഓപ്പറേറ്റർ കുറവാണ്';
+      'രണ്ട് സംഖ്യകൾക്കിടയിൽ ഒരു ഓപ്പറേറ്റർ കാണുന്നില്ല';
 
   @override
   String get errorBadSyntax =>
-      'അസാധുവായ സമവാക്യം (ഓപ്പറേറ്ററുകളും ബ്രാക്കറ്റുകളും പരിശോധിക്കുക)';
+      'അസാധുവായ എക്സ്പ്രഷൻ (ഓപ്പറേറ്ററുകളും ബ്രാക്കറ്റുകളും പരിശോധിക്കുക)';
 
   @override
-  String get errorDivisionByZero => 'പൂജ്യം കൊണ്ടുള്ള ഹരണം';
+  String get errorDivisionByZero => 'പൂജ്യം കൊണ്ട് ഹരിക്കാനാവില്ല';
 
   @override
   String get errorNonIntegerDivision =>
-      'പൂർണ്ണസംഖ്യയല്ലാത്ത ഹരണം ഈ ലെവലിൽ അനുവദനീയമല്ല';
+      'ഈ ലെവലിൽ പൂർണ്ണസംഖ്യയല്ലാത്ത ഹരണം അനുവദനീയമല്ല';
 
   @override
   String get errorNotInteger =>
-      'പൂർണ്ണസംഖ്യയല്ലാത്ത ഉത്തരം ഈ ലെവലിൽ അനുവദനീയമല്ല';
+      'ഈ ലെവലിൽ പൂർണ്ണസംഖ്യയല്ലാത്ത ഉത്തരം അനുവദനീയമല്ല';
 
   @override
   String get errorBadFactorial =>
-      'ന്യൂനമല്ലാത്ത പൂർണ്ണസംഖ്യകൾക്ക് മാത്രമേ ഫാക്റ്റോറിയൽ ബാധകമാകൂ';
+      'ഫാക്ടോറിയൽ നെഗറ്റീവ് അല്ലാത്ത പൂർണ്ണസംഖ്യകൾക്ക് മാത്രമേ ബാധകമാകൂ';
 
   @override
-  String get errorUndefined => 'ഈ കണക്കിന് സാധുവായ ഉത്തരമില്ല';
+  String get errorUndefined => 'ഈ കണക്കുകൂട്ടലിന് സാധുവായ ഉത്തരമില്ല';
 
   @override
   String get skipNumberTitle => 'ഈ സംഖ്യ ഒഴിവാക്കണോ?';
@@ -361,10 +389,10 @@ class AppLocalizationsMl extends AppLocalizations {
   String get wellDone => 'നന്നായി ചെയ്തു!';
 
   @override
-  String get correctEquality => 'നിങ്ങൾ ശരിയായ ഒരു സമവാക്യം നിർമ്മിച്ചു.';
+  String get correctEquality => 'നിങ്ങൾ ശരിയായ ഒരു സമവാക്യം രൂപീകരിച്ചു.';
 
   @override
-  String get correctTitle => 'ശരിയുത്തരം!';
+  String get correctTitle => 'ശരിയാണ്!';
 
   @override
   String correctScoreMessage(int points) {
@@ -373,7 +401,7 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'സൂപ്പിൽ പരമാവധി $maxOperators ഓപ്പറേറ്ററുകൾ മാത്രമേ അനുവദിക്കൂ';
+    return 'സൂപ്പിൽ $maxOperators ഓപ്പറേറ്ററുകളുടെ പരിധി';
   }
 
   @override
@@ -381,11 +409,11 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'നൂഡിൽ പ്ലേറ്റ്: സൂപ്പിലേക്ക് വലിച്ചിടുക ($usedCount/$maxOperators)';
+    return 'നൂഡിൽസ് പ്ലേറ്റ്: സൂപ്പിലേക്ക് വലിച്ചിടുക ($usedCount/$maxOperators)';
   }
 
   @override
-  String get backToStart => 'തുടക്കത്തിലേക്ക് മടങ്ങുക';
+  String get backToStart => 'ആദ്യത്തേക്ക് മടങ്ങുക';
 
   @override
   String timeRemaining(int seconds) {

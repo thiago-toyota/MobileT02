@@ -1,30 +1,44 @@
-
 {
   "@@locale": "en",
-    
+  
   "loadingSoup": "Preparing the soup...",
   "loadError": "Could not load your solved numbers.",
-  "tryAgain":"Try again",
-  "alreadySolvedTitle": "You already solved this number",
-  "alreadySolvedMessage": "You already solved {digits}. Do you want to solve it again?",
+  "tryAgain": "Try again",
+  "alreadySolvedTitle": "You have already solved this number",
+  "alreadySolvedMessage": "You have already solved the number {digits}. Do you want to solve it again?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "randomEasy": "Random - Easy",
+  "randomMedium": "Random - Medium",
+  "randomAdvanced": "Random - Advanced",
+  "randomHard": "Random - Hard",
+  "gameChoosesFourDigitsEasy": "The game picks 4 easy digits",
+  "gameChoosesFourDigitsMedium": "The game picks 4 intermediate digits",
+  "gameChoosesFourDigitsAdvanced": "The game picks 4 advanced digits",
+  "gameChoosesFourDigitsHard": "The game picks 4 hard digits",
   "solveAgain": "Solve again",
   "chooseAnother": "Choose another",
   "account": "Account",
-  "language": "Language",
-  "email": "E-mail: ",
-  "logout": "Sign out",
+  "email": "Email: ",
+  "language": "Language", 
+  "logout": "Log out",
   "systemLanguage": "System language",
   "music": "Music",
   "backgroundMusic": "Background music",
   "tutorialWelcome": "Welcome to the tutorial",
-  "tutorialObjective": "Objective: use the 4 digits, always in the order they appear, to form an equation. Here the digits are 2 3 3 3.",
+  "tutorialObjective": "Goal: use the 4 digits, always in the order they appear, to build an equation. Here the digits are 2 3 3 3.",
   "example": "Example:",
   "tutorialEqualityCorrect": "Both sides equal 6, so the equation is correct.",
   "tutorialStep1": "• Drag the noodles from the plate into the spaces between the digits.",
   "tutorialStep2": "• Place the = sign and the operators: 2 ? 3 ? 3 ? 3.",
-  "tutorialStep3": "• To remove a noodle from the soup, drag it outside.",
-  "tutorialStep4": "• When you think it's correct, tap Check.",
-  "tutorialStep5": "• There is no timer or scoring here: feel free to experiment.",
+  "tutorialStep3": "• To remove a noodle from the soup, drag it out.",
+  "tutorialStep4": "• When you think it's right, tap Verify.",
+  "tutorialStep5": "• There is no timer or score here: feel free to experiment.",
   "showExampleInSoup": "See the example in the soup",
   "understood": "Got it",
   "chickenBroth": "Chicken broth",
@@ -37,13 +51,13 @@
   "brown": "Brown",
   "blueGrey": "Blue-grey",
   "pink": "Pink",
-  "chooseMode": "Choose a mode",
+  "chooseMode": "Choose mode",
   "educational": "Educational",
   "tutorialStepByStep": "Tutorial with a step-by-step example",
   "specific": "Specific",
   "chooseFourDigits": "You choose the 4 digits",
   "random": "Random",
-  "gameChoosesFourDigits": "The game randomly selects the 4 digits",
+  "gameChoosesFourDigits": "The game picks the 4 digits",
   "close": "Close",
   "settings": "Settings",
   "appearance": "Appearance",
@@ -59,11 +73,11 @@
   "fontFamily": "Font family",
   "font": "Font",
   "preview": "Preview",
-  "previewTitle": "The number soup is ready!",
+  "previewTitle": "The math soup is ready!",
   "previewDescription": "This is a preview of the selected typography.",
   "appColors": "App colors",
   "chooseSeedColor": "Choose a seed color",
-  "seedColorDescription": "The selected color will be used to generate the app palette.",
+  "seedColorDescription": "The selected color will be used to generate the app's palette.",
   "selectedColor": "Selected color: {color}",
   "@selectedColor": {
     "placeholders": {
@@ -74,48 +88,40 @@
   "disableMusic": "Disable music",
   "enableMusic": "Enable music",
   "restoreDefaultSettings": "Restore default settings",
-  "close": "Close",
-  "chooseMode": "Choose a mode",
-  "educational": "Educational",
-  "tutorialStepByStep": "Tutorial with a step-by-step example",
-  "specific": "Specific",
-  "chooseFourDigits": "You choose the 4 digits",
-  "random": "Random",
-  "gameChoosesFourDigits": "The game randomly selects the 4 digits",
   "appTitle": "Math Soup",
-  "levelPageTitle": "Choose the level",
+  "levelPageTitle": "Choose level",
   "levelEasy": "Easy",
   "levelMedium": "Intermediate",
   "levelAdvanced": "Advanced",
   "levelHard": "Hard",
   "helpTitle": "How to play",
-  "helpObjective": "Objective: create an equality using the 4 digits in the order they appear. Example: 3 × 2 = 3 + 3.",
-  "helpRule1": "• Drag the noodles from the plate into the soup, before, after, or between the digits.",
+  "helpObjective": "Goal: build an equation using the 4 digits in the order they appear. Example: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Drag the noodles from the plate into the soup—before, after, or between the digits.",
   "helpRule2": "• To remove a noodle, drag it out of the soup.",
   "helpRule3": "• You can use up to 9 symbols in total, including parentheses and the = sign.",
-  "helpRule4": "• Two digits side by side do not form a larger number: an operator must be placed between them.",
-  "helpRule5": "• In Easy and Intermediate levels, two consecutive × symbols (× ×) represent an exponentiation.",
-  "helpRule6": "• Outside Easy mode, divisions and non-integer results are not allowed.",
+  "helpRule4": "• Two digits side by side do not form a larger number: an operator is required between them.",
+  "helpRule5": "• On Easy and Intermediate levels, two consecutive × (× ×) count as a power.",
+  "helpRule6": "• Outside of Easy level, divisions and non-integer results are not allowed.",
   "helpTimeAndPoints": "Time and points",
-  "helpTimeRule1": "• You have 30 seconds. Tap Check to test your equation.",
-  "helpTimeRule2": "• If time runs out, you lose 10 points and the timer restarts.",
-  "helpTimeRule3": "• Each symbol in the soup is worth points: + − × ÷ floor and ceiling are worth 10; exponentiation (× ×) and roots are worth 20; ! and absolute value are worth 30. Parentheses are worth nothing.",
+  "helpTimeRule1": "• You have 30 seconds. Tap Verify to check.",
+  "helpTimeRule2": "• If time runs out, you lose 10 points and the clock resets.",
+  "helpTimeRule3": "• Each symbol in the soup is worth points: + − × ÷ floor and ceiling are worth 10; power (× ×) and roots are worth 20; ! and modulo are worth 30. Parentheses are worth nothing.",
   "helpUnderstood": "Got it",
   "digitsPageTitle": "Choose the 4 digits",
   "digitsPageStart": "Start",
   "errorNoEquals": "Missing the = sign",
   "errorManyEquals": "Use only one = sign",
-  "errorEmptySide": "Both sides of the = sign must contain something",
+  "errorEmptySide": "Both sides of = must have something",
   "errorMissingOperator": "Missing an operator between two numbers",
   "errorBadSyntax": "Invalid expression (check operators and parentheses)",
   "errorDivisionByZero": "Division by zero",
   "errorNonIntegerDivision": "Non-integer division is not allowed at this level",
   "errorNotInteger": "Non-integer result is not allowed at this level",
-  "errorBadFactorial": "Factorial is only valid for non-negative integers",
+  "errorBadFactorial": "Factorial only applies to non-negative integers",
   "errorUndefined": "This calculation has no valid result",
 
   "skipNumberTitle": "Skip this number?",
-  "skipNumberMessage": "You will lose {points} points and receive another number.",
+  "skipNumberMessage": "You lose {points} points and get another number.",
   "@skipNumberMessage": {
     "placeholders": {
       "points": {
@@ -138,9 +144,9 @@
   "nextNumber": "Next number",
   "ok": "OK",
   "wellDone": "Well done!",
-  "correctEquality": "You created a correct equality.",
+  "correctEquality": "You built a correct equation.",
   "correctTitle": "Correct!",
-  "correctScoreMessage": "The equality is correct. +{points} points",
+  "correctScoreMessage": "The equation is correct. +{points} points",
   "@correctScoreMessage": {
     "placeholders": {
       "points": {
@@ -149,7 +155,7 @@
     }
   },
 
-  "operatorLimitMessage": "Maximum of {maxOperators} operators in the soup",
+  "operatorLimitMessage": "Limit of {maxOperators} operators in the soup",
   "@operatorLimitMessage": {
     "placeholders": {
       "maxOperators": {
@@ -172,7 +178,6 @@
   },
 
   "backToStart": "Back to start",
-  "educational": "Educational",
   "timeRemaining": "Time: {seconds}",
   "@timeRemaining": {
     "placeholders": {
@@ -192,7 +197,7 @@
 
   "explanation": "Explanation",
   "clear": "Clear",
-  "verify": "Check",
+  "verify": "Verify",
   "skipWithPenalty": "Skip (-{points} points)",
   "@skipWithPenalty": {
     "placeholders": {

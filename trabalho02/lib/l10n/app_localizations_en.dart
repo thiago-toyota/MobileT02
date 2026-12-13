@@ -18,12 +18,38 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tryAgain => 'Try again';
 
   @override
-  String get alreadySolvedTitle => 'You already solved this number';
+  String get alreadySolvedTitle => 'You have already solved this number';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'You already solved $digits. Do you want to solve it again?';
+    return 'You have already solved the number $digits. Do you want to solve it again?';
   }
+
+  @override
+  String get randomEasy => 'Random - Easy';
+
+  @override
+  String get randomMedium => 'Random - Medium';
+
+  @override
+  String get randomAdvanced => 'Random - Advanced';
+
+  @override
+  String get randomHard => 'Random - Hard';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'The game picks 4 easy digits';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'The game picks 4 intermediate digits';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'The game picks 4 advanced digits';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'The game picks 4 hard digits';
 
   @override
   String get solveAgain => 'Solve again';
@@ -35,13 +61,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get account => 'Account';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'Email: ';
 
   @override
   String get language => 'Language';
 
   @override
-  String get logout => 'Sign out';
+  String get logout => 'Log out';
 
   @override
   String get systemLanguage => 'System language';
@@ -57,7 +83,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Objective: use the 4 digits, always in the order they appear, to form an equation. Here the digits are 2 3 3 3.';
+      'Goal: use the 4 digits, always in the order they appear, to build an equation. Here the digits are 2 3 3 3.';
 
   @override
   String get example => 'Example:';
@@ -76,14 +102,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• To remove a noodle from the soup, drag it outside.';
+      '• To remove a noodle from the soup, drag it out.';
 
   @override
-  String get tutorialStep4 => '• When you think it\'s correct, tap Check.';
+  String get tutorialStep4 => '• When you think it\'s right, tap Verify.';
 
   @override
   String get tutorialStep5 =>
-      '• There is no timer or scoring here: feel free to experiment.';
+      '• There is no timer or score here: feel free to experiment.';
 
   @override
   String get showExampleInSoup => 'See the example in the soup';
@@ -122,7 +148,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pink => 'Pink';
 
   @override
-  String get chooseMode => 'Choose a mode';
+  String get chooseMode => 'Choose mode';
 
   @override
   String get educational => 'Educational';
@@ -140,7 +166,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get random => 'Random';
 
   @override
-  String get gameChoosesFourDigits => 'The game randomly selects the 4 digits';
+  String get gameChoosesFourDigits => 'The game picks the 4 digits';
 
   @override
   String get close => 'Close';
@@ -188,7 +214,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get preview => 'Preview';
 
   @override
-  String get previewTitle => 'The number soup is ready!';
+  String get previewTitle => 'The math soup is ready!';
 
   @override
   String get previewDescription =>
@@ -202,7 +228,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get seedColorDescription =>
-      'The selected color will be used to generate the app palette.';
+      'The selected color will be used to generate the app\'s palette.';
 
   @override
   String selectedColor(Object color) {
@@ -225,7 +251,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'Math Soup';
 
   @override
-  String get levelPageTitle => 'Choose the level';
+  String get levelPageTitle => 'Choose level';
 
   @override
   String get levelEasy => 'Easy';
@@ -244,11 +270,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Objective: create an equality using the 4 digits in the order they appear. Example: 3 × 2 = 3 + 3.';
+      'Goal: build an equation using the 4 digits in the order they appear. Example: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Drag the noodles from the plate into the soup, before, after, or between the digits.';
+      '• Drag the noodles from the plate into the soup—before, after, or between the digits.';
 
   @override
   String get helpRule2 => '• To remove a noodle, drag it out of the soup.';
@@ -259,30 +285,29 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helpRule4 =>
-      '• Two digits side by side do not form a larger number: an operator must be placed between them.';
+      '• Two digits side by side do not form a larger number: an operator is required between them.';
 
   @override
   String get helpRule5 =>
-      '• In Easy and Intermediate levels, two consecutive × symbols (× ×) represent an exponentiation.';
+      '• On Easy and Intermediate levels, two consecutive × (× ×) count as a power.';
 
   @override
   String get helpRule6 =>
-      '• Outside Easy mode, divisions and non-integer results are not allowed.';
+      '• Outside of Easy level, divisions and non-integer results are not allowed.';
 
   @override
   String get helpTimeAndPoints => 'Time and points';
 
   @override
-  String get helpTimeRule1 =>
-      '• You have 30 seconds. Tap Check to test your equation.';
+  String get helpTimeRule1 => '• You have 30 seconds. Tap Verify to check.';
 
   @override
   String get helpTimeRule2 =>
-      '• If time runs out, you lose 10 points and the timer restarts.';
+      '• If time runs out, you lose 10 points and the clock resets.';
 
   @override
   String get helpTimeRule3 =>
-      '• Each symbol in the soup is worth points: + − × ÷ floor and ceiling are worth 10; exponentiation (× ×) and roots are worth 20; ! and absolute value are worth 30. Parentheses are worth nothing.';
+      '• Each symbol in the soup is worth points: + − × ÷ floor and ceiling are worth 10; power (× ×) and roots are worth 20; ! and modulo are worth 30. Parentheses are worth nothing.';
 
   @override
   String get helpUnderstood => 'Got it';
@@ -300,8 +325,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get errorManyEquals => 'Use only one = sign';
 
   @override
-  String get errorEmptySide =>
-      'Both sides of the = sign must contain something';
+  String get errorEmptySide => 'Both sides of = must have something';
 
   @override
   String get errorMissingOperator => 'Missing an operator between two numbers';
@@ -323,7 +347,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errorBadFactorial =>
-      'Factorial is only valid for non-negative integers';
+      'Factorial only applies to non-negative integers';
 
   @override
   String get errorUndefined => 'This calculation has no valid result';
@@ -333,7 +357,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String skipNumberMessage(int points) {
-    return 'You will lose $points points and receive another number.';
+    return 'You lose $points points and get another number.';
   }
 
   @override
@@ -357,19 +381,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wellDone => 'Well done!';
 
   @override
-  String get correctEquality => 'You created a correct equality.';
+  String get correctEquality => 'You built a correct equation.';
 
   @override
   String get correctTitle => 'Correct!';
 
   @override
   String correctScoreMessage(int points) {
-    return 'The equality is correct. +$points points';
+    return 'The equation is correct. +$points points';
   }
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'Maximum of $maxOperators operators in the soup';
+    return 'Limit of $maxOperators operators in the soup';
   }
 
   @override
@@ -400,7 +424,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get clear => 'Clear';
 
   @override
-  String get verify => 'Check';
+  String get verify => 'Verify';
 
   @override
   String skipWithPenalty(int points) {

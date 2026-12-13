@@ -9,7 +9,7 @@ class AppLocalizationsBn extends AppLocalizations {
   AppLocalizationsBn([String locale = 'bn']) : super(locale);
 
   @override
-  String get loadingSoup => 'স্যুপ তৈরি করা হচ্ছে...';
+  String get loadingSoup => 'স্যুপ তৈরি হচ্ছে...';
 
   @override
   String get loadError => 'আপনার সমাধান করা সংখ্যাগুলো লোড করা যায়নি।';
@@ -18,12 +18,36 @@ class AppLocalizationsBn extends AppLocalizations {
   String get tryAgain => 'আবার চেষ্টা করুন';
 
   @override
-  String get alreadySolvedTitle => 'আপনি ইতিমধ্যে এই সংখ্যাটি সমাধান করেছেন';
+  String get alreadySolvedTitle => 'আপনি এই সংখ্যাটি আগেই সমাধান করেছেন';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'আপনি ইতিমধ্যে $digits সংখ্যাটি সমাধান করেছেন। আবার সমাধান করতে চান?';
+    return 'আপনি $digits সংখ্যাটি আগেই সমাধান করেছেন। আবার সমাধান করতে চান?';
   }
+
+  @override
+  String get randomEasy => 'এলোমেলো - সহজ';
+
+  @override
+  String get randomMedium => 'এলোমেলো - মাঝারি';
+
+  @override
+  String get randomAdvanced => 'এলোমেলো - উন্নত';
+
+  @override
+  String get randomHard => 'এলোমেলো - কঠিন';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'গেমটি ৪টি সহজ অঙ্ক বেছে নেয়';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'গেমটি ৪টি মাঝারি অঙ্ক বেছে নেয়';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'গেমটি ৪টি উন্নত অঙ্ক বেছে নেয়';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'গেমটি ৪টি কঠিন অঙ্ক বেছে নেয়';
 
   @override
   String get solveAgain => 'আবার সমাধান করুন';
@@ -35,13 +59,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get account => 'অ্যাকাউন্ট';
 
   @override
-  String get email => 'ই-মেইল: ';
+  String get email => 'ইমেইল: ';
 
   @override
   String get language => 'ভাষা';
 
   @override
-  String get logout => 'অ্যাকাউন্ট থেকে লগ আউট';
+  String get logout => 'লগ আউট';
 
   @override
   String get systemLanguage => 'সিস্টেমের ভাষা';
@@ -50,14 +74,14 @@ class AppLocalizationsBn extends AppLocalizations {
   String get music => 'সঙ্গীত';
 
   @override
-  String get backgroundMusic => 'ব্যাকগ্রাউন্ড মিউজিক';
+  String get backgroundMusic => 'ব্যাকগ্রাউন্ড সঙ্গীত';
 
   @override
   String get tutorialWelcome => 'টিউটোরিয়ালে স্বাগতম';
 
   @override
   String get tutorialObjective =>
-      'লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে ঠিক সেই ক্রমে ব্যবহার করে একটি সমতা তৈরি করা। এখানে অঙ্কগুলো হলো 2 3 3 3।';
+      'লক্ষ্য: ৪টি অঙ্ক ঠিক যে ক্রমে আছে সেই ক্রমেই ব্যবহার করে একটি সমতা তৈরি করা। এখানে অঙ্কগুলো হলো 2 3 3 3।';
 
   @override
   String get example => 'উদাহরণ:';
@@ -74,7 +98,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• স্যুপ থেকে নুডলস সরাতে সেটিকে টেনে বাইরে বের করুন।';
+      '• স্যুপ থেকে একটি নুডলস সরাতে চাইলে সেটিকে বাইরে টেনে আনুন।';
 
   @override
   String get tutorialStep4 => '• সঠিক মনে হলে যাচাই করুন-এ ট্যাপ করুন।';
@@ -138,7 +162,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get random => 'এলোমেলো';
 
   @override
-  String get gameChoosesFourDigits => 'গেম ৪টি অঙ্ক বেছে নেবে';
+  String get gameChoosesFourDigits => 'গেমটি ৪টি অঙ্ক বেছে নেয়';
 
   @override
   String get close => 'বন্ধ করুন';
@@ -150,7 +174,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get appearance => 'চেহারা';
 
   @override
-  String get appTheme => 'অ্যাপের থিম';
+  String get appTheme => 'অ্যাপ থিম';
 
   @override
   String get system => 'সিস্টেম';
@@ -159,7 +183,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get light => 'হালকা';
 
   @override
-  String get dark => 'ডার্ক';
+  String get dark => 'গাঢ়';
 
   @override
   String get typography => 'টাইপোগ্রাফি';
@@ -189,7 +213,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get previewTitle => 'হিসাবের স্যুপ প্রস্তুত!';
 
   @override
-  String get previewDescription => 'এটি নির্বাচিত ফন্টের একটি নমুনা প্রদর্শন।';
+  String get previewDescription => 'এটি নির্বাচিত টাইপোগ্রাফির একটি নমুনা।';
 
   @override
   String get appColors => 'অ্যাপের রঙ';
@@ -222,7 +246,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get appTitle => 'হিসাবের স্যুপ';
 
   @override
-  String get levelPageTitle => 'লেভেল বেছে নিন';
+  String get levelPageTitle => 'স্তর বেছে নিন';
 
   @override
   String get levelEasy => 'সহজ';
@@ -231,7 +255,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get levelMedium => 'মাঝারি';
 
   @override
-  String get levelAdvanced => 'অ্যাডভান্সড';
+  String get levelAdvanced => 'উন্নত';
 
   @override
   String get levelHard => 'কঠিন';
@@ -241,14 +265,15 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে সেই ক্রমে ব্যবহার করে একটি সমতা তৈরি করা। উদাহরণ: 3 × 2 = 3 + 3।';
+      'লক্ষ্য: ৪টি অঙ্ক যে ক্রমে আছে সেই ক্রমেই ব্যবহার করে একটি সমতা তৈরি করা। উদাহরণ: 3 × 2 = 3 + 3।';
 
   @override
   String get helpRule1 =>
-      '• প্লেট থেকে নুডলস টেনে স্যুপে রাখুন — অঙ্কগুলোর আগে, পরে বা মাঝখানে।';
+      '• প্লেট থেকে নুডলস টেনে স্যুপে রাখুন—অঙ্কগুলোর আগে, পরে বা মাঝে।';
 
   @override
-  String get helpRule2 => '• নুডলস সরাতে সেটিকে টেনে স্যুপের বাইরে নিয়ে যান।';
+  String get helpRule2 =>
+      '• একটি নুডলস সরাতে চাইলে সেটিকে স্যুপের বাইরে টেনে আনুন।';
 
   @override
   String get helpRule3 =>
@@ -256,30 +281,30 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get helpRule4 =>
-      '• পাশাপাশি দুটি অঙ্ক বড় সংখ্যা তৈরি করে না: মাঝখানে একটি অপারেটর থাকতে হবে।';
+      '• পাশাপাশি থাকা দুটি অঙ্ক মিলে বড় কোনো সংখ্যা তৈরি করে না; এদের মাঝে একটি অপারেটর থাকতে হবে।';
 
   @override
   String get helpRule5 =>
-      '• সহজ ও মাঝারি লেভেলে পরপর দুটি × (× ×) ঘাত (পাওয়ার) হিসেবে গণ্য হয়।';
+      '• সহজ ও মাঝারি স্তরে পরপর দুটি × (× ×) ঘাত বা পাওয়ার হিসেবে গণ্য হয়।';
 
   @override
   String get helpRule6 =>
-      '• সহজ লেভেলের বাইরে ভাগ এবং অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়।';
+      '• সহজ স্তর ছাড়া অন্য স্তরে ভাগ এবং অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়।';
 
   @override
   String get helpTimeAndPoints => 'সময় ও পয়েন্ট';
 
   @override
   String get helpTimeRule1 =>
-      '• আপনার হাতে ৩০ সেকেন্ড সময় আছে। পরীক্ষা করতে যাচাই করুন-এ ট্যাপ করুন।';
+      '• আপনার কাছে ৩০ সেকেন্ড আছে। পরীক্ষা করতে যাচাই করুন-এ ট্যাপ করুন।';
 
   @override
   String get helpTimeRule2 =>
-      '• সময় শেষ হয়ে গেলে আপনি ১০ পয়েন্ট হারাবেন এবং টাইমার আবার শুরু হবে।';
+      '• সময় শেষ হয়ে গেলে আপনি ১০ পয়েন্ট হারাবেন এবং ঘড়ি পুনরায় শুরু হবে।';
 
   @override
   String get helpTimeRule3 =>
-      '• স্যুপের প্রতিটি প্রতীকের পয়েন্ট আছে: + − × ÷, ফ্লোর ও সিলিং ১০ পয়েন্ট; ঘাত (× ×), মূল (রুট) ২০ পয়েন্ট; ! ও মডুলো ৩০ পয়েন্ট। বন্ধনীর কোনো পয়েন্ট নেই।';
+      '• স্যুপের প্রতিটি প্রতীকের পয়েন্ট আছে: + − × ÷ ফ্লোর এবং সিলিং-এর মান ১০; ঘাত (× ×) ও বর্গমূল/মূলের মান ২০; ! এবং মডুলাসের মান ৩০। বন্ধনীর কোনো মান নেই।';
 
   @override
   String get helpUnderstood => 'বুঝেছি';
@@ -291,7 +316,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get digitsPageStart => 'শুরু করুন';
 
   @override
-  String get errorNoEquals => '= চিহ্ন নেই';
+  String get errorNoEquals => '= চিহ্নটি নেই';
 
   @override
   String get errorManyEquals => 'শুধুমাত্র একটি = চিহ্ন ব্যবহার করুন';
@@ -303,25 +328,24 @@ class AppLocalizationsBn extends AppLocalizations {
   String get errorMissingOperator => 'দুটি সংখ্যার মাঝে একটি অপারেটর নেই';
 
   @override
-  String get errorBadSyntax =>
-      'অবৈধ এক্সপ্রেশন (অপারেটর ও বন্ধনী পরীক্ষা করুন)';
+  String get errorBadSyntax => 'অবৈধ রাশিমালা (অপারেটর ও বন্ধনী যাচাই করুন)';
 
   @override
   String get errorDivisionByZero => 'শূন্য দিয়ে ভাগ করা যায় না';
 
   @override
   String get errorNonIntegerDivision =>
-      'এই লেভেলে অ-পূর্ণসংখ্যা ভাগ অনুমোদিত নয়';
+      'এই স্তরে অ-পূর্ণসংখ্যা ভাগ অনুমোদিত নয়';
 
   @override
-  String get errorNotInteger => 'এই লেভেলে অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়';
+  String get errorNotInteger => 'এই স্তরে অ-পূর্ণসংখ্যা ফলাফল অনুমোদিত নয়';
 
   @override
   String get errorBadFactorial =>
-      'ফ্যাক্টোরিয়াল শুধুমাত্র ঋণাত্মক নয় এমন পূর্ণসংখ্যার জন্য প্রযোজ্য';
+      'ফ্যাক্টোরিয়াল শুধুমাত্র অ-ঋণাত্মক পূর্ণসংখ্যার জন্য প্রযোজ্য';
 
   @override
-  String get errorUndefined => 'এই হিসাবের কোনো বৈধ মান নেই';
+  String get errorUndefined => 'এই হিসাবটির কোনো বৈধ ফলাফল নেই';
 
   @override
   String get skipNumberTitle => 'এই সংখ্যাটি বাদ দেবেন?';
@@ -355,7 +379,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get correctEquality => 'আপনি একটি সঠিক সমতা তৈরি করেছেন।';
 
   @override
-  String get correctTitle => 'সঠিক!';
+  String get correctTitle => 'সঠিক হয়েছে!';
 
   @override
   String correctScoreMessage(int points) {
@@ -368,7 +392,7 @@ class AppLocalizationsBn extends AppLocalizations {
   }
 
   @override
-  String get differentSides => 'উভয় পাশ ভিন্ন';
+  String get differentSides => 'উভয় পাশ আলাদা';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {

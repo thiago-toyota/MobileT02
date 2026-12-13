@@ -26,6 +26,30 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
+  String get randomEasy => 'Ngẫu nhiên - Dễ';
+
+  @override
+  String get randomMedium => 'Ngẫu nhiên - Trung bình';
+
+  @override
+  String get randomAdvanced => 'Ngẫu nhiên - Nâng cao';
+
+  @override
+  String get randomHard => 'Ngẫu nhiên - Khó';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Trò chơi chọn 4 chữ số dễ';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'Trò chơi chọn 4 chữ số trung bình';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'Trò chơi chọn 4 chữ số nâng cao';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Trò chơi chọn 4 chữ số khó';
+
+  @override
   String get solveAgain => 'Giải lại';
 
   @override
@@ -35,7 +59,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get account => 'Tài khoản';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'Email: ';
 
   @override
   String get language => 'Ngôn ngữ';
@@ -47,7 +71,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get systemLanguage => 'Ngôn ngữ hệ thống';
 
   @override
-  String get music => 'Nhạc';
+  String get music => 'Âm nhạc';
 
   @override
   String get backgroundMusic => 'Nhạc nền';
@@ -57,31 +81,32 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Mục tiêu: dùng 4 chữ số, luôn theo đúng thứ tự xuất hiện, để tạo thành một đẳng thức. Ở đây các chữ số là 2 3 3 3.';
+      'Mục tiêu: sử dụng 4 chữ số, luôn theo đúng thứ tự xuất hiện, để tạo thành một đẳng thức. Ở đây các chữ số là 2 3 3 3.';
 
   @override
   String get example => 'Ví dụ:';
 
   @override
-  String get tutorialEqualityCorrect => 'Hai vế đều ra 6, nên đẳng thức đúng.';
+  String get tutorialEqualityCorrect =>
+      'Cả hai vế đều bằng 6, nên đẳng thức đúng.';
 
   @override
   String get tutorialStep1 =>
-      '• Kéo sợi mì từ đĩa vào các vị trí giữa các chữ số.';
+      '• Kéo sợi mì từ đĩa vào các khoảng trống giữa các chữ số.';
 
   @override
   String get tutorialStep2 => '• Đặt dấu = và các toán tử: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
-      '• Để lấy một sợi mì ra khỏi súp, hãy kéo nó ra ngoài.';
+      '• Để lấy sợi mì ra khỏi súp, hãy kéo nó ra ngoài.';
 
   @override
-  String get tutorialStep4 => '• Khi thấy đã đúng, chạm vào Kiểm tra.';
+  String get tutorialStep4 => '• Khi bạn thấy đã đúng, hãy chạm vào Kiểm tra.';
 
   @override
   String get tutorialStep5 =>
-      '• Ở đây không có giới hạn thời gian hay điểm số: hãy thoải mái thử nghiệm.';
+      '• Ở đây không có thời gian hay điểm số: hãy thoải mái thử nghiệm.';
 
   @override
   String get showExampleInSoup => 'Xem ví dụ trong súp';
@@ -108,13 +133,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get orange => 'Cam';
 
   @override
-  String get turquoise => 'Xanh ngọc lam';
+  String get turquoise => 'Ngọc lam';
 
   @override
   String get brown => 'Nâu';
 
   @override
-  String get blueGrey => 'Xám xanh';
+  String get blueGrey => 'Xanh xám';
 
   @override
   String get pink => 'Hồng';
@@ -129,16 +154,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String get tutorialStepByStep => 'Hướng dẫn với ví dụ từng bước';
 
   @override
-  String get specific => 'Tùy chọn cụ thể';
+  String get specific => 'Cụ thể';
 
   @override
-  String get chooseFourDigits => 'Bạn chọn 4 chữ số';
+  String get chooseFourDigits => 'Bạn tự chọn 4 chữ số';
 
   @override
   String get random => 'Ngẫu nhiên';
 
   @override
-  String get gameChoosesFourDigits => 'Trò chơi chọn ngẫu nhiên 4 chữ số';
+  String get gameChoosesFourDigits => 'Trò chơi chọn 4 chữ số';
 
   @override
   String get close => 'Đóng';
@@ -186,13 +211,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get preview => 'Xem trước';
 
   @override
-  String get previewTitle => 'Súp phép tính đã sẵn sàng!';
+  String get previewTitle => 'Súp tính toán đã sẵn sàng!';
 
   @override
-  String get previewDescription => 'Đây là bản minh họa cho kiểu chữ đã chọn.';
+  String get previewDescription => 'Đây là bản xem trước của kiểu chữ đã chọn.';
 
   @override
-  String get appColors => 'Màu sắc ứng dụng';
+  String get appColors => 'Màu ứng dụng';
 
   @override
   String get chooseSeedColor => 'Chọn màu chủ đạo';
@@ -219,7 +244,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get restoreDefaultSettings => 'Khôi phục cài đặt mặc định';
 
   @override
-  String get appTitle => 'Súp Phép Tính';
+  String get appTitle => 'Súp Tính Toán';
 
   @override
   String get levelPageTitle => 'Chọn cấp độ';
@@ -241,30 +266,30 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Mục tiêu: tạo một đẳng thức bằng cách dùng 4 chữ số theo đúng thứ tự xuất hiện. Ví dụ: 3 × 2 = 3 + 3.';
+      'Mục tiêu: tạo thành một đẳng thức bằng 4 chữ số theo đúng thứ tự xuất hiện. Ví dụ: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Kéo sợi mì từ đĩa vào súp — trước, sau hoặc giữa các chữ số.';
+      '• Kéo mì từ đĩa vào súp—trước, sau hoặc giữa các chữ số.';
 
   @override
-  String get helpRule2 => '• Để bỏ một sợi mì, hãy kéo nó ra khỏi súp.';
+  String get helpRule2 => '• Để lấy mì ra, hãy kéo nó ra khỏi súp.';
 
   @override
   String get helpRule3 =>
-      '• Bạn có thể dùng tối đa 9 ký hiệu, bao gồm dấu ngoặc và dấu =.';
+      '• Bạn có thể dùng tối đa 9 ký hiệu tổng cộng, bao gồm dấu ngoặc và dấu =.';
 
   @override
   String get helpRule4 =>
-      '• Hai chữ số cạnh nhau không tạo thành số lớn hơn: cần có toán tử ở giữa.';
+      '• Hai chữ số cạnh nhau không tạo thành số lớn hơn: cần có toán tử ở giữa chúng.';
 
   @override
   String get helpRule5 =>
-      '• Ở cấp độ Dễ và Trung bình, hai dấu × liên tiếp (× ×) là lũy thừa.';
+      '• Ở cấp độ Dễ và Trung bình, hai dấu × liên tiếp (× ×) được tính là lũy thừa.';
 
   @override
   String get helpRule6 =>
-      '• Ngoài cấp độ Dễ, phép chia và kết quả không nguyên không được phép.';
+      '• Ngoài cấp độ Dễ, phép chia và kết quả không phải số nguyên không được phép.';
 
   @override
   String get helpTimeAndPoints => 'Thời gian và điểm số';
@@ -273,11 +298,12 @@ class AppLocalizationsVi extends AppLocalizations {
   String get helpTimeRule1 => '• Bạn có 30 giây. Chạm Kiểm tra để thử.';
 
   @override
-  String get helpTimeRule2 => '• Hết giờ, bạn mất 10 điểm và đồng hồ đếm lại.';
+  String get helpTimeRule2 =>
+      '• Nếu hết giờ, bạn sẽ mất 10 điểm và đồng hồ đếm lại từ đầu.';
 
   @override
   String get helpTimeRule3 =>
-      '• Mỗi ký hiệu trong súp có điểm riêng: + − × ÷, làm tròn xuống (floor) và làm tròn lên (ceiling) được 10 điểm; lũy thừa (× ×), căn bậc (roots) được 20 điểm; ! và chia lấy dư (modulo) được 30 điểm. Dấu ngoặc không tính điểm.';
+      '• Mỗi ký hiệu trong súp đều có điểm: + − × ÷ làm tròn xuống và làm tròn lên là 10 điểm; lũy thừa (× ×) và căn là 20 điểm; ! và chia lấy dư là 30 điểm. Dấu ngoặc không có điểm.';
 
   @override
   String get helpUnderstood => 'Đã hiểu';
@@ -292,7 +318,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get errorNoEquals => 'Thiếu dấu =';
 
   @override
-  String get errorManyEquals => 'Chỉ dùng một dấu =';
+  String get errorManyEquals => 'Chỉ dùng một dấu = duy nhất';
 
   @override
   String get errorEmptySide => 'Cả hai vế của dấu = đều phải có nội dung';
@@ -313,7 +339,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get errorNotInteger =>
-      'Kết quả không nguyên không được phép ở cấp độ này';
+      'Kết quả không phải số nguyên không được phép ở cấp độ này';
 
   @override
   String get errorBadFactorial =>
@@ -327,7 +353,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String skipNumberMessage(int points) {
-    return 'Bạn mất $points điểm và nhận một số khác.';
+    return 'Bạn sẽ mất $points điểm và nhận một số khác.';
   }
 
   @override
@@ -363,7 +389,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'Giới hạn tối đa $maxOperators toán tử trong súp';
+    return 'Giới hạn $maxOperators toán tử trong súp';
   }
 
   @override
@@ -375,7 +401,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get backToStart => 'Về màn hình bắt đầu';
+  String get backToStart => 'Quay về đầu';
 
   @override
   String timeRemaining(int seconds) {

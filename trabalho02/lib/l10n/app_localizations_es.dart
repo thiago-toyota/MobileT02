@@ -26,6 +26,34 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
+  String get randomEasy => 'Aleatorio - Fácil';
+
+  @override
+  String get randomMedium => 'Aleatorio - Medio';
+
+  @override
+  String get randomAdvanced => 'Aleatorio - Avanzado';
+
+  @override
+  String get randomHard => 'Aleatorio - Difícil';
+
+  @override
+  String get gameChoosesFourDigitsEasy =>
+      'El juego sortea los 4 dígitos fáciles';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'El juego sortea los 4 dígitos intermedios';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'El juego sortea los 4 dígitos avanzados';
+
+  @override
+  String get gameChoosesFourDigitsHard =>
+      'El juego sortea los 4 dígitos difíciles';
+
+  @override
   String get solveAgain => 'Resolver de nuevo';
 
   @override
@@ -57,33 +85,33 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Objetivo: usar los 4 dígitos, siempre en el orden en que aparecen, para construir una igualdad. Aquí los dígitos son 2 3 3 3.';
+      'Objetivo: usar los 4 dígitos, siempre en el orden en que aparecen, para armar una igualdad. Aquí los dígitos son 2 3 3 3.';
 
   @override
   String get example => 'Ejemplo:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'Ambos lados dan 6, por lo que la igualdad es correcta.';
+      'Ambos lados dan 6, así que la igualdad es correcta.';
 
   @override
   String get tutorialStep1 =>
-      '• Arrastra los fideos del plato a los espacios entre los dígitos.';
+      '• Arrastra los fideos del plato hacia los espacios entre los dígitos.';
 
   @override
   String get tutorialStep2 => '• Coloca el = y los operadores: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
-      '• Para quitar un fideo de la sopa, arrástralo hacia afuera.';
+      '• Para sacar un fideo de la sopa, arrástralo hacia afuera.';
 
   @override
   String get tutorialStep4 =>
-      '• Cuando creas que está correcto, toca Verificar.';
+      '• Cuando creas que está bien, toca en Verificar.';
 
   @override
   String get tutorialStep5 =>
-      '• Aquí no hay tiempo ni puntos: siéntete libre de experimentar.';
+      '• Aquí no hay tiempo ni puntos: tómate tu tiempo para probar.';
 
   @override
   String get showExampleInSoup => 'Ver el ejemplo en la sopa';
@@ -210,7 +238,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get custom => 'Personalizada';
+  String get custom => 'Personalizado';
 
   @override
   String get disableMusic => 'Desactivar música';
@@ -244,27 +272,26 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Objetivo: crear una igualdad utilizando los 4 dígitos en el orden en que aparecen. Ejemplo: 3 × 2 = 3 + 3.';
+      'Objetivo: armar una igualdad usando los 4 dígitos en el orden en que aparecen. Ejemplo: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
       '• Arrastra los fideos del plato a la sopa, antes, después o entre los dígitos.';
 
   @override
-  String get helpRule2 =>
-      '• Para quitar un fideo, arrástralo fuera de la sopa.';
+  String get helpRule2 => '• Para sacar un fideo, arrástralo fuera de la sopa.';
 
   @override
   String get helpRule3 =>
-      '• Puedes utilizar hasta 9 símbolos en total, incluidos los paréntesis y el signo =.';
+      '• Puedes usar hasta 9 símbolos en total, incluidos paréntesis y el signo de =.';
 
   @override
   String get helpRule4 =>
-      '• Dos dígitos uno al lado del otro no forman un número mayor: debe haber un operador entre ellos.';
+      '• Dos dígitos seguidos no forman un número mayor: hace falta un operador entre ellos.';
 
   @override
   String get helpRule5 =>
-      '• En los niveles Fácil e Intermedio, dos símbolos × consecutivos (× ×) representan una potencia.';
+      '• En los niveles Fácil e Intermedio, dos × seguidos (× ×) valen como una potencia.';
 
   @override
   String get helpRule6 =>
@@ -275,15 +302,15 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get helpTimeRule1 =>
-      '• Tienes 30 segundos. Pulsa Comprobar para verificar tu igualdad.';
+      '• Tienes 30 segundos. Toca en Verificar para comprobar.';
 
   @override
   String get helpTimeRule2 =>
-      '• Si se acaba el tiempo, pierdes 10 puntos y el temporizador se reinicia.';
+      '• Si se acaba el tiempo, pierdes 10 puntos y el reloj se reinicia.';
 
   @override
   String get helpTimeRule3 =>
-      '• Cada símbolo en la sopa otorga puntos: + − × ÷ suelo y techo valen 10; las potencias (× ×) y las raíces valen 20; ! y el valor absoluto valen 30. Los paréntesis no valen nada.';
+      '• Cada símbolo en la sopa vale puntos: + − × ÷ piso y techo valen 10; potencia (× ×) y raíces valen 20; ! y módulo valen 30. Los paréntesis no valen nada.';
 
   @override
   String get helpUnderstood => 'Entendido';
@@ -292,7 +319,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get digitsPageTitle => 'Elige los 4 dígitos';
 
   @override
-  String get digitsPageStart => 'Comenzar';
+  String get digitsPageStart => 'Empezar';
 
   @override
   String get errorNoEquals => 'Falta el signo de =';
@@ -301,14 +328,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get errorManyEquals => 'Usa solo un signo de =';
 
   @override
-  String get errorEmptySide => 'Ambos lados del = deben contener algo';
+  String get errorEmptySide => 'Ambos lados del = deben tener algo';
 
   @override
   String get errorMissingOperator => 'Falta un operador entre dos números';
 
   @override
   String get errorBadSyntax =>
-      'Expresión inválida (comprueba los operadores y los paréntesis)';
+      'Expresión no válida (revisa operadores y paréntesis)';
 
   @override
   String get errorDivisionByZero => 'División por cero';
@@ -323,17 +350,17 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get errorBadFactorial =>
-      'El factorial solo es válido para enteros no negativos';
+      'El factorial solo aplica a enteros no negativos';
 
   @override
-  String get errorUndefined => 'Este cálculo no tiene un resultado válido';
+  String get errorUndefined => 'Esta cuenta no tiene un resultado válido';
 
   @override
   String get skipNumberTitle => '¿Saltar este número?';
 
   @override
   String skipNumberMessage(int points) {
-    return 'Perderás $points puntos y recibirás otro número.';
+    return 'Pierdes $points puntos y recibes otro número.';
   }
 
   @override
@@ -357,10 +384,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get wellDone => '¡Muy bien!';
 
   @override
-  String get correctEquality => 'Has creado una igualdad correcta.';
+  String get correctEquality => 'Armaste una igualdad correcta.';
 
   @override
-  String get correctTitle => '¡Correcto!';
+  String get correctTitle => '¡Acertaste!';
 
   @override
   String correctScoreMessage(int points) {
@@ -400,7 +427,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get clear => 'Limpiar';
 
   @override
-  String get verify => 'Comprobar';
+  String get verify => 'Verificar';
 
   @override
   String skipWithPenalty(int points) {

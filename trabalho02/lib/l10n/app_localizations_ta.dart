@@ -9,7 +9,7 @@ class AppLocalizationsTa extends AppLocalizations {
   AppLocalizationsTa([String locale = 'ta']) : super(locale);
 
   @override
-  String get loadingSoup => 'சூப் தயாராகிறது...';
+  String get loadingSoup => 'சூப் தயாரிக்கப்படுகிறது...';
 
   @override
   String get loadError => 'நீங்கள் தீர்த்த எண்களை ஏற்ற முடியவில்லை.';
@@ -23,8 +23,36 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String alreadySolvedMessage(String digits) {
-    return '$digits என்ற எண்ணை நீங்கள் ஏற்கனவே தீர்த்துவிட்டீர்கள். மீண்டும் தீர்க்க வேண்டுமா?';
+    return '$digits என்ற எண்ணை நீங்கள் ஏற்கனவே தீர்த்துவிட்டீர்கள். மீண்டும் தீர்க்க விரும்புகிறீர்களா?';
   }
+
+  @override
+  String get randomEasy => 'சீரற்றது - எளிது';
+
+  @override
+  String get randomMedium => 'சீரற்றது - நடுத்தரம்';
+
+  @override
+  String get randomAdvanced => 'சீரற்றது - மேம்பட்டது';
+
+  @override
+  String get randomHard => 'சீரற்றது - கடினம்';
+
+  @override
+  String get gameChoosesFourDigitsEasy =>
+      'விளையாட்டு 4 எளிய இலக்கங்களைத் தேர்ந்தெடுக்கிறது';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'விளையாட்டு 4 நடுத்தர இலக்கங்களைத் தேர்ந்தெடுக்கிறது';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'விளையாட்டு 4 மேம்பட்ட இலக்கங்களைத் தேர்ந்தெடுக்கிறது';
+
+  @override
+  String get gameChoosesFourDigitsHard =>
+      'விளையாட்டு 4 கடினமான இலக்கங்களைத் தேர்ந்தெடுக்கிறது';
 
   @override
   String get solveAgain => 'மீண்டும் தீர்க்கவும்';
@@ -54,26 +82,26 @@ class AppLocalizationsTa extends AppLocalizations {
   String get backgroundMusic => 'பின்னணி இசை';
 
   @override
-  String get tutorialWelcome => 'வழிகாட்டிக்கு வரவேற்கிறோம்';
+  String get tutorialWelcome => 'பயிற்சிக்கு வரவேற்கிறோம்';
 
   @override
   String get tutorialObjective =>
-      'நோக்கம்: ஒரு சமன்பாட்டை உருவாக்க, தோன்றும் அதே வரிசையில் 4 இலக்கங்களைப் பயன்படுத்தவும். இங்கே இலக்கங்கள் 2 3 3 3 ஆகும்.';
+      'இலக்கு: ஒரு சமன்பாட்டை உருவாக்க, 4 இலக்கங்களும் தோன்றும் வரிசையிலேயே எப்போதும் பயன்படுத்தவும். இங்கு இலக்கங்கள் 2 3 3 3.';
 
   @override
   String get example => 'உதாரணம்:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'இருபுறமும் 6 வருவதால், சமன்பாடு சரியானது.';
+      'இரு பக்கங்களும் 6 ஆக இருப்பதால், சமன்பாடு சரியானது.';
 
   @override
   String get tutorialStep1 =>
-      '• தட்டிலிருந்து நூடுல்ஸ்களை இழுத்து இலக்கங்களுக்கு இடையே உள்ள இடங்களில் வைக்கவும்.';
+      '• தட்டிலிருந்து நூடுல்ஸ்களை இழுத்து இலக்கங்களுக்கு இடையிலான இடைவெளிகளில் வைக்கவும்.';
 
   @override
   String get tutorialStep2 =>
-      '• = குறியீட்டையும் ஆபரேட்டர்களையும் வைக்கவும்: 2 ? 3 ? 3 ? 3.';
+      '• = குறியையும் ஆபரேட்டர்களையும் வைக்கவும்: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
@@ -81,11 +109,11 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get tutorialStep4 =>
-      '• சரியாக இருப்பதாகத் தோன்றினால், சரிபார் என்பதைத் தட்டவும்.';
+      '• சரியாக இருப்பதாகத் தோன்றும்போது, சரிபார் என்பதைத் தட்டவும்.';
 
   @override
   String get tutorialStep5 =>
-      '• இங்கே நேர வரம்போ புள்ளிகளோ இல்லை: தயங்காமல் முயற்சி செய்து பாருங்கள்.';
+      '• இங்கு நேரமோ புள்ளிகளோ இல்லை: தயங்காமல் பரிசோதித்துப் பாருங்கள்.';
 
   @override
   String get showExampleInSoup => 'சூப்பில் உதாரணத்தைக் காட்டு';
@@ -94,7 +122,7 @@ class AppLocalizationsTa extends AppLocalizations {
   String get understood => 'புரிந்தது';
 
   @override
-  String get chickenBroth => 'கோழி சூப்';
+  String get chickenBroth => 'சிக்கன் சூப்';
 
   @override
   String get blue => 'நீலம்';
@@ -118,35 +146,35 @@ class AppLocalizationsTa extends AppLocalizations {
   String get brown => 'பழுப்பு';
 
   @override
-  String get blueGrey => 'நீலச் சாம்பல்';
+  String get blueGrey => 'நீல-சாம்பல்';
 
   @override
   String get pink => 'இளஞ்சிவப்பு';
 
   @override
-  String get chooseMode => 'முறைமையைத் தேர்ந்தெடுக்கவும்';
+  String get chooseMode => 'முறையைத் தேர்ந்தெடுக்கவும்';
 
   @override
-  String get educational => 'கல்வி முறை';
+  String get educational => 'கல்வி சார்ந்தது';
 
   @override
-  String get tutorialStepByStep => 'படிப்படியான உதாரணத்துடன் கூடிய வழிகாட்டி';
+  String get tutorialStepByStep => 'படிப்படியான உதாரணத்துடன் பயிற்சி';
 
   @override
   String get specific => 'குறிப்பிட்டது';
 
   @override
-  String get chooseFourDigits => 'நீங்கள் 4 இலக்கங்களைத் தேர்ந்தெடுக்கிறீர்கள்';
+  String get chooseFourDigits => 'நீங்கள் 4 இலக்கங்களைத் தேர்ந்தெடுப்பீர்கள்';
 
   @override
   String get random => 'சீரற்றது';
 
   @override
   String get gameChoosesFourDigits =>
-      'விளையாட்டு 4 இலக்கங்களைத் தேர்ந்தெடுக்கும்';
+      'விளையாட்டு 4 இலக்கங்களைத் தேர்ந்தெடுக்கிறது';
 
   @override
-  String get close => 'மூடுக';
+  String get close => 'மூடு';
 
   @override
   String get settings => 'அமைப்புகள்';
@@ -167,10 +195,10 @@ class AppLocalizationsTa extends AppLocalizations {
   String get dark => 'இருள்';
 
   @override
-  String get typography => 'எழுத்து வடிவமைப்பு';
+  String get typography => 'எழுத்துரு வடிவமைப்பு';
 
   @override
-  String get fontSize => 'எழுத்து அளவு';
+  String get fontSize => 'எழுத்துரு அளவு';
 
   @override
   String get small => 'சிறியது';
@@ -191,11 +219,11 @@ class AppLocalizationsTa extends AppLocalizations {
   String get preview => 'முன்னோட்டம்';
 
   @override
-  String get previewTitle => 'கணக்கு சூப் தயாராகிவிட்டது!';
+  String get previewTitle => 'கணக்கு சூப் தயார்!';
 
   @override
   String get previewDescription =>
-      'தேர்ந்தெடுத்த எழுத்து வடிவமைப்பின் மாதிரி இது.';
+      'இது தேர்ந்தெடுக்கப்பட்ட எழுத்துரு வடிவமைப்பின் முன்னோட்டமாகும்.';
 
   @override
   String get appColors => 'செயலியின் நிறங்கள்';
@@ -205,7 +233,7 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get seedColorDescription =>
-      'தேர்ந்தெடுக்கப்பட்ட நிறம் செயலியின் வண்ணத் தொகுப்பை உருவாக்கப் பயன்படுத்தப்படும்.';
+      'தேர்ந்தெடுக்கப்பட்ட நிறம் செயலியின் வண்ணத் தட்டை உருவாக்கப் பயன்படுத்தப்படும்.';
 
   @override
   String selectedColor(Object color) {
@@ -216,7 +244,7 @@ class AppLocalizationsTa extends AppLocalizations {
   String get custom => 'தனிப்பயன்';
 
   @override
-  String get disableMusic => 'இசையை முடக்கு';
+  String get disableMusic => 'இசையை அணை';
 
   @override
   String get enableMusic => 'இசையை இயக்கு';
@@ -243,15 +271,15 @@ class AppLocalizationsTa extends AppLocalizations {
   String get levelHard => 'கடினம்';
 
   @override
-  String get helpTitle => 'விளையாடுவது எப்படி';
+  String get helpTitle => 'எப்படி விளையாடுவது';
 
   @override
   String get helpObjective =>
-      'நோக்கம்: தோன்றும் வரிசையில் 4 இலக்கங்களைப் பயன்படுத்தி ஒரு சமன்பாட்டை உருவாக்கவும். உதாரணம்: 3 × 2 = 3 + 3.';
+      'இலக்கு: 4 இலக்கங்களையும் தோன்றும் வரிசையில் பயன்படுத்தி சமன்பாட்டை உருவாக்கவும். உதாரணம்: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• தட்டிலிருந்து நூடுல்ஸ்களை இழுத்து இலக்கங்களுக்கு முன்போ, பின்போ அல்லது இடையிலோ சூப்பில் வைக்கவும்.';
+      '• தட்டிலிருந்து நூடுல்ஸ்களை இழுத்து சூப்பில் இடவும்—இலக்கங்களுக்கு முன்போ, பின்போ அல்லது இடையிலோ.';
 
   @override
   String get helpRule2 =>
@@ -259,19 +287,19 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get helpRule3 =>
-      '• அடைப்புக்குறிகள் மற்றும் = குறியீடு உட்பட மொத்தம் 9 குறியீடுகள் வரை பயன்படுத்தலாம்.';
+      '• அடைப்புக்குறிகள் மற்றும் = குறி உட்பட மொத்தம் 9 குறியீடுகள் வரை பயன்படுத்தலாம்.';
 
   @override
   String get helpRule4 =>
-      '• அடுத்தடுத்து உள்ள இரண்டு இலக்கங்கள் பெரிய எண்ணாக மாறாது: அவற்றுக்கு இடையே ஒரு ஆபரேட்டர் தேவை.';
+      '• அடுத்தடுத்துள்ள இரண்டு இலக்கங்கள் பெரிய எண்ணை உருவாக்காது: அவற்றுக்கிடையே ஒரு ஆபரேட்டர் தேவை.';
 
   @override
   String get helpRule5 =>
-      '• எளிது மற்றும் நடுத்தர நிலைகளில், அடுத்தடுத்த இரண்டு × குறியீடுகள் (× ×) அடுக்கைக் குறிக்கும்.';
+      '• எளிது மற்றும் நடுத்தர நிலைகளில், தொடர்ந்து வரும் இரண்டு × (× ×) அடுக்காக (பவர்) கருதப்படும்.';
 
   @override
   String get helpRule6 =>
-      '• எளிது நிலையைத் தவிர, வகுத்தல் மற்றும் முழு எண்ணல்லாத விடைகள் அனுமதிக்கப்படாது.';
+      '• எளிது நிலையைத் தவிர, வகுத்தலும் முழு எண்ணல்லாத விடைகளும் அனுமதிக்கப்படாது.';
 
   @override
   String get helpTimeAndPoints => 'நேரமும் புள்ளிகளும்';
@@ -282,11 +310,11 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get helpTimeRule2 =>
-      '• நேரம் முடிந்தால், 10 புள்ளிகள் குறையும் மற்றும் நேரம் மீண்டும் தொடங்கும்.';
+      '• நேரம் முடிந்தால், 10 புள்ளிகள் குறையும் மற்றும் கடிகாரம் மீண்டும் தொடங்கும்.';
 
   @override
   String get helpTimeRule3 =>
-      '• சூப்பில் உள்ள ஒவ்வொரு குறியீட்டிற்கும் புள்ளிகள் உண்டு: + − × ÷, ஃப்ளோர் (floor), சீலிங் (ceiling) ஆகியவற்றுக்கு 10 புள்ளிகள்; அடுக்கு (× ×), மூலங்கள் (roots) ஆகியவற்றுக்கு 20 புள்ளிகள்; ! மற்றும் மாடுலோ ஆகியவற்றுக்கு 30 புள்ளிகள். அடைப்புக்குறிகளுக்குப் புள்ளிகள் இல்லை.';
+      '• சூப்பில் உள்ள ஒவ்வொரு குறியீட்டிற்கும் புள்ளிகள் உண்டு: + − × ÷ ஃப்ளோர் மற்றும் சீலிங் ஆகியவற்றுக்கு 10 புள்ளிகள்; அடுக்கு (× ×) மற்றும் மூலங்களுக்கு 20 புள்ளிகள்; ! மற்றும் மாடுலோவுக்கு 30 புள்ளிகள். அடைப்புக்குறிகளுக்குப் புள்ளிகள் இல்லை.';
 
   @override
   String get helpUnderstood => 'புரிந்தது';
@@ -298,14 +326,14 @@ class AppLocalizationsTa extends AppLocalizations {
   String get digitsPageStart => 'தொடங்கு';
 
   @override
-  String get errorNoEquals => '= குறியீடு இல்லை';
+  String get errorNoEquals => '= குறி இல்லை';
 
   @override
-  String get errorManyEquals => 'ஒரே ஒரு = குறியீட்டை மட்டும் பயன்படுத்தவும்';
+  String get errorManyEquals => 'ஒரே ஒரு = குறியை மட்டும் பயன்படுத்தவும்';
 
   @override
   String get errorEmptySide =>
-      '= குறியீட்டின் இருபுறமும் ஏதேனும் இருக்க வேண்டும்';
+      '= குறியின் இரு பக்கங்களிலும் ஏதாவது இருக்க வேண்டும்';
 
   @override
   String get errorMissingOperator =>
@@ -316,7 +344,7 @@ class AppLocalizationsTa extends AppLocalizations {
       'தவறான கோவை (ஆபரேட்டர்கள் மற்றும் அடைப்புக்குறிகளைச் சரிபார்க்கவும்)';
 
   @override
-  String get errorDivisionByZero => 'பூஜ்ஜியத்தால் வகுக்க முடியாது';
+  String get errorDivisionByZero => 'பூஜ்ஜியத்தால் வகுத்தல்';
 
   @override
   String get errorNonIntegerDivision =>
@@ -328,10 +356,11 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get errorBadFactorial =>
-      'காரணி (factorial) எதிர்மறையற்ற முழு எண்களுக்கு மட்டுமே பொருந்தும்';
+      'ஃபேக்டோரியல் எதிர்மறையற்ற முழு எண்களுக்கு மட்டுமே பொருந்தும்';
 
   @override
-  String get errorUndefined => 'இந்தக் கணக்கிற்குச் செல்லுபடியான விடை இல்லை';
+  String get errorUndefined =>
+      'இந்தக் கணக்கீட்டிற்குச் செல்லுபடியாகும் விடை இல்லை';
 
   @override
   String get skipNumberTitle => 'இந்த எண்ணைத் தவிர்க்கவா?';
@@ -345,7 +374,7 @@ class AppLocalizationsTa extends AppLocalizations {
   String get cancel => 'ரத்து செய்';
 
   @override
-  String get skip => 'தவிர்க்கவும்';
+  String get skip => 'தவிர்';
 
   @override
   String timeoutMessage(int points) {
@@ -362,7 +391,8 @@ class AppLocalizationsTa extends AppLocalizations {
   String get wellDone => 'அருமை!';
 
   @override
-  String get correctEquality => 'சரியான சமன்பாட்டை உருவாக்கிவிட்டீர்கள்.';
+  String get correctEquality =>
+      'நீங்கள் சரியான சமன்பாட்டை உருவாக்கிவிட்டீர்கள்.';
 
   @override
   String get correctTitle => 'சரி!';
@@ -374,11 +404,11 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'சூப்பில் அதிகபட்சம் $maxOperators ஆபரேட்டர்கள் மட்டுமே அனுமதிக்கப்படும்';
+    return 'சூப்பில் $maxOperators ஆபரேட்டர்கள் மட்டுமே அனுமதி';
   }
 
   @override
-  String get differentSides => 'இருபுறமும் வேறுபடுகின்றன';
+  String get differentSides => 'இரு பக்கங்களும் வேறுபடுகின்றன';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
@@ -386,7 +416,7 @@ class AppLocalizationsTa extends AppLocalizations {
   }
 
   @override
-  String get backToStart => 'தொடக்கத்திற்குச் செல்லவும்';
+  String get backToStart => 'தொடக்கத்திற்குத் திரும்பு';
 
   @override
   String timeRemaining(int seconds) {
@@ -395,7 +425,7 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String score(int points) {
-    return 'மதிப்பெண்: $points';
+    return 'புள்ளிகள்: $points';
   }
 
   @override
@@ -409,6 +439,6 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String skipWithPenalty(int points) {
-    return 'தவிர்க்கவும் (-$points புள்ளிகள்)';
+    return 'தவிர் (-$points புள்ளிகள்)';
   }
 }

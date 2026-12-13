@@ -15,24 +15,48 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get loadError => 'تہاڈے حل کیتے گئے نمبر لوڈ نہیں ہو سکے۔';
 
   @override
-  String get tryAgain => 'فیر کوشش کرو';
+  String get tryAgain => 'مڑ کوشش کرو';
 
   @override
-  String get alreadySolvedTitle => 'تساں ایہہ نمبر پہلاں ای حل کر چکے او';
+  String get alreadySolvedTitle => 'تسی ایہہ نمبر پہلے ای حل کر چکے او';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'تساں نمبر $digits پہلاں ای حل کر چکے او۔ کیہہ تساں ایہنوں فیر حل کرنا چاہندے او؟';
+    return 'تسی $digits نمبر پہلے ای حل کر چکے او۔ کیہ تسی اینوں مڑ حل کرنا چاہندے او؟';
   }
 
   @override
-  String get solveAgain => 'فیر حل کرو';
+  String get randomEasy => 'بے ترتیبا - سوکھا';
+
+  @override
+  String get randomMedium => 'بے ترتیبا - درمیانہ';
+
+  @override
+  String get randomAdvanced => 'بے ترتیبا - ودھیا';
+
+  @override
+  String get randomHard => 'بے ترتیبا - اوکھا';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'کھیڈ 4 سوکھے ہندسے چݨدی اے';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'کھیڈ 4 درمیانے ہندسے چݨدی اے';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'کھیڈ 4 ودھیا ہندسے چݨدی اے';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'کھیڈ 4 اوکھے ہندسے چݨدی اے';
+
+  @override
+  String get solveAgain => 'مڑ حل کرو';
 
   @override
   String get chooseAnother => 'کوئی ہور چݨو';
 
   @override
-  String get account => 'اکاؤنٹ';
+  String get account => 'کھاتہ';
 
   @override
   String get email => 'ای میل: ';
@@ -41,7 +65,7 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get language => 'بولی';
 
   @override
-  String get logout => 'اکاؤنٹ توں باہر نکلو';
+  String get logout => 'لاگ آؤٹ';
 
   @override
   String get systemLanguage => 'سسٹم دی بولی';
@@ -57,39 +81,38 @@ class AppLocalizationsPnb extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'مقصد: برابر دا نشان (=) بݨاؤݨ لئی 4 ہندسے اوسے ترتیب نال ورتو جس ترتیب وچ اوہ دسدے نیں۔ ایتھے ہندسے 2 3 3 3 نیں۔';
+      'مقصد: برابر دا نشان بݨاؤݨ لئی 4 ہندسے، ہمیشہ اوہناں دے آؤݨ دے ترتیب نال ای ورتو۔ ایتھے ہندسے 2 3 3 3 نیں۔';
 
   @override
   String get example => 'مثال:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'دووے پاسے 6 آؤندے نیں، ایس لئی برابری ٹھیک اے۔';
+      'دونواں پاسیاں دا جواب 6 آؤندا اے، ایس کر کے برابری ٹھیک اے۔';
 
   @override
   String get tutorialStep1 =>
-      '• پلیٹ توں نُوڈل کھچ کے ہندسیاں دے وچکار خالی تھاواں تے رکھو۔';
+      '• پلیٹ توں سویاں کھچ کے ہندسیاں دے وچکار خالی تھاں وچ پاؤ۔';
 
   @override
-  String get tutorialStep2 => '• = دا نشان تے آپریٹر لاؤ: 2 ? 3 ? 3 ? 3۔';
+  String get tutorialStep2 => '• = دا نشان تے آپریٹر پاؤ: 2 ? 3 ? 3 ? 3۔';
 
   @override
-  String get tutorialStep3 =>
-      '• سوپ وچوں کوئی نُوڈل کڈھݨ لئی، اوہنوں باہر کھچو۔';
+  String get tutorialStep3 => '• سوپ وچوں سوی کڈھݨ لئی اینوں باہر کھچو۔';
 
   @override
   String get tutorialStep4 =>
-      '• جدوں تہانوں لگے کہ ٹھیک اے، تے پڑتال کرو تے ٹیپ کرو۔';
+      '• جدوں تہانوں لگے کہ ٹھیک اے، تے پڑتال کرو نوں دباؤ۔';
 
   @override
   String get tutorialStep5 =>
-      '• ایتھے کوئی ویلہ یا پوائنٹ نہیں نیں: بے فکر ہو کے تجربہ کرو۔';
+      '• ایتھے نہ کوئی ویلہ اے نہ پوائنٹ: بے جھجھک تجربہ کرو۔';
 
   @override
   String get showExampleInSoup => 'سوپ وچ مثال ویکھو';
 
   @override
-  String get understood => 'سمجھ آ گئی';
+  String get understood => 'سمجھ آ گیا';
 
   @override
   String get chickenBroth => 'ککڑ دی یخنی';
@@ -104,10 +127,10 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get red => 'رتا';
 
   @override
-  String get purple => 'جامݨی';
+  String get purple => 'جامنی';
 
   @override
-  String get orange => 'مالٹے ورگا';
+  String get orange => 'نارنگی';
 
   @override
   String get turquoise => 'فیروزی';
@@ -119,13 +142,13 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get blueGrey => 'نیلا سرمئی';
 
   @override
-  String get pink => 'گلابی';
+  String get pink => 'گلابى';
 
   @override
   String get chooseMode => 'موڈ چݨو';
 
   @override
-  String get educational => 'سکھیا والا';
+  String get educational => 'تعلیمی';
 
   @override
   String get tutorialStepByStep => 'قدم بہ قدم مثال نال ٹیوٹوریل';
@@ -134,10 +157,10 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get specific => 'خاص';
 
   @override
-  String get chooseFourDigits => 'تساں 4 ہندسے چݨدے او';
+  String get chooseFourDigits => 'تسی 4 ہندسے چݨو گے';
 
   @override
-  String get random => 'بے ترتیب';
+  String get random => 'بے ترتیبا';
 
   @override
   String get gameChoosesFourDigits => 'کھیڈ 4 ہندسے چݨدی اے';
@@ -146,7 +169,7 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get close => 'بند کرو';
 
   @override
-  String get settings => 'سیٹنگز';
+  String get settings => 'سیٹنگاں';
 
   @override
   String get appearance => 'دکھ';
@@ -161,16 +184,16 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get light => 'چانݨا';
 
   @override
-  String get dark => 'ہنیرا';
+  String get dark => 'ہنیرے والا';
 
   @override
-  String get typography => 'لکھت دی سجاوٹ';
+  String get typography => 'ٹائپوگرافی';
 
   @override
-  String get fontSize => 'اکھر دا ناپ';
+  String get fontSize => 'فونٹ دا ناپ';
 
   @override
-  String get small => 'ننھا';
+  String get small => 'نکا';
 
   @override
   String get medium => 'درمیانہ';
@@ -179,7 +202,7 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get large => 'وڈا';
 
   @override
-  String get fontFamily => 'اکھر ٹبر';
+  String get fontFamily => 'فونٹ ٹبر';
 
   @override
   String get font => 'فونٹ';
@@ -191,17 +214,17 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get previewTitle => 'حساب دا سوپ تیار اے!';
 
   @override
-  String get previewDescription => 'ایہہ چݨے گئے اکھر سٹائل دا اک نمونہ اے۔';
+  String get previewDescription => 'ایہہ چݨی گئی ٹائپوگرافی دا اک نمونہ اے۔';
 
   @override
   String get appColors => 'ایپ دے رنگ';
 
   @override
-  String get chooseSeedColor => 'اک مُڈھلا رنگ چݨو';
+  String get chooseSeedColor => 'اک مڈھلا رنگ چݨو';
 
   @override
   String get seedColorDescription =>
-      'چݨیا ہویا رنگ ایپ دی رنگت بݨاؤݨ لئی ورتیا جاوے گا۔';
+      'چݨیا گیا رنگ ایپ دا رنگ پیلیٹ بݨاؤݨ لئی ورتیا جاوے گا۔';
 
   @override
   String selectedColor(Object color) {
@@ -209,7 +232,7 @@ class AppLocalizationsPnb extends AppLocalizations {
   }
 
   @override
-  String get custom => 'اپݨی مرضی دا';
+  String get custom => 'کسٹم';
 
   @override
   String get disableMusic => 'سنگیت بند کرو';
@@ -218,7 +241,7 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get enableMusic => 'سنگیت چالو کرو';
 
   @override
-  String get restoreDefaultSettings => 'مُڈھلیاں سیٹنگز بحال کرو';
+  String get restoreDefaultSettings => 'ڈیفالٹ سیٹنگاں بحال کرو';
 
   @override
   String get appTitle => 'حساب دا سوپ';
@@ -233,58 +256,58 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get levelMedium => 'درمیانہ';
 
   @override
-  String get levelAdvanced => 'اگلا پدھر';
+  String get levelAdvanced => 'ودھیا';
 
   @override
   String get levelHard => 'اوکھا';
 
   @override
-  String get helpTitle => 'کھیڈݨ دا طریقہ';
+  String get helpTitle => 'کیویں کھیڈنا اے';
 
   @override
   String get helpObjective =>
-      'مقصد: 4 ہندسے اوسے ترتیب نال ورت کے اک برابری بݨاؤݨی جس وچ اوہ دسدے نیں۔ مثال: 3 × 2 = 3 + 3۔';
+      'مقصد: آؤݨ دے ترتیب نال 4 ہندسے ورت کے برابری بݨاؤ۔ مثال: 3 × 2 = 3 + 3۔';
 
   @override
   String get helpRule1 =>
-      '• پلیٹ توں نُوڈل کھچ کے سوپ وچ پاؤ، ہندسیاں توں پہلاں، بعد وچ یا وچکار۔';
+      '• پلیٹ توں سویاں کھچ کے سوپ وچ پاؤ—ہندسیاں توں پہلے، مگروں یا وچکار۔';
 
   @override
-  String get helpRule2 => '• کوئی نُوڈل کڈھݨ لئی، اوہنوں سوپ توں باہر کھچو۔';
+  String get helpRule2 => '• سوی کڈھݨ لئی اینوں سوپ توں باہر کھچو۔';
 
   @override
   String get helpRule3 =>
-      '• تساں بریکٹاں تے = دے نشان سمیت کل 9 نشان ورت سکدے او۔';
+      '• تسی کل 9 علامتاں تک ورت سکدے او، جیہناں وچ بریکٹاں تے = دا نشان شامل نیں۔';
 
   @override
   String get helpRule4 =>
-      '• نال نال کھڑے دو ہندسے وڈا نمبر نہیں بݨاؤندے: ایہناں دے وچکار اک آپریٹر چاہیدا اے۔';
+      '• نال نال پئے دو ہندسے وڈا نمبر نہیں بݨاؤندے: اوہناں دے وچکار آپریٹر چاہیدا اے۔';
 
   @override
   String get helpRule5 =>
-      '• سوکھے تے درمیانے پدھراں وچ، نال نال دو × (× ×) اک طاقت (پاور) گݨے جاندے نیں۔';
+      '• سوکھے تے درمیانے پدھر وچ، لگاتار دو × (× ×) طاقت (پاور) منے جاندے نیں۔';
 
   @override
   String get helpRule6 =>
-      '• سوکھے پدھر توں بغیر، ونڈ تے غیر مکمل عدد (نان-انٹیجر) نتیجے نہیں ورتے جا سکدے۔';
+      '• سوکھے پدھر توں وکھ، ونڈ تے غیر مکمل عدد نتیجے جائز نہیں۔';
 
   @override
-  String get helpTimeAndPoints => 'ویلہ تے پوائنٹ';
+  String get helpTimeAndPoints => 'ویلھا تے پوائنٹ';
 
   @override
   String get helpTimeRule1 =>
-      '• تہاڈے کول 30 سیکنڈ نیں۔ پرکھݨ لئی پڑتال کرو تے ٹیپ کرو۔';
+      '• تہاڈے کول 30 سکنٹ نیں۔ پرکھݨ لئی پڑتال کرو دباؤ۔';
 
   @override
   String get helpTimeRule2 =>
-      '• جے ویلہ مک جاوے، تے تہاڈے 10 پوائنٹ کٹ لئے جاندے نیں تے گھڑی مڑ شروع ہوندی اے۔';
+      '• جے ویلھا مک جاوے، تے تسی 10 پوائنٹ گوا لیندے او تے گھڑی مڑ ٹر پیندی اے۔';
 
   @override
   String get helpTimeRule3 =>
-      '• سوپ وچ ہر نشان دے پوائنٹ نیں: + − × ÷ فلور تے سیلنگ دے 10 پوائنٹ نیں؛ طاقت (× ×)، جڑھاں (روٹس) دے 20 پوائنٹ نیں؛ ! تے ماڈیولو دے 30 پوائنٹ نیں۔ بریکٹاں دا کوئی پوائنٹ نہیں۔';
+      '• سوپ دی ہر علامت دے پوائنٹ نیں: + − × ÷ فلور تے سیلنگ دے 10 پوائنٹ؛ طاقت (× ×) تے جڑھاں دے 20 پوائنٹ؛ ! تے ماڈیولو دے 30 پوائنٹ۔ بریکٹاں دا کوئی پوائنٹ نہیں۔';
 
   @override
-  String get helpUnderstood => 'سمجھ آ گئی';
+  String get helpUnderstood => 'سمجھ آ گیا';
 
   @override
   String get digitsPageTitle => '4 ہندسے چݨو';
@@ -293,55 +316,53 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get digitsPageStart => 'شروع کرو';
 
   @override
-  String get errorNoEquals => '= دا نشان نہیں لبھیا';
+  String get errorNoEquals => '= دا نشان نہیں اے';
 
   @override
   String get errorManyEquals => 'صرف اک = دا نشان ورتو';
 
   @override
-  String get errorEmptySide => '= دے دووے پاسے کجھ ہونا چاہیدا اے';
+  String get errorEmptySide => '= دے دونواں پاسیاں تے کجھ ہونا چاہیدا اے';
 
   @override
-  String get errorMissingOperator => 'دو نمبراں دے وچکار اک آپریٹر نہیں اے';
+  String get errorMissingOperator => 'دو نمبراں دے وچکار آپریٹر نہیں اے';
 
   @override
-  String get errorBadSyntax => 'غلط لکھی گئی عبارت (آپریٹر تے بریکٹ ویکھو)';
+  String get errorBadSyntax => 'ناجائز اظہار (آپریٹر تے بریکٹاں ویکھو)';
 
   @override
   String get errorDivisionByZero => 'صفر نال ونڈ نہیں ہو سکدی';
 
   @override
   String get errorNonIntegerDivision =>
-      'ایس پدھر وچ غیر مکمل عدد ونڈ نہیں ورتی جا سکدی';
+      'ایس پدھر وچ غیر مکمل عدد ونڈ جائز نہیں';
 
   @override
-  String get errorNotInteger =>
-      'ایس پدھر وچ غیر مکمل عدد نتیجہ نہیں ورتیا جا سکدا';
+  String get errorNotInteger => 'ایس پدھر وچ غیر مکمل عدد نتیجہ جائز نہیں';
 
   @override
-  String get errorBadFactorial =>
-      'فیکٹوریل صرف غیر منفی مکمل عدداں لئی ٹھیک اے';
+  String get errorBadFactorial => 'فیکٹوریل صرف غیر منفی مکمل عدداں لئی اے';
 
   @override
-  String get errorUndefined => 'ایس حساب دا کوئی ٹھیک نتیجہ نہیں اے';
+  String get errorUndefined => 'ایس حساب دا کوئی جائز نتیجہ نہیں';
 
   @override
   String get skipNumberTitle => 'ایہہ نمبر چھڈݨا اے؟';
 
   @override
   String skipNumberMessage(int points) {
-    return 'تہاڈے $points پوائنٹ کٹ لئے جاݨ گے تے تہانوں ہور نمبر ملے گا۔';
+    return 'تسی $points پوائنٹ گوا لیندے او تے ہور نمبر ملدا اے۔';
   }
 
   @override
-  String get cancel => 'منسوخ کرو';
+  String get cancel => 'منسوخ';
 
   @override
   String get skip => 'چھڈو';
 
   @override
   String timeoutMessage(int points) {
-    return 'ویلہ مک گیا: -$points پوائنٹ';
+    return 'ویلھا مک گیا: -$points پوائنٹ';
   }
 
   @override
@@ -351,13 +372,13 @@ class AppLocalizationsPnb extends AppLocalizations {
   String get ok => 'ٹھیک اے';
 
   @override
-  String get wellDone => 'بہت ودھیا!';
+  String get wellDone => 'واہ کمال کر دتا!';
 
   @override
-  String get correctEquality => 'تساں اک ٹھیک برابری بݨا لئی اے۔';
+  String get correctEquality => 'تسی ٹھیک برابری بݨا لئی اے۔';
 
   @override
-  String get correctTitle => 'ٹھیک اے!';
+  String get correctTitle => 'ٹھیک!';
 
   @override
   String correctScoreMessage(int points) {
@@ -366,15 +387,15 @@ class AppLocalizationsPnb extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'سوپ وچ ودھ توں ودھ $maxOperators آپریٹر ورتے جا سکدے نیں';
+    return 'سوپ وچ $maxOperators آپریٹراں دی حد';
   }
 
   @override
-  String get differentSides => 'دووے پاسے وکھرے نیں';
+  String get differentSides => 'دونواں پاسے وکھرے نیں';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'نُوڈل پلیٹ: سوپ وچ کھچو ($usedCount/$maxOperators)';
+    return 'سوی پلیٹ: سوپ وچ کھچو ($usedCount/$maxOperators)';
   }
 
   @override
@@ -382,7 +403,7 @@ class AppLocalizationsPnb extends AppLocalizations {
 
   @override
   String timeRemaining(int seconds) {
-    return 'ویلہ: $seconds';
+    return 'ویلھا: $seconds';
   }
 
   @override

@@ -25,8 +25,8 @@ class LevelPage extends ConsumerWidget {
   void _choose(BuildContext context, WidgetRef ref, Level level) {
     ref.read(levelProvider.notifier).select(level);
 
-    if (ref.read(modeProvider) == GameMode.random) {
-      // Aleatório: sorteia os algarismos e vai direto para o jogo.
+    if (ref.read(modeProvider).isRandom) {
+      // Aleatório: limpa os dígitos anteriores e vai para o GameLoader sortear.
       ref.read(digitsProvider.notifier).set('');
       context.push('/game');
     } else {

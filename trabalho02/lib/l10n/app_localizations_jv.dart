@@ -9,7 +9,7 @@ class AppLocalizationsJv extends AppLocalizations {
   AppLocalizationsJv([String locale = 'jv']) : super(locale);
 
   @override
-  String get loadingSoup => 'Nyiapake sup...';
+  String get loadingSoup => 'Nyiapake duduh sop...';
 
   @override
   String get loadError => 'Ora bisa ngemot angka sing wis kokrampungake.';
@@ -22,8 +22,32 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'Kowe wis ngrampungake angka $digits. Apa arep dirampungake maneh?';
+    return 'Kowe wis ngrampungake angka $digits. Apa kowe kepengin ngrampungake maneh?';
   }
+
+  @override
+  String get randomEasy => 'Acak - Gampang';
+
+  @override
+  String get randomMedium => 'Acak - Sedheng';
+
+  @override
+  String get randomAdvanced => 'Acak - Lanjutan';
+
+  @override
+  String get randomHard => 'Acak - Angel';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Dolanan milih 4 angka gampang';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'Dolanan milih 4 angka sedheng';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'Dolanan milih 4 angka lanjutan';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Dolanan milih 4 angka angel';
 
   @override
   String get solveAgain => 'Rampungake maneh';
@@ -35,7 +59,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get account => 'Akun';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'Email: ';
 
   @override
   String get language => 'Basa';
@@ -57,40 +81,41 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Tujuane: gunakake 4 angka, manut urutan sing katon, kanggo nggawe kesamaan (persamaan). Ing kene angkane 2 3 3 3.';
+      'Tujuan: gunakake 4 angka, tansah miturut urutan metune, kanggo nggawe persamaan. Ing kene angkane yaiku 2 3 3 3.';
 
   @override
   String get example => 'Tuladha:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'Kaloro sisih asile 6, dadi kesamaane bener.';
+      'Loro-lorone sisih asile 6, dadi persamaane bener.';
 
   @override
   String get tutorialStep1 =>
-      '• Seret mi saka piring menyang papan kosong ing antarane angka.';
+      '• Seret mi saka piring menyang panggonan kosong ing antarane angka-angka.';
 
   @override
-  String get tutorialStep2 => '• Pasang = lan operator: 2 ? 3 ? 3 ? 3.';
+  String get tutorialStep2 =>
+      '• Selehake tandha = lan operator: 2 ? 3 ? 3 ? 3.';
 
   @override
-  String get tutorialStep3 => '• Kanggo nyingkirake mi saka sup, seret metu.';
+  String get tutorialStep3 => '• Kanggo njupuk mi saka sop, seret metu.';
 
   @override
-  String get tutorialStep4 => '• Yen rumangsamu wis bener, tutul Priksa.';
+  String get tutorialStep4 => '• Yen miturutmu wis bener, tutul Priksa.';
 
   @override
   String get tutorialStep5 =>
-      '• Ing kene ora ana wektu lan poin: mangga nyoba sakarepe.';
+      '• Ing kene ora ana wektu utawa poin: bebas nyoba-nyoba.';
 
   @override
-  String get showExampleInSoup => 'Tuduhake tuladha ing sup';
+  String get showExampleInSoup => 'Deleng tuladha ing sop';
 
   @override
-  String get understood => 'Wis ngerti';
+  String get understood => 'Ngerti';
 
   @override
-  String get chickenBroth => 'Duduh pitik';
+  String get chickenBroth => 'Duduh kaldu pitik';
 
   @override
   String get blue => 'Biru';
@@ -111,7 +136,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get turquoise => 'Pirus';
 
   @override
-  String get brown => 'Soklat';
+  String get brown => 'Coklat';
 
   @override
   String get blueGrey => 'Biru klawu';
@@ -123,7 +148,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get chooseMode => 'Pilih mode';
 
   @override
-  String get educational => 'Pendidikan';
+  String get educational => 'Edukatif';
 
   @override
   String get tutorialStepByStep =>
@@ -133,13 +158,13 @@ class AppLocalizationsJv extends AppLocalizations {
   String get specific => 'Tartamtu';
 
   @override
-  String get chooseFourDigits => 'Kowe milih 4 angka';
+  String get chooseFourDigits => 'Kowe sing milih 4 angka';
 
   @override
   String get random => 'Acak';
 
   @override
-  String get gameChoosesFourDigits => 'Game milih 4 angka kanthi acak';
+  String get gameChoosesFourDigits => 'Dolanan sing milih 4 angka';
 
   @override
   String get close => 'Tutup';
@@ -172,7 +197,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get small => 'Cilik';
 
   @override
-  String get medium => 'Sedhengan';
+  String get medium => 'Sedheng';
 
   @override
   String get large => 'Gedhe';
@@ -187,10 +212,10 @@ class AppLocalizationsJv extends AppLocalizations {
   String get preview => 'Pratinjau';
 
   @override
-  String get previewTitle => 'Sup etungan wis siap!';
+  String get previewTitle => 'Sop itungan wis mateng!';
 
   @override
-  String get previewDescription => 'Iki conto tampilan aksara sing dipilih.';
+  String get previewDescription => 'Iki minangka conto tipografi sing dipilih.';
 
   @override
   String get appColors => 'Werna aplikasi';
@@ -200,7 +225,7 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get seedColorDescription =>
-      'Werna sing dipilih bakal digunakake kanggo gawe palet werna aplikasi.';
+      'Werna sing dipilih bakal digunakake kanggo nggawe palet werna aplikasi.';
 
   @override
   String selectedColor(Object color) {
@@ -211,16 +236,16 @@ class AppLocalizationsJv extends AppLocalizations {
   String get custom => 'Kustom';
 
   @override
-  String get disableMusic => 'Patèni musik';
+  String get disableMusic => 'Pateni musik';
 
   @override
   String get enableMusic => 'Uripake musik';
 
   @override
-  String get restoreDefaultSettings => 'Baliake setelan gawan';
+  String get restoreDefaultSettings => 'Balekake setelan gawan';
 
   @override
-  String get appTitle => 'Sup Etungan';
+  String get appTitle => 'Sop Itungan';
 
   @override
   String get levelPageTitle => 'Pilih level';
@@ -229,7 +254,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get levelEasy => 'Gampang';
 
   @override
-  String get levelMedium => 'Sedhengan';
+  String get levelMedium => 'Sedheng';
 
   @override
   String get levelAdvanced => 'Lanjutan';
@@ -238,34 +263,34 @@ class AppLocalizationsJv extends AppLocalizations {
   String get levelHard => 'Angel';
 
   @override
-  String get helpTitle => 'Cara main';
+  String get helpTitle => 'Cara dolanan';
 
   @override
   String get helpObjective =>
-      'Tujuane: nggawe kesamaan nggunakake 4 angka manut urutan sing katon. Tuladha: 3 × 2 = 3 + 3.';
+      'Tujuan: gawe persamaan nggunakake 4 angka miturut urutan metune. Tuladha: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Seret mi saka piring menyang sup — sadurunge, sawise, utawa ing antarane angka.';
+      '• Seret mi saka piring menyang sop—ing ngarep, mburi, utawa ing antarane angka.';
 
   @override
-  String get helpRule2 => '• Kanggo mbusak mi, seret metu saka sup.';
+  String get helpRule2 => '• Kanggo njupuk mi, seret metu saka sop.';
 
   @override
   String get helpRule3 =>
-      '• Kowe bisa nggunakake nganti 9 simbol kabehane, kalebu tandha kurung lan tandha =.';
+      '• Kowe bisa nggunakake nganti 9 simbol kabeh, kalebu tandha kurung lan tandha =.';
 
   @override
   String get helpRule4 =>
-      '• Loro angka jejer ora dadi wilangan sing luwih gedhe: kudu ana operator ing antarane.';
+      '• Rong angka sing jejer ora dadi angka sing luwih gedhe: kudu ana operator ing antarane.';
 
   @override
   String get helpRule5 =>
-      '• Ing level Gampang lan Sedhengan, loro × jejer (× ×) dianggep pangkat.';
+      '• Ing level Gampang lan Sedheng, rong × sing urut (× ×) dianggep pangkat.';
 
   @override
   String get helpRule6 =>
-      '• Ing njaba level Gampang, pambagian lan asil dudu wilangan bulat ora diidinake.';
+      '• Saliyane level Gampang, pembagian lan asil dudu angka wutuh ora diidini.';
 
   @override
   String get helpTimeAndPoints => 'Wektu lan poin';
@@ -276,55 +301,54 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get helpTimeRule2 =>
-      '• Yen wektune entek, kowe kelangan 10 poin lan timer bakal miwiti maneh.';
+      '• Yen wektune entek, kowe kelangan 10 poin lan jam wiwit maneh.';
 
   @override
   String get helpTimeRule3 =>
-      '• Saben simbol ing sup duwe poin: + − × ÷, floor lan ceiling aji 10; pangkat (× ×), oyot (akar) aji 20; ! lan modulo aji 30. Tandha kurung ora duwe poin.';
+      '• Saben simbol ing sop ana poine: + − × ÷ floor lan ceiling ajine 10; pangkat (× ×) lan oyod ajine 20; ! lan modulo ajine 30. Tandha kurung ora ana ajine.';
 
   @override
-  String get helpUnderstood => 'Wis ngerti';
+  String get helpUnderstood => 'Ngerti';
 
   @override
   String get digitsPageTitle => 'Pilih 4 angka';
 
   @override
-  String get digitsPageStart => 'Miwiti';
+  String get digitsPageStart => 'Wiwiti';
 
   @override
   String get errorNoEquals => 'Kurang tandha =';
 
   @override
-  String get errorManyEquals => 'Gunakake mung siji tandha =';
+  String get errorManyEquals => 'Gunakake siji wae tandha =';
 
   @override
-  String get errorEmptySide => 'Kaloro sisih tandha = kudu ana isine';
+  String get errorEmptySide => 'Loro-lorone sisih = kudu ana isine';
 
   @override
-  String get errorMissingOperator =>
-      'Ana operator sing kurang ing antarane rong angka';
+  String get errorMissingOperator => 'Kurang operator ing antarane rong angka';
 
   @override
   String get errorBadSyntax =>
-      'Ekspresi ora valid (priksa operator lan tandha kurung)';
+      'Ekspresi ora sah (priksa operator lan tandha kurung)';
 
   @override
-  String get errorDivisionByZero => 'Pambagian karo nol';
+  String get errorDivisionByZero => 'Pembagian karo nol';
 
   @override
   String get errorNonIntegerDivision =>
-      'Pambagian dudu wilangan bulat ora diidinake ing level iki';
+      'Pembagian dudu angka wutuh ora diidini ing level iki';
 
   @override
   String get errorNotInteger =>
-      'Asil dudu wilangan bulat ora diidinake ing level iki';
+      'Asil dudu angka wutuh ora diidini ing level iki';
 
   @override
   String get errorBadFactorial =>
-      'Faktorial mung kanggo wilangan bulat non-negatif';
+      'Faktorial mung kanggo angka wutuh ora negatif';
 
   @override
-  String get errorUndefined => 'Etungan iki ora duwe asil sing valid';
+  String get errorUndefined => 'Itungan iki ora duwe asil sing sah';
 
   @override
   String get skipNumberTitle => 'Liwati angka iki?';
@@ -352,30 +376,30 @@ class AppLocalizationsJv extends AppLocalizations {
   String get ok => 'OK';
 
   @override
-  String get wellDone => 'Apik tenan!';
+  String get wellDone => 'Apik banget!';
 
   @override
-  String get correctEquality => 'Kowe nggawe kesamaan sing bener.';
+  String get correctEquality => 'Kowe wis nggawe persamaan sing bener.';
 
   @override
   String get correctTitle => 'Bener!';
 
   @override
   String correctScoreMessage(int points) {
-    return 'Kesamaane bener. +$points poin';
+    return 'Persamaane bener. +$points poin';
   }
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'Watesan $maxOperators operator ing sup';
+    return 'Wates maksimal $maxOperators operator ing sop';
   }
 
   @override
-  String get differentSides => 'Kaloro sisih beda';
+  String get differentSides => 'Loro-lorone sisih beda';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'Piring mi: seret menyang sup ($usedCount/$maxOperators)';
+    return 'Piring mi: seret menyang sop ($usedCount/$maxOperators)';
   }
 
   @override

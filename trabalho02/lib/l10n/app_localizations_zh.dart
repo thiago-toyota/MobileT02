@@ -22,20 +22,44 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String alreadySolvedMessage(String digits) {
-    return '你已经解出过数字 $digits。要再解一次吗？';
+    return '你已经解出过数字 $digits。想再解一次吗？';
   }
+
+  @override
+  String get randomEasy => '随机 - 简单';
+
+  @override
+  String get randomMedium => '随机 - 中等';
+
+  @override
+  String get randomAdvanced => '随机 - 进阶';
+
+  @override
+  String get randomHard => '随机 - 困难';
+
+  @override
+  String get gameChoosesFourDigitsEasy => '游戏选择 4 个简单数字';
+
+  @override
+  String get gameChoosesFourDigitsMedium => '游戏选择 4 个中等数字';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => '游戏选择 4 个进阶数字';
+
+  @override
+  String get gameChoosesFourDigitsHard => '游戏选择 4 个困难数字';
 
   @override
   String get solveAgain => '再解一次';
 
   @override
-  String get chooseAnother => '选择其他';
+  String get chooseAnother => '选择其他数字';
 
   @override
-  String get account => '帐户';
+  String get account => '账号';
 
   @override
-  String get email => '电子邮件：';
+  String get email => '邮箱：';
 
   @override
   String get language => '语言';
@@ -53,10 +77,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get backgroundMusic => '背景音乐';
 
   @override
-  String get tutorialWelcome => '欢迎来到新手引导';
+  String get tutorialWelcome => '欢迎来到新手教程';
 
   @override
-  String get tutorialObjective => '目标：按顺序使用这 4 个数字组成一个等式。这里的数字是 2 3 3 3。';
+  String get tutorialObjective => '目标：始终按出现的顺序使用这 4 个数字组成一个等式。这里的数字是 2 3 3 3。';
 
   @override
   String get example => '示例：';
@@ -65,25 +89,25 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tutorialEqualityCorrect => '等式两边都等于 6，所以等式成立。';
 
   @override
-  String get tutorialStep1 => '• 将面条从盘子拖到数字之间的空隙中。';
+  String get tutorialStep1 => '• 将面条符号从盘子拖到数字之间的空位中。';
 
   @override
-  String get tutorialStep2 => '• 放入 = 号和运算符：2 ? 3 ? 3 ? 3。';
+  String get tutorialStep2 => '• 放置 = 号和运算符：2 ? 3 ? 3 ? 3。';
 
   @override
-  String get tutorialStep3 => '• 要把面条移出汤碗，将其拖到外面即可。';
+  String get tutorialStep3 => '• 要从汤里移出面条符号，将其拖到外面即可。';
 
   @override
-  String get tutorialStep4 => '• 觉得正确后，点击“验证”。';
+  String get tutorialStep4 => '• 觉得正确时，点击“验证”。';
 
   @override
-  String get tutorialStep5 => '• 这里没有计时也没有分数：请随意尝试。';
+  String get tutorialStep5 => '• 这里没有时间限制也没有积分：尽情尝试吧。';
 
   @override
-  String get showExampleInSoup => '在汤碗中查看示例';
+  String get showExampleInSoup => '在汤中查看示例';
 
   @override
-  String get understood => '知道了';
+  String get understood => '明白了';
 
   @override
   String get chickenBroth => '鸡汤';
@@ -104,13 +128,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get orange => '橙色';
 
   @override
-  String get turquoise => '绿松石色';
+  String get turquoise => '青绿';
 
   @override
   String get brown => '棕色';
 
   @override
-  String get blueGrey => '蓝灰色';
+  String get blueGrey => '蓝灰';
 
   @override
   String get pink => '粉色';
@@ -122,10 +146,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get educational => '教学模式';
 
   @override
-  String get tutorialStepByStep => '分步示例新手引导';
+  String get tutorialStepByStep => '带分步示例的教程';
 
   @override
-  String get specific => '指定数字';
+  String get specific => '自选数字';
 
   @override
   String get chooseFourDigits => '由你选择 4 个数字';
@@ -134,7 +158,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get random => '随机';
 
   @override
-  String get gameChoosesFourDigits => '由游戏随机生成 4 个数字';
+  String get gameChoosesFourDigits => '由游戏选择 4 个数字';
 
   @override
   String get close => '关闭';
@@ -158,7 +182,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get dark => '深色';
 
   @override
-  String get typography => '字体排印';
+  String get typography => '字体排版';
 
   @override
   String get fontSize => '字号';
@@ -173,7 +197,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get large => '大';
 
   @override
-  String get fontFamily => '字体族';
+  String get fontFamily => '字体系列';
 
   @override
   String get font => '字体';
@@ -185,16 +209,16 @@ class AppLocalizationsZh extends AppLocalizations {
   String get previewTitle => '算式汤准备好啦！';
 
   @override
-  String get previewDescription => '这是所选字体的显示效果示例。';
+  String get previewDescription => '这是所选字体排版的预览效果。';
 
   @override
-  String get appColors => '应用配色';
+  String get appColors => '应用颜色';
 
   @override
   String get chooseSeedColor => '选择主色调';
 
   @override
-  String get seedColorDescription => '所选颜色将用于生成应用的调色板。';
+  String get seedColorDescription => '所选颜色将用于生成应用的配色方案。';
 
   @override
   String selectedColor(Object color) {
@@ -235,41 +259,41 @@ class AppLocalizationsZh extends AppLocalizations {
   String get helpTitle => '玩法说明';
 
   @override
-  String get helpObjective => '目标：按顺序使用这 4 个数字组成一个等式。示例：3 × 2 = 3 + 3。';
+  String get helpObjective => '目标：按出现的顺序使用 4 个数字组成等式。示例：3 × 2 = 3 + 3。';
 
   @override
-  String get helpRule1 => '• 将面条从盘子拖入汤碗，可放在数字前、后或中间。';
+  String get helpRule1 => '• 将面条符号从盘子拖入汤中——可放在数字前、后或之间。';
 
   @override
-  String get helpRule2 => '• 要移除面条，将其拖出汤碗即可。';
+  String get helpRule2 => '• 要移出面条符号，将其拖出汤外即可。';
 
   @override
-  String get helpRule3 => '• 最多可使用 9 个符号（含括号和 = 号）。';
+  String get helpRule3 => '• 包括括号和 = 号在内，总共最多可使用 9 个符号。';
 
   @override
-  String get helpRule4 => '• 相邻的两个数字不会组成更大的数：中间必须有运算符。';
+  String get helpRule4 => '• 两个相邻的数字不会拼成更大的数：它们之间必须有运算符。';
 
   @override
-  String get helpRule5 => '• 在“简单”和“中等”难度下，连续两个 ×（× ×）表示乘方。';
+  String get helpRule5 => '• 在“简单”和“中等”难度下，连续两个 ×（× ×）视为乘方。';
 
   @override
-  String get helpRule6 => '• 除“简单”难度外，不允许除法和非整数结果。';
+  String get helpRule6 => '• 除“简单”难度外，不允许除法以及非整数结果。';
 
   @override
-  String get helpTimeAndPoints => '时间与得分';
+  String get helpTimeAndPoints => '时间与积分';
 
   @override
   String get helpTimeRule1 => '• 你有 30 秒时间。点击“验证”进行测试。';
 
   @override
-  String get helpTimeRule2 => '• 时间耗尽将扣除 10 分并重新计时。';
+  String get helpTimeRule2 => '• 时间耗尽时，你将扣除 10 分，计时器会重新开始。';
 
   @override
   String get helpTimeRule3 =>
-      '• 汤碗中的每个符号都有分值：+ − × ÷、向下取整和向上取整各得 10 分；乘方（× ×）、开方各得 20 分；! 和取模各得 30 分。括号不得分。';
+      '• 汤里的每个符号都有对应积分：+ − × ÷ 向下取整和向上取整各为 10 分；乘方（× ×）和开方/根号为 20 分；! 和取模为 30 分。括号没有积分。';
 
   @override
-  String get helpUnderstood => '知道了';
+  String get helpUnderstood => '明白了';
 
   @override
   String get digitsPageTitle => '选择 4 个数字';
@@ -296,7 +320,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get errorDivisionByZero => '不能除以零';
 
   @override
-  String get errorNonIntegerDivision => '此难度不允许非整数除法';
+  String get errorNonIntegerDivision => '此难度不允许非整除运算';
 
   @override
   String get errorNotInteger => '此难度不允许非整数结果';
@@ -305,14 +329,14 @@ class AppLocalizationsZh extends AppLocalizations {
   String get errorBadFactorial => '阶乘仅适用于非负整数';
 
   @override
-  String get errorUndefined => '该算式没有有效结果';
+  String get errorUndefined => '此计算没有有效结果';
 
   @override
-  String get skipNumberTitle => '跳过这个数字吗？';
+  String get skipNumberTitle => '跳过这个数字？';
 
   @override
   String skipNumberMessage(int points) {
-    return '你将扣除 $points 分并获得下一个数字。';
+    return '你将扣除 $points 分并获得另一个数字。';
   }
 
   @override
@@ -339,7 +363,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get correctEquality => '你组成了一个正确的等式。';
 
   @override
-  String get correctTitle => '答对了！';
+  String get correctTitle => '正确！';
 
   @override
   String correctScoreMessage(int points) {
@@ -348,15 +372,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return '汤碗中最多允许 $maxOperators 个运算符';
+    return '汤中最多只能有 $maxOperators 个运算符';
   }
 
   @override
-  String get differentSides => '等式两边不相等';
+  String get differentSides => '等式两边结果不同';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return '面条盘：拖入汤碗（$usedCount/$maxOperators）';
+    return '面条盘：拖入汤中（$usedCount/$maxOperators）';
   }
 
   @override

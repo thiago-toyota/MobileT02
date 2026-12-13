@@ -26,6 +26,30 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get randomEasy => 'Rastgele - Kolay';
+
+  @override
+  String get randomMedium => 'Rastgele - Orta';
+
+  @override
+  String get randomAdvanced => 'Rastgele - İleri';
+
+  @override
+  String get randomHard => 'Rastgele - Zor';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Oyun 4 kolay rakam seçer';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'Oyun 4 orta düzey rakam seçer';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'Oyun 4 ileri düzey rakam seçer';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Oyun 4 zor rakam seçer';
+
+  @override
   String get solveAgain => 'Tekrar çöz';
 
   @override
@@ -41,7 +65,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get language => 'Dil';
 
   @override
-  String get logout => 'Çıkış Yap';
+  String get logout => 'Çıkış yap';
 
   @override
   String get systemLanguage => 'Sistem dili';
@@ -53,11 +77,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get backgroundMusic => 'Arka plan müziği';
 
   @override
-  String get tutorialWelcome => 'Öğreticiye hoş geldiniz';
+  String get tutorialWelcome => 'Eğitime hoş geldiniz';
 
   @override
   String get tutorialObjective =>
-      'Amaç: bir eşitlik oluşturmak için 4 rakamı göründükleri sırayla kullanın. Burada rakamlar 2 3 3 3.';
+      'Amaç: bir eşitlik kurmak için 4 rakamı her zaman göründükleri sırayla kullanın. Burada rakamlar 2 3 3 3.';
 
   @override
   String get example => 'Örnek:';
@@ -68,7 +92,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get tutorialStep1 =>
-      '• Erişteleri tabaktan rakamların arasındaki boşluklara sürükleyin.';
+      '• Erişteleri tabaktan sürükleyip rakamların arasındaki boşluklara bırakın.';
 
   @override
   String get tutorialStep2 =>
@@ -76,18 +100,18 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• Çorbadan bir erişte çıkarmak için onu dışarı sürükleyin.';
+      '• Çorbadan bir erişte çıkarmak için dışarı sürükleyin.';
 
   @override
   String get tutorialStep4 =>
-      '• Doğru olduğunu düşündüğünüzde Doğrula seçeneğine dokunun.';
+      '• Doğru olduğunu düşündüğünüzde Doğrula\'ya dokunun.';
 
   @override
   String get tutorialStep5 =>
-      '• Burada süre veya puan yoktur: dilediğiniz gibi deneyin.';
+      '• Burada süre veya puan yok: dilediğiniz gibi deneyin.';
 
   @override
-  String get showExampleInSoup => 'Örneği çorbada göster';
+  String get showExampleInSoup => 'Örneği çorbada gör';
 
   @override
   String get understood => 'Anladım';
@@ -117,19 +141,19 @@ class AppLocalizationsTr extends AppLocalizations {
   String get brown => 'Kahverengi';
 
   @override
-  String get blueGrey => 'Mavi gri';
+  String get blueGrey => 'Mavi-gri';
 
   @override
   String get pink => 'Pembe';
 
   @override
-  String get chooseMode => 'Modu seçin';
+  String get chooseMode => 'Mod seçin';
 
   @override
   String get educational => 'Eğitici';
 
   @override
-  String get tutorialStepByStep => 'Adım adım örnekli öğretici';
+  String get tutorialStepByStep => 'Adım adım örnekli eğitim';
 
   @override
   String get specific => 'Belirli';
@@ -141,7 +165,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get random => 'Rastgele';
 
   @override
-  String get gameChoosesFourDigits => 'Oyun 4 rakamı seçer';
+  String get gameChoosesFourDigits => '4 rakamı oyun seçer';
 
   @override
   String get close => 'Kapat';
@@ -203,7 +227,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get seedColorDescription =>
-      'Seçilen renk uygulama paletini oluşturmak için kullanılacaktır.';
+      'Seçilen renk, uygulamanın renk paletini oluşturmak için kullanılacak.';
 
   @override
   String selectedColor(Object color) {
@@ -220,13 +244,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get enableMusic => 'Müziği aç';
 
   @override
-  String get restoreDefaultSettings => 'Varsayılan ayarları geri yükle';
+  String get restoreDefaultSettings => 'Varsayılan ayarlara geri yükle';
 
   @override
   String get appTitle => 'İşlem Çorbası';
 
   @override
-  String get levelPageTitle => 'Seviyeyi seçin';
+  String get levelPageTitle => 'Seviye seçin';
 
   @override
   String get levelEasy => 'Kolay';
@@ -245,11 +269,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Amaç: 4 rakamı göründükleri sırayla kullanarak bir eşitlik oluşturun. Örnek: 3 × 2 = 3 + 3.';
+      'Amaç: 4 rakamı göründükleri sırayla kullanarak bir eşitlik kurun. Örnek: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Erişteleri tabaktan çorbaya; rakamların önüne, arkasına veya arasına sürükleyin.';
+      '• Erişteleri tabaktan sürükleyip çorbaya koyun; rakamların önüne, arkasına veya arasına.';
 
   @override
   String get helpRule2 =>
@@ -261,22 +285,22 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get helpRule4 =>
-      '• Yan yana iki rakam daha büyük bir sayı oluşturmaz: aralarında bir operatör olmalıdır.';
+      '• Yan yana duran iki rakam daha büyük bir sayı oluşturmaz; aralarında bir operatör olmalıdır.';
 
   @override
   String get helpRule5 =>
-      '• Kolay ve Orta seviyelerde, art arda iki × işareti (× ×) üs alma anlamına gelir.';
+      '• Kolay ve Orta seviyelerde, art arda gelen iki × (× ×) üs alma sayılır.';
 
   @override
   String get helpRule6 =>
-      '• Kolay seviye dışında bölmeye ve tam sayı olmayan sonuçlara izin verilmez.';
+      '• Kolay seviye dışında bölme ve tam sayı olmayan sonuçlara izin verilmez.';
 
   @override
   String get helpTimeAndPoints => 'Süre ve puanlar';
 
   @override
   String get helpTimeRule1 =>
-      '• 30 saniyeniz var. Test etmek için Doğrula seçeneğine dokunun.';
+      '• 30 saniyeniz var. Test etmek için Doğrula\'ya dokunun.';
 
   @override
   String get helpTimeRule2 =>
@@ -284,7 +308,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get helpTimeRule3 =>
-      '• Çorbadaki her sembol puan kazandırır: + − × ÷, taban ve tavan 10 puan; üs (× ×), kökler 20 puan; ! ve modülo 30 puan kazandırır. Parantezlerin puanı yoktur.';
+      '• Çorbadaki her sembol puan kazandırır: + − × ÷ taban ve tavan 10 puan; üs alma (× ×) ve kökler 20 puan; ! ve mod 30 puan kazandırır. Parantezler puan kazandırmaz.';
 
   @override
   String get helpUnderstood => 'Anladım';
@@ -356,10 +380,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get ok => 'Tamam';
 
   @override
-  String get wellDone => 'Aferin!';
+  String get wellDone => 'Harika iş!';
 
   @override
-  String get correctEquality => 'Doğru bir eşitlik oluşturdunuz.';
+  String get correctEquality => 'Doğru bir eşitlik kurdunuz.';
 
   @override
   String get correctTitle => 'Doğru!';
@@ -375,7 +399,7 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get differentSides => 'İki taraf birbirinden farklı';
+  String get differentSides => 'İki taraf farklı';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {

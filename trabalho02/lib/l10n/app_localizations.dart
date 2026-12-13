@@ -170,6 +170,54 @@ abstract class AppLocalizations {
   /// **'Você já resolveu o número {digits}. Quer resolver de novo?'**
   String alreadySolvedMessage(String digits);
 
+  /// No description provided for @randomEasy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aleatório - Fácil'**
+  String get randomEasy;
+
+  /// No description provided for @randomMedium.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aleatório - Médio'**
+  String get randomMedium;
+
+  /// No description provided for @randomAdvanced.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aleatório - Avançado'**
+  String get randomAdvanced;
+
+  /// No description provided for @randomHard.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aleatório - Difícil'**
+  String get randomHard;
+
+  /// No description provided for @gameChoosesFourDigitsEasy.
+  ///
+  /// In pt, this message translates to:
+  /// **'O jogo sorteia os 4 algarismos fáceis'**
+  String get gameChoosesFourDigitsEasy;
+
+  /// No description provided for @gameChoosesFourDigitsMedium.
+  ///
+  /// In pt, this message translates to:
+  /// **'O jogo sorteia os 4 algarismos intermediários'**
+  String get gameChoosesFourDigitsMedium;
+
+  /// No description provided for @gameChoosesFourDigitsAdvanced.
+  ///
+  /// In pt, this message translates to:
+  /// **'O jogo sorteia os 4 algarismos avançados'**
+  String get gameChoosesFourDigitsAdvanced;
+
+  /// No description provided for @gameChoosesFourDigitsHard.
+  ///
+  /// In pt, this message translates to:
+  /// **'O jogo sorteia os 4 algarismos difíceis'**
+  String get gameChoosesFourDigitsHard;
+
   /// No description provided for @solveAgain.
   ///
   /// In pt, this message translates to:

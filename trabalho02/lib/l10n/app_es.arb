@@ -1,12 +1,26 @@
-
 {
   "@@locale": "es",
-
+  
   "loadingSoup": "Preparando la sopa...",
   "loadError": "No se pudieron cargar tus números resueltos.",
-  "tryAgain":"Intentar de nuevo",
+  "tryAgain": "Intentar de nuevo",
   "alreadySolvedTitle": "Ya resolviste este número",
   "alreadySolvedMessage": "Ya resolviste el número {digits}. ¿Quieres resolverlo de nuevo?",
+  "@alreadySolvedMessage": {
+    "placeholders": {
+      "digits": {
+        "type": "String"
+      }
+    }
+  },
+  "randomEasy": "Aleatorio - Fácil",
+  "randomMedium": "Aleatorio - Medio",
+  "randomAdvanced": "Aleatorio - Avanzado",
+  "randomHard": "Aleatorio - Difícil",
+  "gameChoosesFourDigitsEasy": "El juego sortea los 4 dígitos fáciles",
+  "gameChoosesFourDigitsMedium": "El juego sortea los 4 dígitos intermedios",
+  "gameChoosesFourDigitsAdvanced": "El juego sortea los 4 dígitos avanzados",
+  "gameChoosesFourDigitsHard": "El juego sortea los 4 dígitos difíciles",
   "solveAgain": "Resolver de nuevo",
   "chooseAnother": "Elegir otro",
   "account": "Cuenta",
@@ -17,14 +31,14 @@
   "music": "Música",
   "backgroundMusic": "Música de fondo",
   "tutorialWelcome": "Bienvenido al tutorial",
-  "tutorialObjective": "Objetivo: usar los 4 dígitos, siempre en el orden en que aparecen, para construir una igualdad. Aquí los dígitos son 2 3 3 3.",
+  "tutorialObjective": "Objetivo: usar los 4 dígitos, siempre en el orden en que aparecen, para armar una igualdad. Aquí los dígitos son 2 3 3 3.",
   "example": "Ejemplo:",
-  "tutorialEqualityCorrect": "Ambos lados dan 6, por lo que la igualdad es correcta.",
-  "tutorialStep1": "• Arrastra los fideos del plato a los espacios entre los dígitos.",
+  "tutorialEqualityCorrect": "Ambos lados dan 6, así que la igualdad es correcta.",
+  "tutorialStep1": "• Arrastra los fideos del plato hacia los espacios entre los dígitos.",
   "tutorialStep2": "• Coloca el = y los operadores: 2 ? 3 ? 3 ? 3.",
-  "tutorialStep3": "• Para quitar un fideo de la sopa, arrástralo hacia afuera.",
-  "tutorialStep4": "• Cuando creas que está correcto, toca Verificar.",
-  "tutorialStep5": "• Aquí no hay tiempo ni puntos: siéntete libre de experimentar.",
+  "tutorialStep3": "• Para sacar un fideo de la sopa, arrástralo hacia afuera.",
+  "tutorialStep4": "• Cuando creas que está bien, toca en Verificar.",
+  "tutorialStep5": "• Aquí no hay tiempo ni puntos: tómate tu tiempo para probar.",
   "showExampleInSoup": "Ver el ejemplo en la sopa",
   "understood": "Entendido",
   "chickenBroth": "Caldo de pollo",
@@ -70,52 +84,44 @@
       "color": {}
     }
   },
-  "custom": "Personalizada",
+  "custom": "Personalizado",
   "disableMusic": "Desactivar música",
   "enableMusic": "Activar música",
   "restoreDefaultSettings": "Restaurar configuración predeterminada",
-  "close": "Cerrar",
-  "chooseMode": "Elige el modo",
-  "educational": "Educativo",
-  "tutorialStepByStep": "Tutorial con un ejemplo paso a paso",
-  "specific": "Específico",
-  "chooseFourDigits": "Tú eliges los 4 dígitos",
-  "random": "Aleatorio",
-  "gameChoosesFourDigits": "El juego sortea los 4 dígitos",
   "appTitle": "Sopa de Cuentas",
-  "helpTitle": "Cómo jugar",
-  "helpObjective": "Objetivo: crear una igualdad utilizando los 4 dígitos en el orden en que aparecen. Ejemplo: 3 × 2 = 3 + 3.",
-  "helpRule1": "• Arrastra los fideos del plato a la sopa, antes, después o entre los dígitos.",
-  "helpRule2": "• Para quitar un fideo, arrástralo fuera de la sopa.",
-  "helpRule3": "• Puedes utilizar hasta 9 símbolos en total, incluidos los paréntesis y el signo =.",
-  "helpRule4": "• Dos dígitos uno al lado del otro no forman un número mayor: debe haber un operador entre ellos.",
-  "helpRule5": "• En los niveles Fácil e Intermedio, dos símbolos × consecutivos (× ×) representan una potencia.",
-  "helpRule6": "• Fuera del nivel Fácil, no se permiten divisiones ni resultados no enteros.",
-  "helpTimeAndPoints": "Tiempo y puntos",
-  "helpTimeRule1": "• Tienes 30 segundos. Pulsa Comprobar para verificar tu igualdad.",
-  "helpTimeRule2": "• Si se acaba el tiempo, pierdes 10 puntos y el temporizador se reinicia.",
-  "helpTimeRule3": "• Cada símbolo en la sopa otorga puntos: + − × ÷ suelo y techo valen 10; las potencias (× ×) y las raíces valen 20; ! y el valor absoluto valen 30. Los paréntesis no valen nada.",
-  "helpUnderstood": "Entendido",
-  "digitsPageTitle": "Elige los 4 dígitos",
-  "digitsPageStart": "Comenzar",
   "levelPageTitle": "Elige el nivel",
   "levelEasy": "Fácil",
   "levelMedium": "Intermedio",
   "levelAdvanced": "Avanzado",
   "levelHard": "Difícil",
+  "helpTitle": "Cómo jugar",
+  "helpObjective": "Objetivo: armar una igualdad usando los 4 dígitos en el orden en que aparecen. Ejemplo: 3 × 2 = 3 + 3.",
+  "helpRule1": "• Arrastra los fideos del plato a la sopa, antes, después o entre los dígitos.",
+  "helpRule2": "• Para sacar un fideo, arrástralo fuera de la sopa.",
+  "helpRule3": "• Puedes usar hasta 9 símbolos en total, incluidos paréntesis y el signo de =.",
+  "helpRule4": "• Dos dígitos seguidos no forman un número mayor: hace falta un operador entre ellos.",
+  "helpRule5": "• En los niveles Fácil e Intermedio, dos × seguidos (× ×) valen como una potencia.",
+  "helpRule6": "• Fuera del nivel Fácil, no se permiten divisiones ni resultados no enteros.",
+  "helpTimeAndPoints": "Tiempo y puntos",
+  "helpTimeRule1": "• Tienes 30 segundos. Toca en Verificar para comprobar.",
+  "helpTimeRule2": "• Si se acaba el tiempo, pierdes 10 puntos y el reloj se reinicia.",
+  "helpTimeRule3": "• Cada símbolo en la sopa vale puntos: + − × ÷ piso y techo valen 10; potencia (× ×) y raíces valen 20; ! y módulo valen 30. Los paréntesis no valen nada.",
+  "helpUnderstood": "Entendido",
+  "digitsPageTitle": "Elige los 4 dígitos",
+  "digitsPageStart": "Empezar",
   "errorNoEquals": "Falta el signo de =",
   "errorManyEquals": "Usa solo un signo de =",
-  "errorEmptySide": "Ambos lados del = deben contener algo",
+  "errorEmptySide": "Ambos lados del = deben tener algo",
   "errorMissingOperator": "Falta un operador entre dos números",
-  "errorBadSyntax": "Expresión inválida (comprueba los operadores y los paréntesis)",
+  "errorBadSyntax": "Expresión no válida (revisa operadores y paréntesis)",
   "errorDivisionByZero": "División por cero",
   "errorNonIntegerDivision": "La división no entera no está permitida en este nivel",
   "errorNotInteger": "El resultado no entero no está permitido en este nivel",
-  "errorBadFactorial": "El factorial solo es válido para enteros no negativos",
-  "errorUndefined": "Este cálculo no tiene un resultado válido",
+  "errorBadFactorial": "El factorial solo aplica a enteros no negativos",
+  "errorUndefined": "Esta cuenta no tiene un resultado válido",
 
   "skipNumberTitle": "¿Saltar este número?",
-  "skipNumberMessage": "Perderás {points} puntos y recibirás otro número.",
+  "skipNumberMessage": "Pierdes {points} puntos y recibes otro número.",
   "@skipNumberMessage": {
     "placeholders": {
       "points": {
@@ -138,8 +144,8 @@
   "nextNumber": "Siguiente número",
   "ok": "OK",
   "wellDone": "¡Muy bien!",
-  "correctEquality": "Has creado una igualdad correcta.",
-  "correctTitle": "¡Correcto!",
+  "correctEquality": "Armaste una igualdad correcta.",
+  "correctTitle": "¡Acertaste!",
   "correctScoreMessage": "La igualdad es correcta. +{points} puntos",
   "@correctScoreMessage": {
     "placeholders": {
@@ -172,7 +178,6 @@
   },
 
   "backToStart": "Volver al inicio",
-  "educational": "Educativo",
   "timeRemaining": "Tiempo: {seconds}",
   "@timeRemaining": {
     "placeholders": {
@@ -192,7 +197,7 @@
 
   "explanation": "Explicación",
   "clear": "Limpiar",
-  "verify": "Comprobar",
+  "verify": "Verificar",
   "skipWithPenalty": "Saltar (-{points} puntos)",
   "@skipWithPenalty": {
     "placeholders": {

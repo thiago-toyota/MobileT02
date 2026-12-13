@@ -22,20 +22,47 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'Vous avez déjà résolu le nombre $digits. Voulez-vous réessayer ?';
+    return 'Vous avez déjà résolu le nombre $digits. Voulez-vous le résoudre à nouveau ?';
   }
+
+  @override
+  String get randomEasy => 'Aléatoire - Facile';
+
+  @override
+  String get randomMedium => 'Aléatoire - Moyen';
+
+  @override
+  String get randomAdvanced => 'Aléatoire - Avancé';
+
+  @override
+  String get randomHard => 'Aléatoire - Difficile';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Le jeu choisit 4 chiffres faciles';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'Le jeu choisit 4 chiffres intermédiaires';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'Le jeu choisit 4 chiffres avancés';
+
+  @override
+  String get gameChoosesFourDigitsHard =>
+      'Le jeu choisit 4 chiffres difficiles';
 
   @override
   String get solveAgain => 'Résoudre à nouveau';
 
   @override
-  String get chooseAnother => 'En choisir un autre';
+  String get chooseAnother => 'Choisir un autre';
 
   @override
   String get account => 'Compte';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'E-mail : ';
 
   @override
   String get language => 'Langue';
@@ -68,7 +95,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tutorialStep1 =>
-      '• Faites glisser les pâtes de l\'assiette vers les espaces entre les chiffres.';
+      '• Faites glisser les nouilles de l\'assiette vers les espaces entre les chiffres.';
 
   @override
   String get tutorialStep2 =>
@@ -76,11 +103,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• Pour retirer une pâte de la soupe, faites-la glisser vers l\'extérieur.';
+      '• Pour retirer une nouille de la soupe, faites-la glisser vers l\'extérieur.';
 
   @override
   String get tutorialStep4 =>
-      '• Lorsque vous pensez que c\'est bon, appuyez sur Vérifier.';
+      '• Quand vous pensez que c\'est bon, appuyez sur Vérifier.';
 
   @override
   String get tutorialStep5 =>
@@ -117,7 +144,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get brown => 'Marron';
 
   @override
-  String get blueGrey => 'Gris bleu';
+  String get blueGrey => 'Bleu-gris';
 
   @override
   String get pink => 'Rose';
@@ -141,7 +168,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get random => 'Aléatoire';
 
   @override
-  String get gameChoosesFourDigits => 'Le jeu tire au sort les 4 chiffres';
+  String get gameChoosesFourDigits => 'Le jeu choisit les 4 chiffres';
 
   @override
   String get close => 'Fermer';
@@ -180,7 +207,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get large => 'Grand';
 
   @override
-  String get fontFamily => 'Famille de police';
+  String get fontFamily => 'Famille typographique';
 
   @override
   String get font => 'Police';
@@ -193,17 +220,17 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get previewDescription =>
-      'Ceci est un aperçu de la police sélectionnée.';
+      'Ceci est un aperçu de la typographie sélectionnée.';
 
   @override
   String get appColors => 'Couleurs de l\'application';
 
   @override
-  String get chooseSeedColor => 'Choisissez une couleur de base';
+  String get chooseSeedColor => 'Choisir une couleur de base';
 
   @override
   String get seedColorDescription =>
-      'La couleur sélectionnée servira à générer la palette de l\'application.';
+      'La couleur sélectionnée sera utilisée pour générer la palette de l\'application.';
 
   @override
   String selectedColor(Object color) {
@@ -249,11 +276,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpRule1 =>
-      '• Faites glisser les pâtes de l\'assiette vers la soupe, avant, après ou entre les chiffres.';
+      '• Faites glisser les nouilles de l\'assiette dans la soupe, avant, après ou entre les chiffres.';
 
   @override
   String get helpRule2 =>
-      '• Pour retirer une pâte, faites-la glisser hors de la soupe.';
+      '• Pour retirer une nouille, faites-la glisser hors de la soupe.';
 
   @override
   String get helpRule3 =>
@@ -261,7 +288,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpRule4 =>
-      '• Deux chiffres côte à côte ne forment pas un nombre plus grand : il faut un opérateur entre eux.';
+      '• Deux chiffres côte à côte ne forment pas un nombre plus grand : un opérateur est nécessaire entre eux.';
 
   @override
   String get helpRule5 =>
@@ -269,7 +296,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpRule6 =>
-      '• Hors du niveau Facile, les divisions et les résultats non entiers ne sont pas autorisés.';
+      '• En dehors du niveau Facile, les divisions et les résultats non entiers ne sont pas autorisés.';
 
   @override
   String get helpTimeAndPoints => 'Temps et points';
@@ -284,13 +311,13 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpTimeRule3 =>
-      '• Chaque symbole dans la soupe rapporte des points : + − × ÷ plancher et plafond valent 10 ; puissance (× ×) et racines valent 20 ; ! et modulo valent 30. Les parenthèses ne valent rien.';
+      '• Chaque symbole dans la soupe rapporte des points : + − × ÷ partie entière inférieure et supérieure valent 10 ; puissance (× ×) et racines valent 20 ; ! et modulo valent 30. Les parenthèses ne valent rien.';
 
   @override
   String get helpUnderstood => 'Compris';
 
   @override
-  String get digitsPageTitle => 'Choisissez les 4 chiffres';
+  String get digitsPageTitle => 'Choisir les 4 chiffres';
 
   @override
   String get digitsPageStart => 'Commencer';
@@ -299,7 +326,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get errorNoEquals => 'Le signe = est manquant';
 
   @override
-  String get errorManyEquals => 'Utilisez un seul signe =';
+  String get errorManyEquals => 'N\'utilisez qu\'un seul signe =';
 
   @override
   String get errorEmptySide =>
@@ -322,7 +349,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get errorNotInteger =>
-      'Le résultat non entier n\'est pas autorisé à ce niveau';
+      'Un résultat non entier n\'est pas autorisé à ce niveau';
 
   @override
   String get errorBadFactorial =>
@@ -357,7 +384,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get ok => 'OK';
 
   @override
-  String get wellDone => 'Bien joué !';
+  String get wellDone => 'Très bien !';
 
   @override
   String get correctEquality => 'Vous avez formé une égalité correcte.';
@@ -380,7 +407,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'Assiette de pâtes : glissez vers la soupe ($usedCount/$maxOperators)';
+    return 'Assiette de nouilles : glissez dans la soupe ($usedCount/$maxOperators)';
   }
 
   @override
