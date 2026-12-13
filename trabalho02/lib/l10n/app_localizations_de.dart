@@ -481,4 +481,10 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get numbersAny => 'Zahlen mit beliebiger Schwierigkeit';
+
+  @override
+  String get loginTagline => 'Bilde Gleichungen aus 4 Ziffern';
+
+  @override
+  String get madeBy => 'Entwickelt von';
 }

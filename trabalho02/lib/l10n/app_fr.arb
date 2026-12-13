@@ -220,5 +220,7 @@
   "numbersAdvanced": "Nombres aux solutions avancées",
   "numbersHard": "Nombres aux solutions difficiles",
   "anyDifficulty": "Toutes",
-  "numbersAny": "Nombres de toute difficulté"
+  "numbersAny": "Nombres de toute difficulté",
+  "loginTagline": "Construisez des égalités avec 4 chiffres",
+  "madeBy": "Réalisé par"
 }

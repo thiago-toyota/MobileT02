@@ -487,4 +487,10 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get numbersAny => 'எந்த கடினத்திலும் உள்ள எண்கள்';
+
+  @override
+  String get loginTagline => '4 இலக்கங்களால் சமன்பாடுகளை அமைக்கவும்';
+
+  @override
+  String get madeBy => 'உருவாக்கியவர்கள்';
 }

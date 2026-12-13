@@ -484,4 +484,10 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get numbersAny => 'ഏത് ബുദ്ധിമുട്ടിലുമുള്ള സംഖ്യകൾ';
+
+  @override
+  String get loginTagline => '4 അക്കങ്ങൾ കൊണ്ട് സമവാക്യങ്ങൾ ഉണ്ടാക്കൂ';
+
+  @override
+  String get madeBy => 'നിർമ്മിച്ചവർ';
 }

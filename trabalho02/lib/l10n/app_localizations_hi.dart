@@ -472,4 +472,10 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get numbersAny => 'किसी भी कठिनाई की संख्याएँ';
+
+  @override
+  String get loginTagline => '4 अंकों से समीकरण बनाइए';
+
+  @override
+  String get madeBy => 'निर्माता';
 }

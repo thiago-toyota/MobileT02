@@ -471,4 +471,10 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get numbersAny => 'যেকোনো কঠিনতার সংখ্যা';
+
+  @override
+  String get loginTagline => '৪টি অঙ্ক দিয়ে সমীকরণ বানান';
+
+  @override
+  String get madeBy => 'তৈরি করেছেন';
 }

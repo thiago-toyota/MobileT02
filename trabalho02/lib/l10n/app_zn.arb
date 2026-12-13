@@ -220,5 +220,7 @@
   "numbersAdvanced": "解法高级的数字",
   "numbersHard": "解法困难的数字",
   "anyDifficulty": "任意",
-  "numbersAny": "任意难度的数字"
+  "numbersAny": "任意难度的数字",
+  "loginTagline": "用4个数字组成等式",
+  "madeBy": "制作"
 }

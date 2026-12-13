@@ -480,4 +480,10 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get numbersAny => 'Números de qualquer dificuldade';
+
+  @override
+  String get loginTagline => 'Monte igualdades com 4 algarismos';
+
+  @override
+  String get madeBy => 'Feito por';
 }

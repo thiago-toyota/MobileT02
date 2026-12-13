@@ -480,4 +480,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get numbersAny => 'Números de cualquier dificultad';
+
+  @override
+  String get loginTagline => 'Arma igualdades con 4 dígitos';
+
+  @override
+  String get madeBy => 'Hecho por';
 }

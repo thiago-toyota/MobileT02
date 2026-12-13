@@ -220,5 +220,7 @@
   "numbersAdvanced": "উন্নত সমাধানের সংখ্যা",
   "numbersHard": "কঠিন সমাধানের সংখ্যা",
   "anyDifficulty": "যেকোনো",
-  "numbersAny": "যেকোনো কঠিনতার সংখ্যা"
+  "numbersAny": "যেকোনো কঠিনতার সংখ্যা",
+  "loginTagline": "৪টি অঙ্ক দিয়ে সমীকরণ বানান",
+  "madeBy": "তৈরি করেছেন"
 }

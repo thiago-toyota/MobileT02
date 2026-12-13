@@ -478,4 +478,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get numbersAny => 'Herhangi bir zorlukta sayılar';
+
+  @override
+  String get loginTagline => '4 rakamla eşitlikler kurun';
+
+  @override
+  String get madeBy => 'Hazırlayanlar';
 }

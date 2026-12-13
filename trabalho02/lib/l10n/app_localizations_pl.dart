@@ -473,4 +473,10 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get numbersAny => 'Liczby o dowolnej trudności';
+
+  @override
+  String get loginTagline => 'Układaj równania z 4 cyfr';
+
+  @override
+  String get madeBy => 'Autorzy';
 }

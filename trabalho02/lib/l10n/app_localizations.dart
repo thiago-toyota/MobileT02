@@ -991,6 +991,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Números de qualquer dificuldade'**
   String get numbersAny;
+
+  /// No description provided for @loginTagline.
+  ///
+  /// In pt, this message translates to:
+  /// **'Monte igualdades com 4 algarismos'**
+  String get loginTagline;
+
+  /// No description provided for @madeBy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Feito por'**
+  String get madeBy;
 }
 
 class _AppLocalizationsDelegate

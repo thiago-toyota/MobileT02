@@ -483,4 +483,10 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get numbersAny => 'Mga numerong may anumang hirap';
+
+  @override
+  String get loginTagline => 'Bumuo ng mga equation gamit ang 4 na digit';
+
+  @override
+  String get madeBy => 'Gawa nina';
 }

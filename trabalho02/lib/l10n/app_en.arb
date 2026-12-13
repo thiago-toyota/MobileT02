@@ -220,5 +220,7 @@
   "numbersAdvanced": "Numbers with advanced solutions",
   "numbersHard": "Numbers with hard solutions",
   "anyDifficulty": "Any",
-  "numbersAny": "Numbers of any difficulty"
+  "numbersAny": "Numbers of any difficulty",
+  "loginTagline": "Build equations from 4 digits",
+  "madeBy": "Made by"
 }

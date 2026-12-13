@@ -472,4 +472,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get numbersAny => 'Số có độ khó bất kỳ';
+
+  @override
+  String get loginTagline => 'Ghép phương trình từ 4 chữ số';
+
+  @override
+  String get madeBy => 'Thực hiện bởi';
 }

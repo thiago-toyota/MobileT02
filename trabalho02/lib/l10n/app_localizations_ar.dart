@@ -470,4 +470,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get numbersAny => 'أعداد بأي مستوى صعوبة';
+
+  @override
+  String get loginTagline => 'كوّن معادلات من 4 أرقام';
+
+  @override
+  String get madeBy => 'من تطوير';
 }

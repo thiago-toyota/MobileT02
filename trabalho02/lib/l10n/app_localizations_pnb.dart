@@ -470,4 +470,10 @@ class AppLocalizationsPnb extends AppLocalizations {
 
   @override
   String get numbersAny => 'کسے وی مشکل دے نمبر';
+
+  @override
+  String get loginTagline => '4 ہندسیاں نال برابری بناؤ';
+
+  @override
+  String get madeBy => 'بنان والے';
 }

@@ -483,4 +483,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get numbersAny => 'Nombres de toute difficulté';
+
+  @override
+  String get loginTagline => 'Construisez des égalités avec 4 chiffres';
+
+  @override
+  String get madeBy => 'Réalisé par';
 }

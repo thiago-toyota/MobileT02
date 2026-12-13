@@ -480,4 +480,10 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get numbersAny => 'Angka dengan tingkat kesulitan apa saja';
+
+  @override
+  String get loginTagline => 'Susun persamaan dari 4 angka';
+
+  @override
+  String get madeBy => 'Dibuat oleh';
 }

@@ -220,5 +220,7 @@
   "numbersAdvanced": "Mga numerong may advanced na solusyon",
   "numbersHard": "Mga numerong may mahirap na solusyon",
   "anyDifficulty": "Kahit alin",
-  "numbersAny": "Mga numerong may anumang hirap"
+  "numbersAny": "Mga numerong may anumang hirap",
+  "loginTagline": "Bumuo ng mga equation gamit ang 4 na digit",
+  "madeBy": "Gawa nina"
 }

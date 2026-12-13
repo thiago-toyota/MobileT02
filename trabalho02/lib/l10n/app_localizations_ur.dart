@@ -471,4 +471,10 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get numbersAny => 'کسی بھی مشکل کے اعداد';
+
+  @override
+  String get loginTagline => '4 ہندسوں سے مساوات بنائیں';
+
+  @override
+  String get madeBy => 'تیار کردہ';
 }

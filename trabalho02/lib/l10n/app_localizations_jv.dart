@@ -475,4 +475,10 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get numbersAny => 'Angka kanthi tingkat kangelan apa wae';
+
+  @override
+  String get loginTagline => 'Gawé persamaan saka 4 angka';
+
+  @override
+  String get madeBy => 'Digawé dening';
 }

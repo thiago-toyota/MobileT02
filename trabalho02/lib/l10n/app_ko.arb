@@ -220,5 +220,7 @@
   "numbersAdvanced": "고급 풀이의 숫자",
   "numbersHard": "어려운 풀이의 숫자",
   "anyDifficulty": "아무거나",
-  "numbersAny": "모든 난이도의 숫자"
+  "numbersAny": "모든 난이도의 숫자",
+  "loginTagline": "숫자 4개로 등식을 만드세요",
+  "madeBy": "만든 사람"
 }

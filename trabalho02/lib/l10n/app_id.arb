@@ -220,5 +220,7 @@
   "numbersAdvanced": "Angka dengan solusi lanjutan",
   "numbersHard": "Angka dengan solusi sulit",
   "anyDifficulty": "Apa saja",
-  "numbersAny": "Angka dengan tingkat kesulitan apa saja"
+  "numbersAny": "Angka dengan tingkat kesulitan apa saja",
+  "loginTagline": "Susun persamaan dari 4 angka",
+  "madeBy": "Dibuat oleh"
 }

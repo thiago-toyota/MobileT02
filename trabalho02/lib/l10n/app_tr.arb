@@ -220,5 +220,7 @@
   "numbersAdvanced": "İleri çözümlü sayılar",
   "numbersHard": "Zor çözümlü sayılar",
   "anyDifficulty": "Herhangi",
-  "numbersAny": "Herhangi bir zorlukta sayılar"
+  "numbersAny": "Herhangi bir zorlukta sayılar",
+  "loginTagline": "4 rakamla eşitlikler kurun",
+  "madeBy": "Hazırlayanlar"
 }

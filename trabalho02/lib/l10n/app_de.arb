@@ -220,5 +220,7 @@
   "numbersAdvanced": "Zahlen mit fortgeschrittenen Lösungen",
   "numbersHard": "Zahlen mit schweren Lösungen",
   "anyDifficulty": "Beliebig",
-  "numbersAny": "Zahlen mit beliebiger Schwierigkeit"
+  "numbersAny": "Zahlen mit beliebiger Schwierigkeit",
+  "loginTagline": "Bilde Gleichungen aus 4 Ziffern",
+  "madeBy": "Entwickelt von"
 }

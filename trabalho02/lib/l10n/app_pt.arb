@@ -220,5 +220,7 @@
   "numbersAdvanced": "Números com soluções avançadas",
   "numbersHard": "Números com soluções difíceis",
   "anyDifficulty": "Qualquer",
-  "numbersAny": "Números de qualquer dificuldade"
+  "numbersAny": "Números de qualquer dificuldade",
+  "loginTagline": "Monte igualdades com 4 algarismos",
+  "madeBy": "Feito por"
 }

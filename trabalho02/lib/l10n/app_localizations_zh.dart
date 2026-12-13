@@ -454,4 +454,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get numbersAny => '任意难度的数字';
+
+  @override
+  String get loginTagline => '用4个数字组成等式';
+
+  @override
+  String get madeBy => '制作';
 }

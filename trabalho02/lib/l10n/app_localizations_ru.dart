@@ -475,4 +475,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get numbersAny => 'Числа любой сложности';
+
+  @override
+  String get loginTagline => 'Составляйте равенства из 4 цифр';
+
+  @override
+  String get madeBy => 'Авторы';
 }

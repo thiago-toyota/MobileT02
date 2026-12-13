@@ -478,4 +478,10 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get numbersAny => 'Numeri di qualsiasi difficoltà';
+
+  @override
+  String get loginTagline => 'Costruisci uguaglianze con 4 cifre';
+
+  @override
+  String get madeBy => 'Realizzato da';
 }

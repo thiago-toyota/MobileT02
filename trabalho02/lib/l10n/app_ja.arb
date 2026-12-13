@@ -220,5 +220,7 @@
   "numbersAdvanced": "上級の解を持つ数字",
   "numbersHard": "難しい解を持つ数字",
   "anyDifficulty": "すべて",
-  "numbersAny": "あらゆる難易度の数字"
+  "numbersAny": "あらゆる難易度の数字",
+  "loginTagline": "4つの数字で等式を作ろう",
+  "madeBy": "制作"
 }

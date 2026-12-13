@@ -456,4 +456,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get numbersAny => 'あらゆる難易度の数字';
+
+  @override
+  String get loginTagline => '4つの数字で等式を作ろう';
+
+  @override
+  String get madeBy => '制作';
 }

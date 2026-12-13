@@ -457,4 +457,10 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get numbersAny => '모든 난이도의 숫자';
+
+  @override
+  String get loginTagline => '숫자 4개로 등식을 만드세요';
+
+  @override
+  String get madeBy => '만든 사람';
 }

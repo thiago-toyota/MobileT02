@@ -220,5 +220,7 @@
   "numbersAdvanced": "أعداد ذات حلول متقدمة",
   "numbersHard": "أعداد ذات حلول صعبة",
   "anyDifficulty": "أي مستوى",
-  "numbersAny": "أعداد بأي مستوى صعوبة"
+  "numbersAny": "أعداد بأي مستوى صعوبة",
+  "loginTagline": "كوّن معادلات من 4 أرقام",
+  "madeBy": "من تطوير"
 }

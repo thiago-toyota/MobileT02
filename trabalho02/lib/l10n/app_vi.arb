@@ -220,5 +220,7 @@
   "numbersAdvanced": "Số có lời giải nâng cao",
   "numbersHard": "Số có lời giải khó",
   "anyDifficulty": "Bất kỳ",
-  "numbersAny": "Số có độ khó bất kỳ"
+  "numbersAny": "Số có độ khó bất kỳ",
+  "loginTagline": "Ghép phương trình từ 4 chữ số",
+  "madeBy": "Thực hiện bởi"
 }

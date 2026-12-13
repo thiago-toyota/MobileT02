@@ -220,5 +220,7 @@
   "numbersAdvanced": "Liczby z zaawansowanymi rozwiązaniami",
   "numbersHard": "Liczby z trudnymi rozwiązaniami",
   "anyDifficulty": "Dowolna",
-  "numbersAny": "Liczby o dowolnej trudności"
+  "numbersAny": "Liczby o dowolnej trudności",
+  "loginTagline": "Układaj równania z 4 cyfr",
+  "madeBy": "Autorzy"
 }

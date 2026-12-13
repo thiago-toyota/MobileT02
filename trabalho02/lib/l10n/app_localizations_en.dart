@@ -476,4 +476,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get numbersAny => 'Numbers of any difficulty';
+
+  @override
+  String get loginTagline => 'Build equations from 4 digits';
+
+  @override
+  String get madeBy => 'Made by';
 }
