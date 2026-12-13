@@ -213,5 +213,12 @@
   "leaderboardError": "Sıralama yüklenemedi.",
   "guest": "Misafir",
   "playAsGuest": "Misafir olarak devam et",
-  "guestNotice": "Misafir olarak hiçbir şey kaydedilmez ve sıralamada yer almazsınız. Bunu değiştirmek için çıkış yapıp bir hesapla giriş yapın."
+  "guestNotice": "Misafir olarak hiçbir şey kaydedilmez ve sıralamada yer almazsınız. Bunu değiştirmek için çıkış yapıp bir hesapla giriş yapın.",
+  "chooseNumberDifficulty": "Sayıların zorluğu",
+  "numbersEasy": "Kolay çözümlü sayılar",
+  "numbersMedium": "Orta çözümlü sayılar",
+  "numbersAdvanced": "İleri çözümlü sayılar",
+  "numbersHard": "Zor çözümlü sayılar",
+  "anyDifficulty": "Herhangi",
+  "numbersAny": "Herhangi bir zorlukta sayılar"
 }

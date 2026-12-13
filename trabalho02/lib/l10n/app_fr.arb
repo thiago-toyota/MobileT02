@@ -213,5 +213,12 @@
   "leaderboardError": "Impossible de charger le classement.",
   "guest": "Invité",
   "playAsGuest": "Continuer en tant qu'invité",
-  "guestNotice": "En tant qu'invité, rien n'est enregistré et vous n'apparaissez pas dans le classement. Pour changer cela, déconnectez-vous puis connectez-vous avec un compte."
+  "guestNotice": "En tant qu'invité, rien n'est enregistré et vous n'apparaissez pas dans le classement. Pour changer cela, déconnectez-vous puis connectez-vous avec un compte.",
+  "chooseNumberDifficulty": "Difficulté des nombres",
+  "numbersEasy": "Nombres aux solutions faciles",
+  "numbersMedium": "Nombres aux solutions intermédiaires",
+  "numbersAdvanced": "Nombres aux solutions avancées",
+  "numbersHard": "Nombres aux solutions difficiles",
+  "anyDifficulty": "Toutes",
+  "numbersAny": "Nombres de toute difficulté"
 }

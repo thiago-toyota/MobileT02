@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'l10n/app_localizations.dart';
 
+import 'responsive.dart';
 import 'settings_page.dart';
 
 // Abre as configurações numa janela por cima da tela atual (como o Help).
@@ -16,6 +17,11 @@ Future<void> showSettingsDialog(BuildContext context) {
     // Tocar fora da janela também fecha.
     builder: (dialogContext) => Dialog(
       clipBehavior: Clip.antiAlias,
+      // Em celular, a janela ocupa quase toda a largura.
+      insetPadding: EdgeInsets.symmetric(
+        horizontal: context.isCompact ? 12 : 40,
+        vertical: 24,
+      ),
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 560, maxHeight: 640),
         child: Stack(

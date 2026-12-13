@@ -6,8 +6,9 @@ import 'digit_lookup.dart';
 // Modos de jogo:
 // - educational: tutorial fixo (2 3 3 3)
 // - specific:    jogador escolhe operadores e digita os 4 algarismos
-// - random:      aleatório geral (qualquer rank)
-// - randomEasy, randomMedium, randomAdvanced, randomHard: aleatórios por rank dos dígitos
+// - random:      aleatório (o jogador ainda vai escolher a dificuldade dos números)
+// - randomEasy, randomMedium, randomAdvanced, randomHard: aleatório já com a
+//   dificuldade escolhida (sorteia pelo rank da solução)
 enum GameMode {
   educational,
   specific,
@@ -44,17 +45,24 @@ final lookupservice = LookupService();
 // Sorteia 4 algarismos, cada um de 0 a 9 (ex.: '4071').
 String randomDigits() => List.generate(4, (_) => _random.nextInt(10)).join();
 
-Future _loadCodesByRank({
+// Agrupa os códigos de 4 algarismos pelo rank (dificuldade da solução).
+// O resultado fica guardado: a tabela é grande e não muda.
+final _groupedCache = <String, Map<int, List<String>>>{};
+
+Future<Map<int, List<String>>> _loadCodesByRank({
   String assetPath = 'assets/allSolutions-9676-rank.txt',
 }) async {
+  final cached = _groupedCache[assetPath];
+  if (cached != null) return cached;
+
   final table = await lookupservice.loadTable(assetPath: assetPath);
   final grouped = <int, List<String>>{};
 
   table.forEach((code, entry) {
-    grouped.putIfAbsent(entry.trailingValue, () => []).add(code);
+    grouped.putIfAbsent(entry.rank, () => []).add(code);
   });
 
-  return grouped;
+  return _groupedCache[assetPath] = grouped;
 }
 
 Future<String?> randomDigitsByRankRange(
@@ -138,6 +146,8 @@ Future<String> pickDigitsForMode(
     GameMode.randomMedium => await randomDigitsMedium(excluded: excluded),
     GameMode.randomAdvanced => await randomDigitsHard(excluded: excluded),
     GameMode.randomHard => await randomDigitsVeryHard(excluded: excluded),
+    // Qualquer dificuldade: todos os ranks da tabela (só números com solução).
+    GameMode.random => await randomDigitsByRankRange(0, 99, excluded: excluded),
     _ => null,
   };
 

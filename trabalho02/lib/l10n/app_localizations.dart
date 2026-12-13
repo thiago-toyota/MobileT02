@@ -949,6 +949,48 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta.'**
   String get guestNotice;
+
+  /// No description provided for @chooseNumberDifficulty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dificuldade dos números'**
+  String get chooseNumberDifficulty;
+
+  /// No description provided for @numbersEasy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Números com soluções fáceis'**
+  String get numbersEasy;
+
+  /// No description provided for @numbersMedium.
+  ///
+  /// In pt, this message translates to:
+  /// **'Números com soluções intermediárias'**
+  String get numbersMedium;
+
+  /// No description provided for @numbersAdvanced.
+  ///
+  /// In pt, this message translates to:
+  /// **'Números com soluções avançadas'**
+  String get numbersAdvanced;
+
+  /// No description provided for @numbersHard.
+  ///
+  /// In pt, this message translates to:
+  /// **'Números com soluções difíceis'**
+  String get numbersHard;
+
+  /// No description provided for @anyDifficulty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Qualquer'**
+  String get anyDifficulty;
+
+  /// No description provided for @numbersAny.
+  ///
+  /// In pt, this message translates to:
+  /// **'Números de qualquer dificuldade'**
+  String get numbersAny;
 }
 
 class _AppLocalizationsDelegate

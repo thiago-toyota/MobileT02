@@ -213,5 +213,12 @@
   "leaderboardError": "Não foi possível carregar o ranking.",
   "guest": "Visitante",
   "playAsGuest": "Entrar como visitante",
-  "guestNotice": "Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta."
+  "guestNotice": "Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta.",
+  "chooseNumberDifficulty": "Dificuldade dos números",
+  "numbersEasy": "Números com soluções fáceis",
+  "numbersMedium": "Números com soluções intermediárias",
+  "numbersAdvanced": "Números com soluções avançadas",
+  "numbersHard": "Números com soluções difíceis",
+  "anyDifficulty": "Qualquer",
+  "numbersAny": "Números de qualquer dificuldade"
 }

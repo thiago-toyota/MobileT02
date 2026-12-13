@@ -450,4 +450,25 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get guestNotice =>
       'مہمان کے طور پر کچھ بھی محفوظ نہیں ہوتا اور آپ رینکنگ میں شامل نہیں ہوتے۔ اسے بدلنے کے لیے سائن آؤٹ کر کے اکاؤنٹ سے سائن اِن کریں۔';
+
+  @override
+  String get chooseNumberDifficulty => 'اعداد کی مشکل';
+
+  @override
+  String get numbersEasy => 'آسان حل والے اعداد';
+
+  @override
+  String get numbersMedium => 'درمیانے حل والے اعداد';
+
+  @override
+  String get numbersAdvanced => 'اعلیٰ درجے کے حل والے اعداد';
+
+  @override
+  String get numbersHard => 'مشکل حل والے اعداد';
+
+  @override
+  String get anyDifficulty => 'کوئی بھی';
+
+  @override
+  String get numbersAny => 'کسی بھی مشکل کے اعداد';
 }

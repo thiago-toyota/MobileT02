@@ -462,4 +462,25 @@ class AppLocalizationsFil extends AppLocalizations {
   @override
   String get guestNotice =>
       'Bilang bisita, walang nase-save at hindi ka mapapasama sa ranking. Para magbago iyon, mag-sign out at mag-sign in gamit ang account.';
+
+  @override
+  String get chooseNumberDifficulty => 'Hirap ng mga numero';
+
+  @override
+  String get numbersEasy => 'Mga numerong may madaling solusyon';
+
+  @override
+  String get numbersMedium => 'Mga numerong may katamtamang solusyon';
+
+  @override
+  String get numbersAdvanced => 'Mga numerong may advanced na solusyon';
+
+  @override
+  String get numbersHard => 'Mga numerong may mahirap na solusyon';
+
+  @override
+  String get anyDifficulty => 'Kahit alin';
+
+  @override
+  String get numbersAny => 'Mga numerong may anumang hirap';
 }

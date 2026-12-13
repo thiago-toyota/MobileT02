@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import 'help_dialog.dart';
 import 'persistence.dart';
+import 'responsive.dart';
 import 'score.dart';
 import 'settings_dialog.dart';
 
@@ -49,7 +50,7 @@ class _AppShellState extends ConsumerState<AppShell> {
         // Casa e conta são páginas: a barra acompanha a página atual.
         // Configurações e ajuda são janelas, então a barra não vai para elas.
         index: widget.location == '/account' ? _accountIndex : _homeIndex,
-        height: 60,
+        height: context.isShort ? 48 : 60,
         color: colors.primaryContainer,
         buttonBackgroundColor: colors.primaryContainer,
         backgroundColor: Colors.transparent,

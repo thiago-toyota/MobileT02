@@ -157,6 +157,21 @@ class SoupApp extends ConsumerWidget {
       onGenerateTitle: (context) => AppLocalizations.of(context)!.appTitle,
       routerConfig: router,
 
+      // A escala de texto do sistema soma com a escolhida nas configurações.
+      // Limitamos a do sistema para o layout não quebrar nos extremos.
+      builder: (context, child) {
+        final mediaQuery = MediaQuery.of(context);
+        return MediaQuery(
+          data: mediaQuery.copyWith(
+            textScaler: mediaQuery.textScaler.clamp(
+              minScaleFactor: 0.85,
+              maxScaleFactor: 1.3,
+            ),
+          ),
+          child: child!,
+        );
+      },
+
       theme: _buildTheme(settings, Brightness.light),
       darkTheme: _buildTheme(settings, Brightness.dark),
 

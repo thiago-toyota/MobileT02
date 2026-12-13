@@ -454,4 +454,25 @@ class AppLocalizationsJv extends AppLocalizations {
   @override
   String get guestNotice =>
       'Dadi tamu, ora ana sing disimpen lan kowe ora melu peringkat. Kanggo ngowahi, metua banjur mlebua nganggo akun.';
+
+  @override
+  String get chooseNumberDifficulty => 'Tingkat kangelan angka';
+
+  @override
+  String get numbersEasy => 'Angka kanthi solusi gampang';
+
+  @override
+  String get numbersMedium => 'Angka kanthi solusi menengah';
+
+  @override
+  String get numbersAdvanced => 'Angka kanthi solusi lanjutan';
+
+  @override
+  String get numbersHard => 'Angka kanthi solusi angel';
+
+  @override
+  String get anyDifficulty => 'Apa wae';
+
+  @override
+  String get numbersAny => 'Angka kanthi tingkat kangelan apa wae';
 }

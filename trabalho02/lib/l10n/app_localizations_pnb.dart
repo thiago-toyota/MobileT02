@@ -449,4 +449,25 @@ class AppLocalizationsPnb extends AppLocalizations {
   @override
   String get guestNotice =>
       'مہمان دے طور تے کجھ وی محفوظ نہیں ہوندا تے تسیں رینکنگ وچ نہیں آؤندے۔ اینوں بدلن لئی سائن آؤٹ ہو کے اکاؤنٹ نال سائن اِن کرو۔';
+
+  @override
+  String get chooseNumberDifficulty => 'نمبراں دی مشکل';
+
+  @override
+  String get numbersEasy => 'سوکھے حل والے نمبر';
+
+  @override
+  String get numbersMedium => 'درمیانے حل والے نمبر';
+
+  @override
+  String get numbersAdvanced => 'اعلیٰ درجے دے حل والے نمبر';
+
+  @override
+  String get numbersHard => 'اوکھے حل والے نمبر';
+
+  @override
+  String get anyDifficulty => 'کوئی وی';
+
+  @override
+  String get numbersAny => 'کسے وی مشکل دے نمبر';
 }

@@ -462,4 +462,25 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get guestNotice =>
       'En tant qu\'invité, rien n\'est enregistré et vous n\'apparaissez pas dans le classement. Pour changer cela, déconnectez-vous puis connectez-vous avec un compte.';
+
+  @override
+  String get chooseNumberDifficulty => 'Difficulté des nombres';
+
+  @override
+  String get numbersEasy => 'Nombres aux solutions faciles';
+
+  @override
+  String get numbersMedium => 'Nombres aux solutions intermédiaires';
+
+  @override
+  String get numbersAdvanced => 'Nombres aux solutions avancées';
+
+  @override
+  String get numbersHard => 'Nombres aux solutions difficiles';
+
+  @override
+  String get anyDifficulty => 'Toutes';
+
+  @override
+  String get numbersAny => 'Nombres de toute difficulté';
 }

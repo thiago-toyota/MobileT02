@@ -213,5 +213,12 @@
   "leaderboardError": "Papan peringkat ora bisa dimuat.",
   "guest": "Tamu",
   "playAsGuest": "Terusake dadi tamu",
-  "guestNotice": "Dadi tamu, ora ana sing disimpen lan kowe ora melu peringkat. Kanggo ngowahi, metua banjur mlebua nganggo akun."
+  "guestNotice": "Dadi tamu, ora ana sing disimpen lan kowe ora melu peringkat. Kanggo ngowahi, metua banjur mlebua nganggo akun.",
+  "chooseNumberDifficulty": "Tingkat kangelan angka",
+  "numbersEasy": "Angka kanthi solusi gampang",
+  "numbersMedium": "Angka kanthi solusi menengah",
+  "numbersAdvanced": "Angka kanthi solusi lanjutan",
+  "numbersHard": "Angka kanthi solusi angel",
+  "anyDifficulty": "Apa wae",
+  "numbersAny": "Angka kanthi tingkat kangelan apa wae"
 }

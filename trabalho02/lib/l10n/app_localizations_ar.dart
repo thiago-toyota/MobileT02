@@ -449,4 +449,25 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get guestNotice =>
       'كزائر، لا يتم حفظ أي شيء ولن تظهر في الترتيب. لتغيير ذلك، سجّل الخروج ثم سجّل الدخول بحساب.';
+
+  @override
+  String get chooseNumberDifficulty => 'صعوبة الأعداد';
+
+  @override
+  String get numbersEasy => 'أعداد ذات حلول سهلة';
+
+  @override
+  String get numbersMedium => 'أعداد ذات حلول متوسطة';
+
+  @override
+  String get numbersAdvanced => 'أعداد ذات حلول متقدمة';
+
+  @override
+  String get numbersHard => 'أعداد ذات حلول صعبة';
+
+  @override
+  String get anyDifficulty => 'أي مستوى';
+
+  @override
+  String get numbersAny => 'أعداد بأي مستوى صعوبة';
 }

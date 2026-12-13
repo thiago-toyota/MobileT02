@@ -213,5 +213,12 @@
   "leaderboardError": "ランキングを読み込めませんでした。",
   "guest": "ゲスト",
   "playAsGuest": "ゲストとして続ける",
-  "guestNotice": "ゲストの場合、何も保存されず、ランキングにも載りません。変更するには、ログアウトしてアカウントでログインしてください。"
+  "guestNotice": "ゲストの場合、何も保存されず、ランキングにも載りません。変更するには、ログアウトしてアカウントでログインしてください。",
+  "chooseNumberDifficulty": "数字の難易度",
+  "numbersEasy": "簡単な解を持つ数字",
+  "numbersMedium": "中級の解を持つ数字",
+  "numbersAdvanced": "上級の解を持つ数字",
+  "numbersHard": "難しい解を持つ数字",
+  "anyDifficulty": "すべて",
+  "numbersAny": "あらゆる難易度の数字"
 }

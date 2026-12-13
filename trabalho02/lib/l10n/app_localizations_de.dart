@@ -460,4 +460,25 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get guestNotice =>
       'Als Gast wird nichts gespeichert und du erscheinst nicht in der Bestenliste. Melde dich dafür ab und mit einem Konto an.';
+
+  @override
+  String get chooseNumberDifficulty => 'Schwierigkeit der Zahlen';
+
+  @override
+  String get numbersEasy => 'Zahlen mit leichten Lösungen';
+
+  @override
+  String get numbersMedium => 'Zahlen mit mittleren Lösungen';
+
+  @override
+  String get numbersAdvanced => 'Zahlen mit fortgeschrittenen Lösungen';
+
+  @override
+  String get numbersHard => 'Zahlen mit schweren Lösungen';
+
+  @override
+  String get anyDifficulty => 'Beliebig';
+
+  @override
+  String get numbersAny => 'Zahlen mit beliebiger Schwierigkeit';
 }

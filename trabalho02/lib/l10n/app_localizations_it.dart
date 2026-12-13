@@ -457,4 +457,25 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get guestNotice =>
       'Come ospite non viene salvato nulla e non compari in classifica. Per cambiare, esci e accedi con un account.';
+
+  @override
+  String get chooseNumberDifficulty => 'Difficoltà dei numeri';
+
+  @override
+  String get numbersEasy => 'Numeri con soluzioni facili';
+
+  @override
+  String get numbersMedium => 'Numeri con soluzioni intermedie';
+
+  @override
+  String get numbersAdvanced => 'Numeri con soluzioni avanzate';
+
+  @override
+  String get numbersHard => 'Numeri con soluzioni difficili';
+
+  @override
+  String get anyDifficulty => 'Qualsiasi';
+
+  @override
+  String get numbersAny => 'Numeri di qualsiasi difficoltà';
 }

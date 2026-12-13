@@ -451,4 +451,25 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get guestNotice =>
       'अतिथि के रूप में कुछ भी सहेजा नहीं जाता और आप रैंकिंग में नहीं आते। इसे बदलने के लिए साइन आउट करें और किसी खाते से साइन इन करें।';
+
+  @override
+  String get chooseNumberDifficulty => 'संख्याओं की कठिनाई';
+
+  @override
+  String get numbersEasy => 'आसान हल वाली संख्याएँ';
+
+  @override
+  String get numbersMedium => 'मध्यम हल वाली संख्याएँ';
+
+  @override
+  String get numbersAdvanced => 'उन्नत हल वाली संख्याएँ';
+
+  @override
+  String get numbersHard => 'कठिन हल वाली संख्याएँ';
+
+  @override
+  String get anyDifficulty => 'कोई भी';
+
+  @override
+  String get numbersAny => 'किसी भी कठिनाई की संख्याएँ';
 }

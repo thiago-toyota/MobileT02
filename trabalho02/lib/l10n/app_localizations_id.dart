@@ -459,4 +459,25 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get guestNotice =>
       'Sebagai tamu, tidak ada yang disimpan dan kamu tidak masuk peringkat. Untuk mengubahnya, keluar lalu masuk dengan akun.';
+
+  @override
+  String get chooseNumberDifficulty => 'Tingkat kesulitan angka';
+
+  @override
+  String get numbersEasy => 'Angka dengan solusi mudah';
+
+  @override
+  String get numbersMedium => 'Angka dengan solusi menengah';
+
+  @override
+  String get numbersAdvanced => 'Angka dengan solusi lanjutan';
+
+  @override
+  String get numbersHard => 'Angka dengan solusi sulit';
+
+  @override
+  String get anyDifficulty => 'Apa saja';
+
+  @override
+  String get numbersAny => 'Angka dengan tingkat kesulitan apa saja';
 }

@@ -451,4 +451,25 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get guestNotice =>
       'Với tư cách khách, không có gì được lưu và bạn sẽ không có trong bảng xếp hạng. Để thay đổi, hãy đăng xuất rồi đăng nhập bằng tài khoản.';
+
+  @override
+  String get chooseNumberDifficulty => 'Độ khó của các số';
+
+  @override
+  String get numbersEasy => 'Số có lời giải dễ';
+
+  @override
+  String get numbersMedium => 'Số có lời giải trung bình';
+
+  @override
+  String get numbersAdvanced => 'Số có lời giải nâng cao';
+
+  @override
+  String get numbersHard => 'Số có lời giải khó';
+
+  @override
+  String get anyDifficulty => 'Bất kỳ';
+
+  @override
+  String get numbersAny => 'Số có độ khó bất kỳ';
 }

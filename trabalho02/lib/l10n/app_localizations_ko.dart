@@ -436,4 +436,25 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get guestNotice =>
       '게스트로는 아무것도 저장되지 않으며 순위에도 오르지 않습니다. 바꾸려면 로그아웃한 뒤 계정으로 로그인하세요.';
+
+  @override
+  String get chooseNumberDifficulty => '숫자 난이도';
+
+  @override
+  String get numbersEasy => '쉬운 풀이의 숫자';
+
+  @override
+  String get numbersMedium => '중간 난이도 풀이의 숫자';
+
+  @override
+  String get numbersAdvanced => '고급 풀이의 숫자';
+
+  @override
+  String get numbersHard => '어려운 풀이의 숫자';
+
+  @override
+  String get anyDifficulty => '아무거나';
+
+  @override
+  String get numbersAny => '모든 난이도의 숫자';
 }

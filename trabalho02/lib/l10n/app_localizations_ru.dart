@@ -454,4 +454,25 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get guestNotice =>
       'В режиме гостя ничего не сохраняется, и вы не попадаете в рейтинг. Чтобы это изменить, выйдите и войдите в аккаунт.';
+
+  @override
+  String get chooseNumberDifficulty => 'Сложность чисел';
+
+  @override
+  String get numbersEasy => 'Числа с простыми решениями';
+
+  @override
+  String get numbersMedium => 'Числа со средними решениями';
+
+  @override
+  String get numbersAdvanced => 'Числа с продвинутыми решениями';
+
+  @override
+  String get numbersHard => 'Числа с трудными решениями';
+
+  @override
+  String get anyDifficulty => 'Любая';
+
+  @override
+  String get numbersAny => 'Числа любой сложности';
 }

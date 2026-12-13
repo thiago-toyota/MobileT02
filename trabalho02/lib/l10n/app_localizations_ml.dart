@@ -463,4 +463,25 @@ class AppLocalizationsMl extends AppLocalizations {
   @override
   String get guestNotice =>
       'അതിഥിയായി ഒന്നും സംരക്ഷിക്കപ്പെടില്ല, റാങ്കിങ്ങിലും ഉൾപ്പെടില്ല. ഇത് മാറ്റാൻ സൈൻ ഔട്ട് ചെയ്ത് ഒരു അക്കൗണ്ട് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക.';
+
+  @override
+  String get chooseNumberDifficulty => 'സംഖ്യകളുടെ ബുദ്ധിമുട്ട്';
+
+  @override
+  String get numbersEasy => 'എളുപ്പമുള്ള പരിഹാരമുള്ള സംഖ്യകൾ';
+
+  @override
+  String get numbersMedium => 'ഇടത്തരം പരിഹാരമുള്ള സംഖ്യകൾ';
+
+  @override
+  String get numbersAdvanced => 'വിപുലമായ പരിഹാരമുള്ള സംഖ്യകൾ';
+
+  @override
+  String get numbersHard => 'ബുദ്ധിമുട്ടുള്ള പരിഹാരമുള്ള സംഖ്യകൾ';
+
+  @override
+  String get anyDifficulty => 'ഏതും';
+
+  @override
+  String get numbersAny => 'ഏത് ബുദ്ധിമുട്ടിലുമുള്ള സംഖ്യകൾ';
 }

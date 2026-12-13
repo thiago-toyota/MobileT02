@@ -455,4 +455,25 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get guestNotice =>
       'As a guest, nothing is saved and you are not ranked. To change that, sign out and sign in with an account.';
+
+  @override
+  String get chooseNumberDifficulty => 'Number difficulty';
+
+  @override
+  String get numbersEasy => 'Numbers with easy solutions';
+
+  @override
+  String get numbersMedium => 'Numbers with intermediate solutions';
+
+  @override
+  String get numbersAdvanced => 'Numbers with advanced solutions';
+
+  @override
+  String get numbersHard => 'Numbers with hard solutions';
+
+  @override
+  String get anyDifficulty => 'Any';
+
+  @override
+  String get numbersAny => 'Numbers of any difficulty';
 }

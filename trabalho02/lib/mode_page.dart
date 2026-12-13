@@ -47,47 +47,8 @@ class ModePage extends ConsumerWidget {
           subtitle: l10n.gameChoosesFourDigits,
           onTap: () {
             mode.select(GameMode.random);
-            context.push('/levels');
-          },
-        ),
-        SpoonItem(
-          title: l10n.random,
-          subtitle: l10n.gameChoosesFourDigits,
-          onTap: () {
-            mode.select(GameMode.random);
-            context.push('/levels');
-          },
-        ),
-        SpoonItem(
-          title: l10n.randomEasy,
-          subtitle: l10n.gameChoosesFourDigitsEasy,
-          onTap: () {
-            mode.select(GameMode.randomEasy);
-            context.push('/levels');
-          },
-        ),
-        SpoonItem(
-          title: l10n.randomMedium,
-          subtitle: l10n.gameChoosesFourDigitsMedium,
-          onTap: () {
-            mode.select(GameMode.randomMedium);
-            context.push('/levels');
-          },
-        ),
-        SpoonItem(
-          title: l10n.randomAdvanced,
-          subtitle: l10n.gameChoosesFourDigitsAdvanced,
-          onTap: () {
-            mode.select(GameMode.randomAdvanced);
-            context.push('/levels');
-          },
-        ),
-        SpoonItem(
-          title: l10n.randomHard,
-          subtitle: l10n.gameChoosesFourDigitsHard,
-          onTap: () {
-            mode.select(GameMode.randomHard);
-            context.push('/levels');
+            // Antes dos operadores, escolhe a dificuldade dos números.
+            context.push('/difficulty');
           },
         ),
       ],

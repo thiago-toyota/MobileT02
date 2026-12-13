@@ -213,5 +213,12 @@
   "leaderboardError": "Hindi ma-load ang leaderboard.",
   "guest": "Bisita",
   "playAsGuest": "Magpatuloy bilang bisita",
-  "guestNotice": "Bilang bisita, walang nase-save at hindi ka mapapasama sa ranking. Para magbago iyon, mag-sign out at mag-sign in gamit ang account."
+  "guestNotice": "Bilang bisita, walang nase-save at hindi ka mapapasama sa ranking. Para magbago iyon, mag-sign out at mag-sign in gamit ang account.",
+  "chooseNumberDifficulty": "Hirap ng mga numero",
+  "numbersEasy": "Mga numerong may madaling solusyon",
+  "numbersMedium": "Mga numerong may katamtamang solusyon",
+  "numbersAdvanced": "Mga numerong may advanced na solusyon",
+  "numbersHard": "Mga numerong may mahirap na solusyon",
+  "anyDifficulty": "Kahit alin",
+  "numbersAny": "Mga numerong may anumang hirap"
 }

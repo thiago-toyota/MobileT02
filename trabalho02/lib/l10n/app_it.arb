@@ -213,5 +213,12 @@
   "leaderboardError": "Impossibile caricare la classifica.",
   "guest": "Ospite",
   "playAsGuest": "Continua come ospite",
-  "guestNotice": "Come ospite non viene salvato nulla e non compari in classifica. Per cambiare, esci e accedi con un account."
+  "guestNotice": "Come ospite non viene salvato nulla e non compari in classifica. Per cambiare, esci e accedi con un account.",
+  "chooseNumberDifficulty": "Difficoltà dei numeri",
+  "numbersEasy": "Numeri con soluzioni facili",
+  "numbersMedium": "Numeri con soluzioni intermedie",
+  "numbersAdvanced": "Numeri con soluzioni avanzate",
+  "numbersHard": "Numeri con soluzioni difficili",
+  "anyDifficulty": "Qualsiasi",
+  "numbersAny": "Numeri di qualsiasi difficoltà"
 }

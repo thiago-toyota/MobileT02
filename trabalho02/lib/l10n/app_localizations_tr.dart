@@ -457,4 +457,25 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get guestNotice =>
       'Misafir olarak hiçbir şey kaydedilmez ve sıralamada yer almazsınız. Bunu değiştirmek için çıkış yapıp bir hesapla giriş yapın.';
+
+  @override
+  String get chooseNumberDifficulty => 'Sayıların zorluğu';
+
+  @override
+  String get numbersEasy => 'Kolay çözümlü sayılar';
+
+  @override
+  String get numbersMedium => 'Orta çözümlü sayılar';
+
+  @override
+  String get numbersAdvanced => 'İleri çözümlü sayılar';
+
+  @override
+  String get numbersHard => 'Zor çözümlü sayılar';
+
+  @override
+  String get anyDifficulty => 'Herhangi';
+
+  @override
+  String get numbersAny => 'Herhangi bir zorlukta sayılar';
 }

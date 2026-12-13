@@ -30,7 +30,7 @@ const _seedColorKey = 'seedColor';
 const _localeKey = 'locale';
 
 // Páginas que podem ser reabertas. O login e as janelas ficam de fora.
-const _restorablePages = {'/modes', '/levels', '/digits', '/game'};
+const _restorablePages = {'/modes', '/difficulty', '/levels', '/digits', '/game'};
 
 // Página inicial do aplicativo: a última guardada, ou o login.
 String savedLocation(SharedPreferences prefs) {

@@ -466,4 +466,25 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get guestNotice =>
       'விருந்தினராக எதுவும் சேமிக்கப்படாது, தரவரிசையிலும் இடம்பெற மாட்டீர்கள். இதை மாற்ற வெளியேறி, ஒரு கணக்கில் உள்நுழையவும்.';
+
+  @override
+  String get chooseNumberDifficulty => 'எண்களின் கடினம்';
+
+  @override
+  String get numbersEasy => 'எளிய தீர்வுள்ள எண்கள்';
+
+  @override
+  String get numbersMedium => 'நடுத்தர தீர்வுள்ள எண்கள்';
+
+  @override
+  String get numbersAdvanced => 'மேம்பட்ட தீர்வுள்ள எண்கள்';
+
+  @override
+  String get numbersHard => 'கடினமான தீர்வுள்ள எண்கள்';
+
+  @override
+  String get anyDifficulty => 'ஏதேனும்';
+
+  @override
+  String get numbersAny => 'எந்த கடினத்திலும் உள்ள எண்கள்';
 }

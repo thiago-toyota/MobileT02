@@ -16,14 +16,18 @@ class SoupBowl extends StatelessWidget {
       builder: (context, constraints) {
         // Tigela larga: até 900 de largura.
         final width = min(constraints.maxWidth, 900.0);
+        // Altura mínima: 55% da largura, e nunca menos que 300 — mas em telas
+        // baixas (celular deitado) ela não passa de 55% da altura da tela.
+        final screenHeight = MediaQuery.sizeOf(context).height;
+        final minHeight =
+            min(max(width * 0.55, 300.0), max(screenHeight * 0.55, 200.0));
         return Center(
           child: SizedBox(
             width: width,
             child: CustomPaint(
               painter: BowlPainter(),
               child: ConstrainedBox(
-                // Altura mínima: 55% da largura, e nunca menos que 300.
-                constraints: BoxConstraints(minHeight: max(width * 0.55, 300.0)),
+                constraints: BoxConstraints(minHeight: minHeight),
                 child: Padding(
                   // A expressão fica numa linha só, no meio da tigela,
                   // onde ela é mais larga. Por isso a margem lateral é pequena.

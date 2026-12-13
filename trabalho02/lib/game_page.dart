@@ -11,6 +11,7 @@ import 'expression.dart';
 import 'level.dart';
 import 'mode.dart';
 import 'noodle.dart';
+import 'responsive.dart';
 import 'score.dart';
 import 'soup_bowl.dart';
 import 'state.dart';
@@ -350,6 +351,8 @@ class _GamePageState extends ConsumerState<GamePage>
     final nextIsDigit = index < _items.length && _isDigitToken(_items[index]);
     // Dois algarismos lado a lado: falta algo ali, então o espaço é maior.
     final gap = prevIsDigit && nextIsDigit;
+    // Em telas estreitas ou baixas os macarrões encolhem, e os espaços também.
+    final scale = context.noodleScale;
 
     return DragTarget<Piece>(
       onAcceptWithDetails: (details) => _place(index, details.data),
@@ -359,13 +362,13 @@ class _GamePageState extends ConsumerState<GamePage>
         // está em cima dele: um tracinho laranja mostra onde ele vai entrar.
         // (Para não mostrar nada, é só deixar a largura do tracinho em 0.)
         return SizedBox(
-          width: gap ? 40 : 24,
-          height: 56,
+          width: (gap ? 40 : 24) * scale,
+          height: 56 * scale,
           child: Center(
             child: AnimatedContainer(
               duration: const Duration(milliseconds: 120),
               width: hovering ? 4 : 0,
-              height: 48,
+              height: 48 * scale,
               decoration: BoxDecoration(
                 color: Colors.orange,
                 borderRadius: BorderRadius.circular(2),
@@ -474,6 +477,29 @@ class _GamePageState extends ConsumerState<GamePage>
     // Score mostrado = pontos já garantidos + pontos dos símbolos na sopa agora.
     final score = ref.watch(scoreProvider) + soupPoints(_items);
 
+    final twoColumns = context.isLandscapeWide;
+
+    // Botões Verificar (e Pular, no modo Aleatório).
+    final buttons = Wrap(
+      alignment: WrapAlignment.center,
+      spacing: 12,
+      runSpacing: 12,
+      children: [
+        FilledButton.icon(
+          onPressed: _check,
+          icon: const Icon(Icons.play_arrow),
+          label: Text(l10n.verify),
+        ),
+        // Pular só existe no modo Aleatório.
+        if (_isRandomMode)
+          OutlinedButton.icon(
+            onPressed: _skip,
+            icon: const Icon(Icons.skip_next),
+            label: Text(l10n.skipWithPenalty(skipPenalty)),
+          ),
+      ],
+    );
+
     return Scaffold(
       appBar: AppBar(
         // No tutorial não há tempo nem pontos. Nos outros modos, o FittedBox
@@ -513,38 +539,52 @@ class _GamePageState extends ConsumerState<GamePage>
       body: SingleChildScrollView(
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 960),
+            // Em tela larga e deitada o conteúdo pode ocupar mais largura.
+            constraints: BoxConstraints(maxWidth: twoColumns ? 1280 : 960),
             child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(
-                children: [
-                  _soup(),
-                  const SizedBox(height: 16),
-                  _napkin(),
-                  const SizedBox(height: 16),
-                  _plate(),
-                  const SizedBox(height: 16),
-                  Wrap(
-                    alignment: WrapAlignment.center,
-                    spacing: 12,
-                    runSpacing: 12,
-                    children: [
-                      FilledButton.icon(
-                        onPressed: _check,
-                        icon: const Icon(Icons.play_arrow),
-                        label: Text(l10n.verify),
-                      ),
-                      // Pular só existe no modo Aleatório.
-                      if (_isRandomMode)
-                        OutlinedButton.icon(
-                          onPressed: _skip,
-                          icon: const Icon(Icons.skip_next),
-                          label: Text(l10n.skipWithPenalty(skipPenalty)),
+              padding: EdgeInsets.all(context.pagePadding),
+              child: twoColumns
+                  // Tela larga/deitada: sopa e guardanapo à esquerda; prato e
+                  // botões à direita. Assim dá para arrastar do prato para a
+                  // sopa sem rolar a página.
+                  ? Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Expanded(
+                          flex: 3,
+                          child: Column(
+                            children: [
+                              _soup(),
+                              const SizedBox(height: 16),
+                              _napkin(),
+                            ],
+                          ),
                         ),
-                    ],
-                  ),
-                ],
-              ),
+                        const SizedBox(width: 16),
+                        Expanded(
+                          flex: 2,
+                          child: Column(
+                            children: [
+                              _plate(),
+                              const SizedBox(height: 16),
+                              buttons,
+                            ],
+                          ),
+                        ),
+                      ],
+                    )
+                  // Tela estreita ou em pé: tudo em uma coluna.
+                  : Column(
+                      children: [
+                        _soup(),
+                        const SizedBox(height: 16),
+                        _napkin(),
+                        const SizedBox(height: 16),
+                        _plate(),
+                        const SizedBox(height: 16),
+                        buttons,
+                      ],
+                    ),
             ),
           ),
         ),

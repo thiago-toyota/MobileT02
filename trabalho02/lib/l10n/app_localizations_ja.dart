@@ -435,4 +435,25 @@ class AppLocalizationsJa extends AppLocalizations {
   @override
   String get guestNotice =>
       'ゲストの場合、何も保存されず、ランキングにも載りません。変更するには、ログアウトしてアカウントでログインしてください。';
+
+  @override
+  String get chooseNumberDifficulty => '数字の難易度';
+
+  @override
+  String get numbersEasy => '簡単な解を持つ数字';
+
+  @override
+  String get numbersMedium => '中級の解を持つ数字';
+
+  @override
+  String get numbersAdvanced => '上級の解を持つ数字';
+
+  @override
+  String get numbersHard => '難しい解を持つ数字';
+
+  @override
+  String get anyDifficulty => 'すべて';
+
+  @override
+  String get numbersAny => 'あらゆる難易度の数字';
 }

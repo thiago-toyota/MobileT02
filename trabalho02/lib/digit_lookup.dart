@@ -17,7 +17,7 @@ class LookupService {
   Map<String, LookupEntry>? _cache;
 
   /// Carrega e faz o parse do arquivo .txt apenas uma vez (com cache).
-  Future loadTable({
+  Future<Map<String, LookupEntry>> loadTable({
     String assetPath = 'assets/allSolutions-9676-rank.txt',
   }) async {
     if (_cache != null) return _cache!;

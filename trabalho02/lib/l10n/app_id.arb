@@ -213,5 +213,12 @@
   "leaderboardError": "Papan peringkat tidak dapat dimuat.",
   "guest": "Tamu",
   "playAsGuest": "Lanjutkan sebagai tamu",
-  "guestNotice": "Sebagai tamu, tidak ada yang disimpan dan kamu tidak masuk peringkat. Untuk mengubahnya, keluar lalu masuk dengan akun."
+  "guestNotice": "Sebagai tamu, tidak ada yang disimpan dan kamu tidak masuk peringkat. Untuk mengubahnya, keluar lalu masuk dengan akun.",
+  "chooseNumberDifficulty": "Tingkat kesulitan angka",
+  "numbersEasy": "Angka dengan solusi mudah",
+  "numbersMedium": "Angka dengan solusi menengah",
+  "numbersAdvanced": "Angka dengan solusi lanjutan",
+  "numbersHard": "Angka dengan solusi sulit",
+  "anyDifficulty": "Apa saja",
+  "numbersAny": "Angka dengan tingkat kesulitan apa saja"
 }

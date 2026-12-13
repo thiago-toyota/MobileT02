@@ -450,4 +450,25 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get guestNotice =>
       'অতিথি হিসেবে কিছুই সংরক্ষিত হয় না এবং আপনি র‍্যাঙ্কিংয়ে আসবেন না। এটি বদলাতে সাইন আউট করে একটি অ্যাকাউন্ট দিয়ে সাইন ইন করুন।';
+
+  @override
+  String get chooseNumberDifficulty => 'সংখ্যার কঠিনতা';
+
+  @override
+  String get numbersEasy => 'সহজ সমাধানের সংখ্যা';
+
+  @override
+  String get numbersMedium => 'মাঝারি সমাধানের সংখ্যা';
+
+  @override
+  String get numbersAdvanced => 'উন্নত সমাধানের সংখ্যা';
+
+  @override
+  String get numbersHard => 'কঠিন সমাধানের সংখ্যা';
+
+  @override
+  String get anyDifficulty => 'যেকোনো';
+
+  @override
+  String get numbersAny => 'যেকোনো কঠিনতার সংখ্যা';
 }

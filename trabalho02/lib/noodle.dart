@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'level.dart';
+import 'responsive.dart';
 
 // Um "macarrão" de sopa de letrinhas: usado para os algarismos (big)
 // e para os operadores.
@@ -13,7 +14,7 @@ class Noodle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
-    final size = big ? 56.0 : 44.0;
+    final size = (big ? 56.0 : 44.0) * context.noodleScale;
     if (symbol == '='){
       return Container(
         width: size,

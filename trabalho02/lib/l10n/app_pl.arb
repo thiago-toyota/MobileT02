@@ -213,5 +213,12 @@
   "leaderboardError": "Nie udało się wczytać rankingu.",
   "guest": "Gość",
   "playAsGuest": "Kontynuuj jako gość",
-  "guestNotice": "Jako gość nic nie jest zapisywane i nie trafiasz do rankingu. Aby to zmienić, wyloguj się i zaloguj na konto."
+  "guestNotice": "Jako gość nic nie jest zapisywane i nie trafiasz do rankingu. Aby to zmienić, wyloguj się i zaloguj na konto.",
+  "chooseNumberDifficulty": "Trudność liczb",
+  "numbersEasy": "Liczby z łatwymi rozwiązaniami",
+  "numbersMedium": "Liczby ze średnimi rozwiązaniami",
+  "numbersAdvanced": "Liczby z zaawansowanymi rozwiązaniami",
+  "numbersHard": "Liczby z trudnymi rozwiązaniami",
+  "anyDifficulty": "Dowolna",
+  "numbersAny": "Liczby o dowolnej trudności"
 }

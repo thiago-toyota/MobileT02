@@ -213,5 +213,12 @@
   "leaderboardError": "No se pudo cargar la clasificación.",
   "guest": "Invitado",
   "playAsGuest": "Entrar como invitado",
-  "guestNotice": "Como invitado, nada se guarda y no apareces en la clasificación. Para eso, cierra sesión e inicia con una cuenta."
+  "guestNotice": "Como invitado, nada se guarda y no apareces en la clasificación. Para eso, cierra sesión e inicia con una cuenta.",
+  "chooseNumberDifficulty": "Dificultad de los números",
+  "numbersEasy": "Números con soluciones fáciles",
+  "numbersMedium": "Números con soluciones intermedias",
+  "numbersAdvanced": "Números con soluciones avanzadas",
+  "numbersHard": "Números con soluciones difíciles",
+  "anyDifficulty": "Cualquiera",
+  "numbersAny": "Números de cualquier dificultad"
 }

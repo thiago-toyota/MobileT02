@@ -213,5 +213,12 @@
   "leaderboardError": "无法加载排行榜。",
   "guest": "访客",
   "playAsGuest": "以访客身份继续",
-  "guestNotice": "以访客身份游玩时不会保存任何内容，也不会进入排行榜。如需更改，请退出登录后使用账号登录。"
+  "guestNotice": "以访客身份游玩时不会保存任何内容，也不会进入排行榜。如需更改，请退出登录后使用账号登录。",
+  "chooseNumberDifficulty": "数字难度",
+  "numbersEasy": "解法简单的数字",
+  "numbersMedium": "解法中等的数字",
+  "numbersAdvanced": "解法高级的数字",
+  "numbersHard": "解法困难的数字",
+  "anyDifficulty": "任意",
+  "numbersAny": "任意难度的数字"
 }

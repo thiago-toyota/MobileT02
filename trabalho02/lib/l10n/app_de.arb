@@ -213,5 +213,12 @@
   "leaderboardError": "Die Bestenliste konnte nicht geladen werden.",
   "guest": "Gast",
   "playAsGuest": "Als Gast fortfahren",
-  "guestNotice": "Als Gast wird nichts gespeichert und du erscheinst nicht in der Bestenliste. Melde dich dafür ab und mit einem Konto an."
+  "guestNotice": "Als Gast wird nichts gespeichert und du erscheinst nicht in der Bestenliste. Melde dich dafür ab und mit einem Konto an.",
+  "chooseNumberDifficulty": "Schwierigkeit der Zahlen",
+  "numbersEasy": "Zahlen mit leichten Lösungen",
+  "numbersMedium": "Zahlen mit mittleren Lösungen",
+  "numbersAdvanced": "Zahlen mit fortgeschrittenen Lösungen",
+  "numbersHard": "Zahlen mit schweren Lösungen",
+  "anyDifficulty": "Beliebig",
+  "numbersAny": "Zahlen mit beliebiger Schwierigkeit"
 }

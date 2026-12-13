@@ -459,4 +459,25 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get guestNotice =>
       'Como visitante, nada é salvo e você não entra no ranking. Para isso, saia e entre com uma conta.';
+
+  @override
+  String get chooseNumberDifficulty => 'Dificuldade dos números';
+
+  @override
+  String get numbersEasy => 'Números com soluções fáceis';
+
+  @override
+  String get numbersMedium => 'Números com soluções intermediárias';
+
+  @override
+  String get numbersAdvanced => 'Números com soluções avançadas';
+
+  @override
+  String get numbersHard => 'Números com soluções difíceis';
+
+  @override
+  String get anyDifficulty => 'Qualquer';
+
+  @override
+  String get numbersAny => 'Números de qualquer dificuldade';
 }

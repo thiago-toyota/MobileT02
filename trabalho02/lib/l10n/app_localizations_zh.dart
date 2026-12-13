@@ -433,4 +433,25 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get guestNotice => '以访客身份游玩时不会保存任何内容，也不会进入排行榜。如需更改，请退出登录后使用账号登录。';
+
+  @override
+  String get chooseNumberDifficulty => '数字难度';
+
+  @override
+  String get numbersEasy => '解法简单的数字';
+
+  @override
+  String get numbersMedium => '解法中等的数字';
+
+  @override
+  String get numbersAdvanced => '解法高级的数字';
+
+  @override
+  String get numbersHard => '解法困难的数字';
+
+  @override
+  String get anyDifficulty => '任意';
+
+  @override
+  String get numbersAny => '任意难度的数字';
 }

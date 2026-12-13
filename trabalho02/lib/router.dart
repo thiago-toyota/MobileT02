@@ -12,6 +12,7 @@ import 'game_loader.dart';
 import 'level_page.dart';
 import 'login_page.dart';
 import 'mode_page.dart';
+import 'number_difficulty_page.dart';
 import 'settings_page.dart';
 import 'shell_page.dart';
 import 'soup_bowl.dart';
@@ -133,6 +134,11 @@ GoRouter buildRouter({required String initialLocation}) {
           GoRoute(
             path: '/modes',
             pageBuilder: (context, state) => _page(state, const ModePage()),
+          ),
+          GoRoute(
+            path: '/difficulty',
+            pageBuilder: (context, state) =>
+                _page(state, const NumberDifficultyPage()),
           ),
           GoRoute(
             path: '/levels',
