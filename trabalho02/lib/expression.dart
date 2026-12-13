@@ -111,7 +111,14 @@ class ExpressionParser {
         if (!allowFractions && left.value % right.value != 0) {
           throw const GameException(GameError.nonIntegerDivision);
         }
-        left = _make(left.value / right.value, '\\frac{${left.latex}}{${right.latex}}');
+        // Divisão escrita como n/m (e não \frac), fica mais fácil de ligar
+        // com os números originais. Um denominador negativo leva parênteses
+        // para não aparecer "a/-b". Quando o jogador usa parênteses, como em
+        // (a+b)/c, eles já fazem parte do LaTeX do operando.
+        final denominator = right.latex.startsWith('-')
+            ? '\\left(${right.latex}\\right)'
+            : right.latex;
+        left = _make(left.value / right.value, '${left.latex}/$denominator');
       }
     }
     return left;
@@ -266,7 +273,7 @@ bool checkEquation(
 
 // ---------------------------------------------------------------------------
 // LaTeX para mostrar embaixo da sopa, mesmo com a expressão incompleta.
-// Se a expressão for válida, usa o LaTeX bonito do parser (\sqrt{...}, \frac...).
+// Se a expressão for válida, usa o LaTeX bonito do parser (\sqrt{...}, n/m...).
 // Se não for, mostra os símbolos soltos, do jeito que estão.
 // ---------------------------------------------------------------------------
 
@@ -290,7 +297,7 @@ String _sideLatex(List<String> side) {
 
 const _rawLatexMap = {
   '*': '\\cdot',
-  '/': '\\div',
+  '/': '/',
   '**': '\\ast\\ast',
   '√': '\\surd',
   '∛': '\\sqrt[3]{\\ }',

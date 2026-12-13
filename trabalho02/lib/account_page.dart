@@ -111,13 +111,22 @@ Future<void> _signOut() async {
   await FirebaseUIAuth.signOut();
 }
 
-class _LeaderboardCard extends ConsumerWidget {
+// Ranking: busca no Firestore com um FutureBuilder.
+// O Future fica guardado no State (assim a tela não busca de novo a cada
+// rebuild) e é refeito quando a aba é aberta ou no "Tentar de novo".
+class _LeaderboardCard extends StatefulWidget {
   const _LeaderboardCard();
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  State<_LeaderboardCard> createState() => _LeaderboardCardState();
+}
+
+class _LeaderboardCardState extends State<_LeaderboardCard> {
+  late Future<LeaderboardData> _future = fetchLeaderboard();
+
+  @override
+  Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final board = ref.watch(leaderboardProvider);
 
     return Card(
       child: Padding(
@@ -132,25 +141,33 @@ class _LeaderboardCard extends ConsumerWidget {
                 style: Theme.of(context).textTheme.titleLarge,
               ),
             ),
-            board.when(
-              loading: () => const Padding(
-                padding: EdgeInsets.all(24),
-                child: Center(child: CircularProgressIndicator()),
-              ),
-              error: (_, __) => Padding(
-                padding: const EdgeInsets.all(16),
-                child: Column(
-                  children: [
-                    Text(l10n.leaderboardError, textAlign: TextAlign.center),
-                    const SizedBox(height: 8),
-                    FilledButton(
-                      onPressed: () => ref.invalidate(leaderboardProvider),
-                      child: Text(l10n.tryAgain),
+            FutureBuilder<LeaderboardData>(
+              future: _future,
+              builder: (context, snapshot) {
+                if (snapshot.connectionState != ConnectionState.done) {
+                  return const Padding(
+                    padding: EdgeInsets.all(24),
+                    child: Center(child: CircularProgressIndicator()),
+                  );
+                }
+                if (snapshot.hasError || !snapshot.hasData) {
+                  return Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      children: [
+                        Text(l10n.leaderboardError, textAlign: TextAlign.center),
+                        const SizedBox(height: 8),
+                        FilledButton(
+                          onPressed: () =>
+                              setState(() => _future = fetchLeaderboard()),
+                          child: Text(l10n.tryAgain),
+                        ),
+                      ],
                     ),
-                  ],
-                ),
-              ),
-              data: (data) => _rows(context, data, l10n),
+                  );
+                }
+                return _rows(context, snapshot.data!, l10n);
+              },
             ),
           ],
         ),
