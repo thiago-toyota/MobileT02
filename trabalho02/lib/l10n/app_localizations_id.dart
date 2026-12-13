@@ -27,6 +27,31 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
+  String get randomEasy => 'Acak - Mudah';
+
+  @override
+  String get randomMedium => 'Acak - Sedang';
+
+  @override
+  String get randomAdvanced => 'Acak - Menengah Atas';
+
+  @override
+  String get randomHard => 'Acak - Sulit';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Permainan memilih 4 digit mudah';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'Permainan memilih 4 digit sedang';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'Permainan memilih 4 digit menengah atas';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Permainan memilih 4 digit sulit';
+
+  @override
   String get solveAgain => 'Selesaikan lagi';
 
   @override
@@ -36,13 +61,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get account => 'Akun';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'Email: ';
 
   @override
   String get language => 'Bahasa';
 
   @override
-  String get logout => 'Keluar dari akun';
+  String get logout => 'Keluar';
 
   @override
   String get systemLanguage => 'Bahasa sistem';
@@ -58,28 +83,28 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Tujuan: gunakan 4 digit, selalu dalam urutan kemunculannya, untuk menyusun kesamaan (persamaan). Di sini digitnya adalah 2 3 3 3.';
+      'Tujuan: gunakan 4 digit, selalu sesuai urutan kemunculannya, untuk membentuk persamaan. Di sini digitnya adalah 2 3 3 3.';
 
   @override
   String get example => 'Contoh:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'Kedua sisinya bernilai 6, jadi persamaannya benar.';
+      'Kedua sisi bernilai 6, jadi persamaannya benar.';
 
   @override
   String get tutorialStep1 =>
-      '• Seret mi dari piring ke ruang kosong di antara digit.';
+      '• Seret mi dari piring ke ruang di antara digit.';
 
   @override
-  String get tutorialStep2 => '• Letakkan = dan operator: 2 ? 3 ? 3 ? 3.';
+  String get tutorialStep2 => '• Letakkan tanda = dan operator: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
       '• Untuk mengeluarkan mi dari sup, seret ke luar.';
 
   @override
-  String get tutorialStep4 => '• Jika menurutmu sudah benar, ketuk Periksa.';
+  String get tutorialStep4 => '• Saat menurutmu sudah benar, ketuk Periksa.';
 
   @override
   String get tutorialStep5 =>
@@ -110,13 +135,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get orange => 'Oranye';
 
   @override
-  String get turquoise => 'Turquoise';
+  String get turquoise => 'Pirus';
 
   @override
   String get brown => 'Cokelat';
 
   @override
-  String get blueGrey => 'Biru keabu-abuan';
+  String get blueGrey => 'Biru keabuan';
 
   @override
   String get pink => 'Merah muda';
@@ -132,7 +157,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Tutorial dengan contoh langkah demi langkah';
 
   @override
-  String get specific => 'Spesifik';
+  String get specific => 'Tertentu';
 
   @override
   String get chooseFourDigits => 'Kamu memilih 4 digit';
@@ -141,7 +166,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get random => 'Acak';
 
   @override
-  String get gameChoosesFourDigits => 'Permainan memilih 4 digit secara acak';
+  String get gameChoosesFourDigits => 'Permainan memilih 4 digit';
 
   @override
   String get close => 'Tutup';
@@ -168,7 +193,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get typography => 'Tipografi';
 
   @override
-  String get fontSize => 'Ukuran font';
+  String get fontSize => 'Ukuran huruf';
 
   @override
   String get small => 'Kecil';
@@ -180,16 +205,16 @@ class AppLocalizationsId extends AppLocalizations {
   String get large => 'Besar';
 
   @override
-  String get fontFamily => 'Keluarga font';
+  String get fontFamily => 'Keluarga huruf';
 
   @override
-  String get font => 'Font';
+  String get font => 'Huruf';
 
   @override
   String get preview => 'Pratinjau';
 
   @override
-  String get previewTitle => 'Sup hitungan sudah siap!';
+  String get previewTitle => 'Sup angka sudah siap!';
 
   @override
   String get previewDescription =>
@@ -203,7 +228,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get seedColorDescription =>
-      'Warna yang dipilih akan digunakan untuk membuat palet warna aplikasi.';
+      'Warna yang dipilih akan digunakan untuk menghasilkan palet warna aplikasi.';
 
   @override
   String selectedColor(Object color) {
@@ -220,22 +245,22 @@ class AppLocalizationsId extends AppLocalizations {
   String get enableMusic => 'Aktifkan musik';
 
   @override
-  String get restoreDefaultSettings => 'Pulihkan pengaturan default';
+  String get restoreDefaultSettings => 'Pulihkan pengaturan bawaan';
 
   @override
-  String get appTitle => 'Sup Hitungan';
+  String get appTitle => 'Sup Angka';
 
   @override
-  String get levelPageTitle => 'Pilih level';
+  String get levelPageTitle => 'Pilih tingkat kesulitan';
 
   @override
   String get levelEasy => 'Mudah';
 
   @override
-  String get levelMedium => 'Menengah';
+  String get levelMedium => 'Sedang';
 
   @override
-  String get levelAdvanced => 'Lanjutan';
+  String get levelAdvanced => 'Menengah Atas';
 
   @override
   String get levelHard => 'Sulit';
@@ -245,30 +270,30 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Tujuan: menyusun kesamaan menggunakan 4 digit sesuai urutan kemunculannya. Contoh: 3 × 2 = 3 + 3.';
+      'Tujuan: bentuk persamaan menggunakan 4 digit sesuai urutan kemunculannya. Contoh: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Seret mi dari piring ke sup — sebelum, sesudah, atau di antara digit.';
+      '• Seret mi dari piring ke dalam sup—sebelum, sesudah, atau di antara digit.';
 
   @override
-  String get helpRule2 => '• Untuk menghapus mi, seret ke luar sup.';
+  String get helpRule2 => '• Untuk mengeluarkan mi, seret ke luar sup.';
 
   @override
   String get helpRule3 =>
-      '• Kamu bisa memakai hingga 9 simbol secara keseluruhan, termasuk tanda kurung dan tanda =.';
+      '• Kamu dapat menggunakan hingga 9 simbol secara keseluruhan, termasuk tanda kurung dan tanda =.';
 
   @override
   String get helpRule4 =>
-      '• Dua digit bersebelahan tidak membentuk angka yang lebih besar: harus ada operator di antaranya.';
+      '• Dua digit yang berdampingan tidak membentuk angka yang lebih besar: diperlukan operator di antaranya.';
 
   @override
   String get helpRule5 =>
-      '• Di level Mudah dan Menengah, dua × berurutan (× ×) bernilai pangkat.';
+      '• Pada tingkat Mudah dan Sedang, dua × berurutan (× ×) dihitung sebagai pangkat.';
 
   @override
   String get helpRule6 =>
-      '• Di luar level Mudah, pembagian dan hasil bukan bilangan bulat tidak diperbolehkan.';
+      '• Di luar tingkat Mudah, pembagian dan hasil bukan bilangan bulat tidak diperbolehkan.';
 
   @override
   String get helpTimeAndPoints => 'Waktu dan poin';
@@ -279,11 +304,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get helpTimeRule2 =>
-      '• Jika waktu habis, kamu kehilangan 10 poin dan timer dimulai ulang.';
+      '• Jika waktu habis, kamu kehilangan 10 poin dan penghitung waktu diatur ulang.';
 
   @override
   String get helpTimeRule3 =>
-      '• Setiap simbol di sup bernilai poin: + − × ÷, floor dan ceiling bernilai 10; pangkat (× ×), akar bernilai 20; ! dan modulo bernilai 30. Tanda kurung tidak bernilai poin.';
+      '• Setiap simbol di sup bernilai poin: + − × ÷ floor dan ceiling bernilai 10; pangkat (× ×) dan akar bernilai 20; ! dan modulo bernilai 30. Tanda kurung tidak bernilai apa pun.';
 
   @override
   String get helpUnderstood => 'Mengerti';
@@ -316,11 +341,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get errorNonIntegerDivision =>
-      'Pembagian bukan bilangan bulat tidak diperbolehkan di level ini';
+      'Pembagian bukan bilangan bulat tidak diperbolehkan di tingkat ini';
 
   @override
   String get errorNotInteger =>
-      'Hasil bukan bilangan bulat tidak diperbolehkan di level ini';
+      'Hasil bukan bilangan bulat tidak diperbolehkan di tingkat ini';
 
   @override
   String get errorBadFactorial =>
@@ -359,19 +384,19 @@ class AppLocalizationsId extends AppLocalizations {
   String get wellDone => 'Bagus sekali!';
 
   @override
-  String get correctEquality => 'Kamu menyusun kesamaan yang benar.';
+  String get correctEquality => 'Kamu membentuk persamaan yang benar.';
 
   @override
-  String get correctTitle => 'Tepat!';
+  String get correctTitle => 'Benar!';
 
   @override
   String correctScoreMessage(int points) {
-    return 'Kesamaan benar. +$points poin';
+    return 'Persamaannya benar. +$points poin';
   }
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'Batas $maxOperators operator di sup';
+    return 'Batas $maxOperators operator di dalam sup';
   }
 
   @override
@@ -379,7 +404,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'Piring mi: seret ke sup ($usedCount/$maxOperators)';
+    return 'Piring mi: seret ke dalam sup ($usedCount/$maxOperators)';
   }
 
   @override

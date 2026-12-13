@@ -15,7 +15,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get loadError => 'Не удалось загрузить решённые числа.';
 
   @override
-  String get tryAgain => 'Попробовать снова';
+  String get tryAgain => 'Повторить';
 
   @override
   String get alreadySolvedTitle => 'Вы уже решили это число';
@@ -26,22 +26,47 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
+  String get randomEasy => 'Случайно — Лёгкий';
+
+  @override
+  String get randomMedium => 'Случайно — Средний';
+
+  @override
+  String get randomAdvanced => 'Случайно — Продвинутый';
+
+  @override
+  String get randomHard => 'Случайно — Сложный';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Игра выбирает 4 лёгкие цифры';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'Игра выбирает 4 средние цифры';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'Игра выбирает 4 продвинутые цифры';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Игра выбирает 4 сложные цифры';
+
+  @override
   String get solveAgain => 'Решить снова';
 
   @override
   String get chooseAnother => 'Выбрать другое';
 
   @override
-  String get account => 'Счет';
+  String get account => 'Аккаунт';
 
   @override
-  String get email => 'Электронная почта: ';
+  String get email => 'Эл. почта: ';
 
   @override
   String get language => 'Язык';
 
   @override
-  String get logout => 'Выйти из аккаунта';
+  String get logout => 'Выйти';
 
   @override
   String get systemLanguage => 'Язык системы';
@@ -57,21 +82,21 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Цель: использовать 4 цифры строго в том порядке, в котором они идут, чтобы составить равенство. Здесь цифры: 2 3 3 3.';
+      'Цель: используйте 4 цифры строго в том порядке, в котором они идут, чтобы составить равенство. Здесь цифры — 2 3 3 3.';
 
   @override
   String get example => 'Пример:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'Обе стороны равны 6, поэтому равенство верное.';
+      'Обе части равны 6, поэтому равенство верное.';
 
   @override
   String get tutorialStep1 =>
       '• Перетащите макарошки с тарелки в промежутки между цифрами.';
 
   @override
-  String get tutorialStep2 => '• Поставьте = и операторы: 2 ? 3 ? 3 ? 3.';
+  String get tutorialStep2 => '• Поставьте знак = и операторы: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
@@ -79,11 +104,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tutorialStep4 =>
-      '• Когда решите, что всё верно, нажмите Проверить.';
+      '• Когда посчитаете, что всё верно, нажмите «Проверить».';
 
   @override
   String get tutorialStep5 =>
-      '• Здесь нет ни времени, ни очков: смело экспериментируйте.';
+      '• Здесь нет времени и очков: смело экспериментируйте.';
 
   @override
   String get showExampleInSoup => 'Показать пример в супе';
@@ -137,7 +162,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get chooseFourDigits => 'Вы сами выбираете 4 цифры';
 
   @override
-  String get random => 'Случайный';
+  String get random => 'Случайно';
 
   @override
   String get gameChoosesFourDigits => 'Игра выбирает 4 цифры';
@@ -188,10 +213,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get preview => 'Предпросмотр';
 
   @override
-  String get previewTitle => 'Математический суп готов!';
+  String get previewTitle => 'Суп из примеров готов!';
 
   @override
-  String get previewDescription => 'Это пример отображения выбранного шрифта.';
+  String get previewDescription => 'Это пример выбранного оформления текста.';
 
   @override
   String get appColors => 'Цвета приложения';
@@ -221,7 +246,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get restoreDefaultSettings => 'Сбросить настройки по умолчанию';
 
   @override
-  String get appTitle => 'Математический Суп';
+  String get appTitle => 'Суп из Примеров';
 
   @override
   String get levelPageTitle => 'Выберите уровень';
@@ -243,11 +268,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Цель: составить равенство из 4 цифр в том порядке, в котором они идут. Пример: 3 × 2 = 3 + 3.';
+      'Цель: составьте равенство, используя 4 цифры в том порядке, в котором они идут. Пример: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Перетащите макарошки с тарелки в суп — до, после или между цифрами.';
+      '• Перетащите макарошки с тарелки в суп — до цифр, после них или между ними.';
 
   @override
   String get helpRule2 =>
@@ -259,30 +284,30 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get helpRule4 =>
-      '• Две цифры рядом не образуют многозначное число: между ними нужен оператор.';
+      '• Две цифры рядом не образуют большее число: между ними нужен оператор.';
 
   @override
   String get helpRule5 =>
-      '• На уровнях Лёгкий и Средний два × подряд (× ×) работают как степень.';
+      '• На уровнях «Лёгкий» и «Средний» два знака × подряд (× ×) считаются возведением в степень.';
 
   @override
   String get helpRule6 =>
-      '• Вне уровня Лёгкий деление и нецелые результаты запрещены.';
+      '• Выше уровня «Лёгкий» деление и нецелые результаты запрещены.';
 
   @override
   String get helpTimeAndPoints => 'Время и очки';
 
   @override
   String get helpTimeRule1 =>
-      '• У вас 30 секунд. Нажмите Проверить, чтобы проверить решение.';
+      '• У вас есть 30 секунд. Нажмите «Проверить», чтобы проверить решение.';
 
   @override
   String get helpTimeRule2 =>
-      '• Если время выйдет, вы потеряете 10 очков и таймер запустится заново.';
+      '• Если время выйдет, вы потеряете 10 очков, а таймер запустится заново.';
 
   @override
   String get helpTimeRule3 =>
-      '• Каждый символ в супе даёт очки: + − × ÷, пол и потолок дают 10; степень (× ×), корни дают 20; ! и остаток от деления дают 30. Скобки очков не дают.';
+      '• За каждый символ в супе начисляются очки: + − × ÷ округление вниз и вверх дают 10; степень (× ×) и корни дают 20; ! и остаток от деления дают 30. Скобки очков не дают.';
 
   @override
   String get helpUnderstood => 'Понятно';
@@ -300,8 +325,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get errorManyEquals => 'Используйте только один знак =';
 
   @override
-  String get errorEmptySide =>
-      'Обе части равенства = должны содержать выражение';
+  String get errorEmptySide => 'По обе стороны от = должно быть выражение';
 
   @override
   String get errorMissingOperator => 'Между двумя числами пропущен оператор';
@@ -315,7 +339,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get errorNonIntegerDivision =>
-      'Нецелое деление запрещено на этом уровне';
+      'Нецелочисленное деление запрещено на этом уровне';
 
   @override
   String get errorNotInteger => 'Нецелый результат запрещён на этом уровне';
@@ -325,7 +349,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Факториал определён только для неотрицательных целых чисел';
 
   @override
-  String get errorUndefined => 'У этого выражения нет допустимого значения';
+  String get errorUndefined => 'У этого выражения нет допустимого результата';
 
   @override
   String get skipNumberTitle => 'Пропустить это число?';
@@ -372,7 +396,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get differentSides => 'Обе части не равны друг другу';
+  String get differentSides => 'Обе части не равны';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
@@ -380,7 +404,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get backToStart => 'На главную';
+  String get backToStart => 'На главный экран';
 
   @override
   String timeRemaining(int seconds) {
@@ -389,7 +413,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String score(int points) {
-    return 'Очки: $points';
+    return 'Счёт: $points';
   }
 
   @override

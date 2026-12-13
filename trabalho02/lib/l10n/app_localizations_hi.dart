@@ -12,18 +12,42 @@ class AppLocalizationsHi extends AppLocalizations {
   String get loadingSoup => 'सूप तैयार किया जा रहा है...';
 
   @override
-  String get loadError => 'आपके हल किए गए अंक लोड नहीं हो सके।';
+  String get loadError => 'आपके हल किए गए अंक लोड नहीं किए जा सके।';
 
   @override
-  String get tryAgain => 'फिर से प्रयास करें';
+  String get tryAgain => 'पुनः प्रयास करें';
 
   @override
   String get alreadySolvedTitle => 'आप इस अंक को पहले ही हल कर चुके हैं';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'आप $digits अंक पहले ही हल कर चुके हैं। क्या आप इसे फिर से हल करना चाहते हैं?';
+    return 'आप $digits अंक को पहले ही हल कर चुके हैं। क्या आप इसे फिर से हल करना चाहते हैं?';
   }
+
+  @override
+  String get randomEasy => 'रैंडम - आसान';
+
+  @override
+  String get randomMedium => 'रैंडम - मध्यम';
+
+  @override
+  String get randomAdvanced => 'रैंडम - उन्नत';
+
+  @override
+  String get randomHard => 'रैंडम - कठिन';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'गेम 4 आसान अंक चुनता है';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'गेम 4 मध्यम अंक चुनता है';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'गेम 4 उन्नत अंक चुनता है';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'गेम 4 कठिन अंक चुनता है';
 
   @override
   String get solveAgain => 'फिर से हल करें';
@@ -41,10 +65,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get language => 'भाषा';
 
   @override
-  String get logout => 'लॉग आउट करें';
+  String get logout => 'लॉग आउट';
 
   @override
-  String get systemLanguage => 'सिस्टम की भाषा';
+  String get systemLanguage => 'सिस्टम भाषा';
 
   @override
   String get music => 'संगीत';
@@ -57,39 +81,41 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'उद्देश्य: दिए गए क्रम में ही इन 4 अंकों का उपयोग करके एक समानता (इक्वालिटी) बनाना। यहाँ अंक 2 3 3 3 हैं।';
+      'उद्देश्य: समानता (इक्वेशन) बनाने के लिए 4 अंकों का उसी क्रम में उपयोग करें जिस क्रम में वे दिखाई देते हैं। यहाँ अंक हैं 2 3 3 3।';
 
   @override
   String get example => 'उदाहरण:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'दोनों तरफ़ का मान 6 है, इसलिए समानता सही है।';
+      'दोनों तरफ का मान 6 है, इसलिए समानता सही है।';
 
   @override
   String get tutorialStep1 =>
-      '• प्लेट से नूडल्स खींचकर अंकों के बीच की खाली जगहों में रखें।';
+      '• प्लेट से नूडल्स खींचकर अंकों के बीच की जगहों में रखें।';
 
   @override
-  String get tutorialStep2 => '• = और ऑपरेटर रखें: 2 ? 3 ? 3 ? 3।';
+  String get tutorialStep2 => '• = चिह्न और ऑपरेटर रखें: 2 ? 3 ? 3 ? 3।';
 
   @override
-  String get tutorialStep3 => '• सूप से नूडल हटाने के लिए उसे बाहर खींचें।';
+  String get tutorialStep3 => '• सूप से कोई नूडल हटाने के लिए उसे बाहर खींचें।';
 
   @override
-  String get tutorialStep4 => '• जब लगे कि सही है, तो जाँचें पर टैप करें।';
+  String get tutorialStep4 =>
+      '• जब आपको लगे कि यह सही है, तो जाँचें पर टैप करें।';
 
   @override
-  String get tutorialStep5 => '• यहाँ कोई समय या अंक नहीं हैं: बेझिझक आज़माएँ।';
+  String get tutorialStep5 =>
+      '• यहाँ कोई समय या अंक नहीं हैं: बेझिझक प्रयोग करें।';
 
   @override
-  String get showExampleInSoup => 'सूप में उदाहरण दिखाएँ';
+  String get showExampleInSoup => 'सूप में उदाहरण देखें';
 
   @override
   String get understood => 'समझ गया';
 
   @override
-  String get chickenBroth => 'चिकन ब्रॉथ';
+  String get chickenBroth => 'चिकन ब्रोथ';
 
   @override
   String get blue => 'नीला';
@@ -122,13 +148,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chooseMode => 'मोड चुनें';
 
   @override
-  String get educational => 'शैक्षणिक';
+  String get educational => 'शैक्षिक';
 
   @override
   String get tutorialStepByStep => 'चरण-दर-चरण उदाहरण के साथ ट्यूटोरियल';
 
   @override
-  String get specific => 'निर्दिष्ट';
+  String get specific => 'विशिष्ट';
 
   @override
   String get chooseFourDigits => 'आप 4 अंक चुनेंगे';
@@ -137,7 +163,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get random => 'रैंडम';
 
   @override
-  String get gameChoosesFourDigits => 'गेम 4 अंक चुनेगा';
+  String get gameChoosesFourDigits => 'गेम 4 अंक चुनता है';
 
   @override
   String get close => 'बंद करें';
@@ -161,7 +187,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get dark => 'गहरा';
 
   @override
-  String get typography => 'टाइपोग्राफ़ी';
+  String get typography => 'टाइपोग्राफी';
 
   @override
   String get fontSize => 'फ़ॉन्ट आकार';
@@ -188,17 +214,17 @@ class AppLocalizationsHi extends AppLocalizations {
   String get previewTitle => 'गणित का सूप तैयार है!';
 
   @override
-  String get previewDescription => 'यह चुने गए फ़ॉन्ट का एक नमूना प्रदर्शन है।';
+  String get previewDescription => 'यह चुनी गई टाइपोग्राफी का एक डेमो है।';
 
   @override
   String get appColors => 'ऐप के रंग';
 
   @override
-  String get chooseSeedColor => 'आधार रंग चुनें';
+  String get chooseSeedColor => 'एक मुख्य रंग चुनें';
 
   @override
   String get seedColorDescription =>
-      'चुने गए रंग का उपयोग ऐप का कलर पैलेट बनाने के लिए किया जाएगा।';
+      'चुने गए रंग का उपयोग ऐप का रंग पैलेट बनाने के लिए किया जाएगा।';
 
   @override
   String selectedColor(Object color) {
@@ -215,7 +241,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableMusic => 'संगीत चालू करें';
 
   @override
-  String get restoreDefaultSettings => 'डिफ़ॉल्ट सेटिंग्स पुनर्स्थापित करें';
+  String get restoreDefaultSettings => 'डिफ़ॉल्ट सेटिंग्स बहाल करें';
 
   @override
   String get appTitle => 'गणित का सूप';
@@ -240,30 +266,30 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'उद्देश्य: जिस क्रम में वे आते हैं उसी क्रम में 4 अंकों का उपयोग करके समानता बनाना। उदाहरण: 3 × 2 = 3 + 3।';
+      'उद्देश्य: 4 अंकों का उसी क्रम में उपयोग करके समानता बनाएं जिस क्रम में वे दिखाई देते हैं। उदाहरण: 3 × 2 = 3 + 3।';
 
   @override
   String get helpRule1 =>
-      '• प्लेट से नूडल्स खींचकर सूप में डालें — अंकों से पहले, बाद में या बीच में।';
+      '• प्लेट से नूडल्स खींचकर सूप में डालें—अंकों से पहले, बाद में या बीच में।';
 
   @override
-  String get helpRule2 => '• नूडल हटाने के लिए उसे सूप के बाहर खींचें।';
+  String get helpRule2 => '• कोई नूडल हटाने के लिए उसे सूप से बाहर खींचें।';
 
   @override
   String get helpRule3 =>
-      '• कोष्ठक और = चिह्न सहित कुल मिलाकर अधिकतम 9 प्रतीक उपयोग किए जा सकते हैं।';
+      '• आप कोष्ठक और = चिह्न सहित कुल मिलाकर अधिकतम 9 प्रतीकों का उपयोग कर सकते हैं।';
 
   @override
   String get helpRule4 =>
-      '• साथ-साथ रखे दो अंक बड़ी संख्या नहीं बनाते: उनके बीच एक ऑपरेटर ज़रूरी है।';
+      '• साथ-साथ रखे दो अंक मिलकर कोई बड़ी संख्या नहीं बनाते: उनके बीच एक ऑपरेटर ज़रूरी है।';
 
   @override
   String get helpRule5 =>
-      '• आसान और मध्यम स्तरों में लगातार दो × (× ×) घात (पावर) माने जाते हैं।';
+      '• आसान और मध्यम स्तरों में, लगातार दो × (× ×) घात (पावर) माने जाते हैं।';
 
   @override
   String get helpRule6 =>
-      '• आसान स्तर के बाहर भाग और अपूर्णांक (नॉन-इंटीजर) परिणाम मान्य नहीं हैं।';
+      '• आसान स्तर के अलावा, भाग और गैर-पूर्णांक परिणामों की अनुमति नहीं है।';
 
   @override
   String get helpTimeAndPoints => 'समय और अंक';
@@ -274,11 +300,11 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get helpTimeRule2 =>
-      '• समय समाप्त होने पर आप 10 अंक खो देंगे और टाइमर फिर से शुरू होगा।';
+      '• समय समाप्त होने पर आप 10 अंक खो देंगे और घड़ी फिर से शुरू होगी।';
 
   @override
   String get helpTimeRule3 =>
-      '• सूप में हर प्रतीक के अंक हैं: + − × ÷, फ़्लोर और सीलिंग के 10 अंक; घात (× ×), वर्गमूल/मूल के 20 अंक; ! और मॉड्यूलो के 30 अंक। कोष्ठकों के कोई अंक नहीं हैं।';
+      '• सूप में प्रत्येक प्रतीक के अंक हैं: + − × ÷ फ़्लोर और सीलिंग के 10 अंक; घात (× ×) और मूल (रूट्स) के 20 अंक; ! और मॉड्यूलो के 30 अंक। कोष्ठकों का कोई अंक नहीं है।';
 
   @override
   String get helpUnderstood => 'समझ गया';
@@ -296,10 +322,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get errorManyEquals => 'केवल एक = चिह्न का उपयोग करें';
 
   @override
-  String get errorEmptySide => '= के दोनों तरफ़ कुछ होना चाहिए';
+  String get errorEmptySide => '= के दोनों तरफ कुछ होना ज़रूरी है';
 
   @override
-  String get errorMissingOperator => 'दो संख्याओं के बीच एक ऑपरेटर गायब है';
+  String get errorMissingOperator => 'दो संख्याओं के बीच एक ऑपरेटर नहीं है';
 
   @override
   String get errorBadSyntax => 'अमान्य व्यंजक (ऑपरेटर और कोष्ठक जाँचें)';
@@ -309,14 +335,15 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get errorNonIntegerDivision =>
-      'इस स्तर पर अपूर्णांक भाग की अनुमति नहीं है';
+      'इस स्तर पर गैर-पूर्णांक भाग की अनुमति नहीं है';
 
   @override
-  String get errorNotInteger => 'इस स्तर पर अपूर्णांक परिणाम की अनुमति नहीं है';
+  String get errorNotInteger =>
+      'इस स्तर पर गैर-पूर्णांक परिणाम की अनुमति नहीं है';
 
   @override
   String get errorBadFactorial =>
-      'फ़ैक्टोरियल केवल ऋणात्मक न होने वाले पूर्णांकों के लिए मान्य है';
+      'फ़ैक्टोरियल केवल गैर-ऋणात्मक पूर्णांकों के लिए मान्य है';
 
   @override
   String get errorUndefined => 'इस गणना का कोई मान्य परिणाम नहीं है';
@@ -362,19 +389,19 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'सूप में अधिकतम $maxOperators ऑपरेटर की सीमा';
+    return 'सूप में $maxOperators ऑपरेटरों की सीमा';
   }
 
   @override
-  String get differentSides => 'दोनों तरफ़ अलग हैं';
+  String get differentSides => 'दोनों तरफ अलग-अलग हैं';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'नूडल्स की प्लेट: सूप में खींचें ($usedCount/$maxOperators)';
+    return 'नूडल प्लेट: सूप में खींचें ($usedCount/$maxOperators)';
   }
 
   @override
-  String get backToStart => 'शुरुआत पर लौटें';
+  String get backToStart => 'शुरुआत पर वापस जाएं';
 
   @override
   String timeRemaining(int seconds) {

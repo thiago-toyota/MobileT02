@@ -1,4 +1,3 @@
-
 {
   "@@locale": "pt",
   
@@ -14,6 +13,14 @@
     }
   }
 },
+  "randomEasy": "Aleatório - Fácil",
+  "randomMedium": "Aleatório - Médio",
+  "randomAdvanced": "Aleatório - Avançado",
+  "randomHard": "Aleatório - Difícil",
+  "gameChoosesFourDigitsEasy": "O jogo sorteia os 4 algarismos fáceis",
+  "gameChoosesFourDigitsMedium": "O jogo sorteia os 4 algarismos intermediários",
+  "gameChoosesFourDigitsAdvanced": "O jogo sorteia os 4 algarismos avançados",
+  "gameChoosesFourDigitsHard": "O jogo sorteia os 4 algarismos difíceis",
   "solveAgain": "Resolver de novo",
   "chooseAnother": "Escolher outro",
   "account": "Conta",
@@ -81,15 +88,6 @@
   "disableMusic": "Desativar música",
   "enableMusic": "Ativar música",
   "restoreDefaultSettings": "Restaurar configurações padrão",
-  "@@locale": "pt",
-  "close": "Fechar",
-  "chooseMode": "Escolha o modo",
-  "educational": "Educativo",
-  "tutorialStepByStep": "Tutorial com um exemplo passo a passo",
-  "specific": "Específico",
-  "chooseFourDigits": "Você escolhe os 4 algarismos",
-  "random": "Aleatório",
-  "gameChoosesFourDigits": "O jogo sorteia os 4 algarismos",
   "appTitle": "Sopa de Contas",
   "levelPageTitle": "Escolha o nível",
   "levelEasy": "Fácil",
@@ -180,7 +178,6 @@
   },
 
   "backToStart": "Voltar ao início",
-  "educational": "Educativo",
   "timeRemaining": "Tempo: {seconds}",
   "@timeRemaining": {
     "placeholders": {

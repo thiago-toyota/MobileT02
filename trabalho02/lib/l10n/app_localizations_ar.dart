@@ -15,27 +15,51 @@ class AppLocalizationsAr extends AppLocalizations {
   String get loadError => 'تعذّر تحميل الأرقام التي قمت بحلّها.';
 
   @override
-  String get tryAgain => 'حاول مجدداً';
+  String get tryAgain => 'حاول مرة أخرى';
 
   @override
-  String get alreadySolvedTitle => 'لقد قمت بحلّ هذا الرقم مسبقاً';
+  String get alreadySolvedTitle => 'لقد قمت بحل هذا الرقم مسبقًا';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'لقد قمت بحلّ الرقم $digits مسبقاً. هل تريد حلّه مرة أخرى؟';
+    return 'لقد قمت بحل الرقم $digits مسبقًا. هل تريد حله مرة أخرى؟';
   }
 
   @override
-  String get solveAgain => 'حلّ مرة أخرى';
+  String get randomEasy => 'عشوائي - سهل';
 
   @override
-  String get chooseAnother => 'اختر رقماً آخر';
+  String get randomMedium => 'عشوائي - متوسط';
 
   @override
-  String get account => 'حساب';
+  String get randomAdvanced => 'عشوائي - متقدم';
 
   @override
-  String get email => 'بريد إلكتروني: ';
+  String get randomHard => 'عشوائي - صعب';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'تختار اللعبة 4 أرقام سهلة';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'تختار اللعبة 4 أرقام متوسطة';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'تختار اللعبة 4 أرقام متقدمة';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'تختار اللعبة 4 أرقام صعبة';
+
+  @override
+  String get solveAgain => 'حل مرة أخرى';
+
+  @override
+  String get chooseAnother => 'اختر رقمًا آخر';
+
+  @override
+  String get account => 'الحساب';
+
+  @override
+  String get email => 'البريد الإلكتروني: ';
 
   @override
   String get language => 'اللغة';
@@ -53,11 +77,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backgroundMusic => 'موسيقى الخلفية';
 
   @override
-  String get tutorialWelcome => 'مرحباً بك في الشرح التعليمي';
+  String get tutorialWelcome => 'مرحبًا بك في الشرح التعليمي';
 
   @override
   String get tutorialObjective =>
-      'الهدف: استخدام الأرقام الأربعة بالترتيب الذي تظهر به لتكوين معادلة متساوية. الأرقام هنا هي 2 3 3 3.';
+      'الهدف: استخدام الأرقام الأربعة، بالترتيب الذي تظهر به دائمًا، لتكوين معادلة متساوية. الأرقام هنا هي 2 3 3 3.';
 
   @override
   String get example => 'مثال:';
@@ -68,18 +92,17 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get tutorialStep1 =>
-      '• اسحب حبات المعكرونة من الطبق إلى المسافات بين الأرقام.';
+      '• اسحب قطع المعكرونة من الطبق إلى الفراغات بين الأرقام.';
 
   @override
-  String get tutorialStep2 =>
-      '• ضع علامة = والمعاملات الحسابية: 2 ? 3 ? 3 ? 3.';
+  String get tutorialStep2 => '• ضع علامة = والعمليات الحسابية: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
-      '• لإزالة حبة معكرونة من الحساء، اسحبها إلى الخارج.';
+      '• لإزالة قطعة معكرونة من الحساء، اسحبها إلى الخارج.';
 
   @override
-  String get tutorialStep4 => '• عندما تظن أن الحل صحيح، اضغط على تحقّق.';
+  String get tutorialStep4 => '• عندما تظن أن الحل صحيح، اضغط على تحقق.';
 
   @override
   String get tutorialStep5 =>
@@ -116,13 +139,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get brown => 'بني';
 
   @override
-  String get blueGrey => 'أزرق رمادي';
+  String get blueGrey => 'رمادي مزرق';
 
   @override
   String get pink => 'وردي';
 
   @override
-  String get chooseMode => 'اختر النمط';
+  String get chooseMode => 'اختر الوضع';
 
   @override
   String get educational => 'تعليمي';
@@ -131,7 +154,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get tutorialStepByStep => 'شرح تعليمي مع مثال خطوة بخطوة';
 
   @override
-  String get specific => 'محدّد';
+  String get specific => 'محدد';
 
   @override
   String get chooseFourDigits => 'أنت تختار الأرقام الأربعة';
@@ -140,7 +163,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get random => 'عشوائي';
 
   @override
-  String get gameChoosesFourDigits => 'اللعبة تختار الأرقام الأربعة عشوائياً';
+  String get gameChoosesFourDigits => 'تختار اللعبة الأرقام الأربعة';
 
   @override
   String get close => 'إغلاق';
@@ -164,7 +187,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get dark => 'داكن';
 
   @override
-  String get typography => 'الخطوط والطباعة';
+  String get typography => 'الخطوط';
 
   @override
   String get fontSize => 'حجم الخط';
@@ -188,16 +211,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get preview => 'معاينة';
 
   @override
-  String get previewTitle => 'حساء العمليات الحسابية جاهز!';
+  String get previewTitle => 'حساء الأرقام جاهز!';
 
   @override
-  String get previewDescription => 'هذا عرض توضيحي للخط المختار.';
+  String get previewDescription => 'هذا عرض توضيحي للخط الذي اخترته.';
 
   @override
   String get appColors => 'ألوان التطبيق';
 
   @override
-  String get chooseSeedColor => 'اختر لوناً أساسياً';
+  String get chooseSeedColor => 'اختر لونًا أساسيًا';
 
   @override
   String get seedColorDescription =>
@@ -209,7 +232,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get custom => 'مخصّص';
+  String get custom => 'مخصص';
 
   @override
   String get disableMusic => 'إيقاف الموسيقى';
@@ -221,7 +244,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get restoreDefaultSettings => 'استعادة الإعدادات الافتراضية';
 
   @override
-  String get appTitle => 'حساء الحساب';
+  String get appTitle => 'حساء الأرقام';
 
   @override
   String get levelPageTitle => 'اختر المستوى';
@@ -233,7 +256,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get levelMedium => 'متوسط';
 
   @override
-  String get levelAdvanced => 'متقدّم';
+  String get levelAdvanced => 'متقدم';
 
   @override
   String get levelHard => 'صعب';
@@ -247,40 +270,40 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get helpRule1 =>
-      '• اسحب حبات المعكرونة من الطبق إلى الحساء، قبل الأرقام أو بعدها أو بينها.';
+      '• اسحب قطع المعكرونة من الطبق إلى الحساء، قبل الأرقام أو بعدها أو بينها.';
 
   @override
-  String get helpRule2 => '• لإزالة حبة معكرونة، اسحبها إلى خارج الحساء.';
+  String get helpRule2 => '• لإزالة قطعة معكرونة، اسحبها إلى خارج الحساء.';
 
   @override
   String get helpRule3 =>
-      '• يمكنك استخدام ما يصل إلى 9 رموز إجمالاً، بما في ذلك الأقواس وعلامة =.';
+      '• يمكنك استخدام ما يصل إلى 9 رموز إجمالًا، بما في ذلك الأقواس وعلامة =.';
 
   @override
   String get helpRule4 =>
-      '• رقمان متجاوران لا يكوّنان عدداً أكبر: يلزم وضع معامل حسابي بينهما.';
+      '• لا يكوّن رقمان متجاوران عددًا أكبر؛ يجب وجود عامل تشغيل بينهما.';
 
   @override
   String get helpRule5 =>
-      '• في المستويين السهل والمتوسط، علامتا × متتاليتان (× ×) تعادلان أُسّاً (قوة).';
+      '• في المستويين السهل والمتوسط، يمثّل رمزا × متتاليان (× ×) أسًا.';
 
   @override
   String get helpRule6 =>
-      '• خارج المستوى السهل، لا يُسمح بالقسمة ولا بالنتائج غير الصحيحة (الكسور/العشرية).';
+      '• خارج المستوى السهل، لا يُسمح بالقسمة ولا بالنتائج غير الصحيحة.';
 
   @override
   String get helpTimeAndPoints => 'الوقت والنقاط';
 
   @override
-  String get helpTimeRule1 => '• لديك 30 ثانية. اضغط على تحقّق لاختبار حلك.';
+  String get helpTimeRule1 => '• لديك 30 ثانية. اضغط على تحقق للاختبار.';
 
   @override
   String get helpTimeRule2 =>
-      '• إذا انتهى الوقت، ستفقد 10 نقاط ويُعاد ضبط المؤقّت.';
+      '• إذا انتهى الوقت، تفقد 10 نقاط ويُعاد ضبط المؤقت.';
 
   @override
   String get helpTimeRule3 =>
-      '• كل رمز في الحساء له نقاط: + − × ÷ والتقريب للأسفل وللأعلى تساوي 10 نقاط؛ الأسّ (× ×) والجذور تساوي 20 نقطة؛ ! وباقي القسمة (المودولو) يساوي 30 نقطة. الأقواس لا تمنح نقاطاً.';
+      '• كل رمز في الحساء له نقاط: + و− و× و÷ والأرضية والسقف تساوي 10 نقاط؛ الأس (× ×) والجذور تساوي 20 نقطة؛ ! والقيمة المطلقة تساوي 30 نقطة. الأقواس لا تساوي شيئًا.';
 
   @override
   String get helpUnderstood => 'فهمت';
@@ -298,14 +321,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get errorManyEquals => 'استخدم علامة = واحدة فقط';
 
   @override
-  String get errorEmptySide => 'يجب أن يحتوي طرفا علامة = على تعبير';
+  String get errorEmptySide => 'يجب أن يحتوي كلا طرفي علامة = على شيء';
 
   @override
-  String get errorMissingOperator => 'يوجد معامل حسابي مفقود بين رقمين';
+  String get errorMissingOperator => 'يوجد عامل تشغيل مفقود بين رقمين';
 
   @override
   String get errorBadSyntax =>
-      'تعبير غير صالح (تحقّق من المعاملات الحسابية والأقواس)';
+      'تعبير غير صالح (تحقق من عوامل التشغيل والأقواس)';
 
   @override
   String get errorDivisionByZero => 'القسمة على صفر';
@@ -318,25 +341,24 @@ class AppLocalizationsAr extends AppLocalizations {
   String get errorNotInteger => 'النتيجة غير الصحيحة غير مسموحة في هذا المستوى';
 
   @override
-  String get errorBadFactorial =>
-      'العاملي (!) معرّف للأعداد الصحيحة غير السالبة فقط';
+  String get errorBadFactorial => 'العاملي يصح للأعداد الصحيحة غير السالبة فقط';
 
   @override
-  String get errorUndefined => 'هذا الحساب ليس له قيمة صحيحة معرّفة';
+  String get errorUndefined => 'ليس لهذه العملية نتيجة صالحة';
 
   @override
-  String get skipNumberTitle => 'تخطّي هذا الرقم؟';
+  String get skipNumberTitle => 'تخطي هذا الرقم؟';
 
   @override
   String skipNumberMessage(int points) {
-    return 'ستفقد $points نقاط وتحصل على رقم آخر.';
+    return 'ستفقد $points نقاط وستحصل على رقم آخر.';
   }
 
   @override
   String get cancel => 'إلغاء';
 
   @override
-  String get skip => 'تخطّي';
+  String get skip => 'تخطي';
 
   @override
   String timeoutMessage(int points) {
@@ -347,7 +369,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nextNumber => 'الرقم التالي';
 
   @override
-  String get ok => 'حسناً';
+  String get ok => 'حسنًا';
 
   @override
   String get wellDone => 'أحسنت!';
@@ -356,7 +378,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get correctEquality => 'لقد كوّنت معادلة صحيحة.';
 
   @override
-  String get correctTitle => 'صحيح!';
+  String get correctTitle => 'إجابة صحيحة!';
 
   @override
   String correctScoreMessage(int points) {
@@ -365,11 +387,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'الحد الأقصى للمعاملات الحسابية في الحساء هو $maxOperators';
+    return 'الحد الأقصى لعوامل التشغيل في الحساء هو $maxOperators';
   }
 
   @override
-  String get differentSides => 'الطرفان غير متساويين';
+  String get differentSides => 'الطرفان مختلفان';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
@@ -396,11 +418,11 @@ class AppLocalizationsAr extends AppLocalizations {
   String get clear => 'مسح';
 
   @override
-  String get verify => 'تحقّق';
+  String get verify => 'تحقق';
 
   @override
   String skipWithPenalty(int points) {
-    return 'تخطّي (-$points نقاط)';
+    return 'تخطي (-$points نقاط)';
   }
 
   @override

@@ -22,8 +22,32 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String alreadySolvedMessage(String digits) {
-    return '数字 $digits はすでに解いています。もう一度解きますか？';
+    return '$digits はすでに解いています。もう一度解きますか？';
   }
+
+  @override
+  String get randomEasy => 'ランダム - かんたん';
+
+  @override
+  String get randomMedium => 'ランダム - ふつう';
+
+  @override
+  String get randomAdvanced => 'ランダム - 上級';
+
+  @override
+  String get randomHard => 'ランダム - むずかしい';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'かんたんな4つの数字をゲームが選びます';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'ふつうの4つの数字をゲームが選びます';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => '上級の4つの数字をゲームが選びます';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'むずかしい4つの数字をゲームが選びます';
 
   @override
   String get solveAgain => 'もう一度解く';
@@ -35,7 +59,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get account => 'アカウント';
 
   @override
-  String get email => 'メール:';
+  String get email => 'メール: ';
 
   @override
   String get language => '言語';
@@ -57,28 +81,28 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      '目標：4つの数字を並んでいる順番のまま使って等式を作ること。今回の数字は 2 3 3 3 です。';
+      '目標: 4つの数字を並んでいる順番のまま使って、等式を作りましょう。ここでは数字は 2 3 3 3 です。';
 
   @override
-  String get example => '例：';
+  String get example => '例:';
 
   @override
-  String get tutorialEqualityCorrect => '両辺とも6になるので、この等式は正しいです。';
+  String get tutorialEqualityCorrect => '両辺とも6になるので、等式は正しいです。';
 
   @override
-  String get tutorialStep1 => '• 皿から麺（ヌードル）をドラッグして、数字の間のスペースに置きます。';
+  String get tutorialStep1 => '• お皿から具材（ヌードル）をドラッグして、数字の間のスペースに置きます。';
 
   @override
-  String get tutorialStep2 => '• = と演算子を配置します：2 ? 3 ? 3 ? 3。';
+  String get tutorialStep2 => '• = と演算子を置きます: 2 ? 3 ? 3 ? 3。';
 
   @override
-  String get tutorialStep3 => '• スープから麺を取り除くには、外へドラッグします。';
+  String get tutorialStep3 => '• スープから具材を取り除くには、外へドラッグします。';
 
   @override
   String get tutorialStep4 => '• 正しいと思ったら「確認」をタップします。';
 
   @override
-  String get tutorialStep5 => '• ここでは制限時間やポイントはありません：自由に試してみてください。';
+  String get tutorialStep5 => '• ここでは時間制限もスコアもありません。自由に試してみてください。';
 
   @override
   String get showExampleInSoup => 'スープで例を見る';
@@ -129,13 +153,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get specific => '指定';
 
   @override
-  String get chooseFourDigits => '4つの数字を自分で選ぶ';
+  String get chooseFourDigits => '4つの数字を自分で選びます';
 
   @override
   String get random => 'ランダム';
 
   @override
-  String get gameChoosesFourDigits => 'ゲームが4つの数字を選ぶ';
+  String get gameChoosesFourDigits => '4つの数字をゲームが選びます';
 
   @override
   String get close => '閉じる';
@@ -144,7 +168,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settings => '設定';
 
   @override
-  String get appearance => '外観';
+  String get appearance => '表示';
 
   @override
   String get appTheme => 'アプリテーマ';
@@ -186,7 +210,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get previewTitle => '計算スープの準備ができました！';
 
   @override
-  String get previewDescription => '選択したフォントの表示サンプルです。';
+  String get previewDescription => '選択したタイポグラフィのプレビューです。';
 
   @override
   String get appColors => 'アプリのカラー';
@@ -195,11 +219,11 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chooseSeedColor => 'ベースカラーを選択';
 
   @override
-  String get seedColorDescription => '選択した色を使ってアプリのカラーパレットを作成します。';
+  String get seedColorDescription => '選択した色をもとにアプリのカラーパレットが作成されます。';
 
   @override
   String selectedColor(Object color) {
-    return '選択した色：$color';
+    return '選択した色: $color';
   }
 
   @override
@@ -236,28 +260,28 @@ class AppLocalizationsJa extends AppLocalizations {
   String get helpTitle => '遊び方';
 
   @override
-  String get helpObjective => '目標：4つの数字を並んでいる順番のまま使って等式を作ること。例：3 × 2 = 3 + 3。';
+  String get helpObjective => '目標: 4つの数字を並んでいる順番で使って等式を作ります。例: 3 × 2 = 3 + 3。';
 
   @override
-  String get helpRule1 => '• 皿から麺をドラッグしてスープに入れます（数字の前・後ろ・間のいずれか）。';
+  String get helpRule1 => '• お皿から具材をドラッグしてスープに入れます（数字の前・後ろ・間のいずれか）。';
 
   @override
-  String get helpRule2 => '• 麺を取り除くには、スープの外へドラッグします。';
+  String get helpRule2 => '• 具材を取り除くには、スープの外へドラッグします。';
 
   @override
-  String get helpRule3 => '• 括弧や = 記号を含め、合計で最大9個の記号を使えます。';
+  String get helpRule3 => '• 括弧と = を含め、合計で最大9個まで記号を使えます。';
 
   @override
-  String get helpRule4 => '• 隣り合う2つの数字は大きな数になりません：間に演算子が必要です。';
+  String get helpRule4 => '• 隣り合った2つの数字をつなげて大きな数にはできません。間に演算子が必要です。';
 
   @override
-  String get helpRule5 => '• かんたん・ふつうレベルでは、連続する2つの ×（× ×）はべき乗として扱われます。';
+  String get helpRule5 => '• 「かんたん」と「ふつう」レベルでは、× を2つ続けた（× ×）ものは累乗として扱われます。';
 
   @override
-  String get helpRule6 => '• かんたんレベル以外では、割り算および整数にならない結果は許可されません。';
+  String get helpRule6 => '• 「かんたん」以外のレベルでは、割り算や整数以外の結果は許可されません。';
 
   @override
-  String get helpTimeAndPoints => '時間とポイント';
+  String get helpTimeAndPoints => '制限時間とスコア';
 
   @override
   String get helpTimeRule1 => '• 制限時間は30秒です。「確認」をタップして判定します。';
@@ -267,7 +291,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get helpTimeRule3 =>
-      '• スープ内の各記号にはポイントがあります：+ − × ÷、切り捨て（floor）・切り上げ（ceiling）は10ポイント；べき乗（× ×）・累乗根は20ポイント；! と剰余（モジュロ）は30ポイントです。括弧にポイントはありません。';
+      '• スープ内の各記号にはポイントがあります: + − × ÷ 床関数・天井関数は10点、累乗（× ×）・累乗根は20点、! と剰余は30点です。括弧は0点です。';
 
   @override
   String get helpUnderstood => 'わかった';
@@ -279,13 +303,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get digitsPageStart => 'スタート';
 
   @override
-  String get errorNoEquals => '= 記号がありません';
+  String get errorNoEquals => '= がありません';
 
   @override
-  String get errorManyEquals => '= 記号は1つだけ使ってください';
+  String get errorManyEquals => '= は1つだけ使ってください';
 
   @override
-  String get errorEmptySide => '= の両側に式が必要です';
+  String get errorEmptySide => '= の両辺に何か入力する必要があります';
 
   @override
   String get errorMissingOperator => '2つの数字の間に演算子がありません';
@@ -297,13 +321,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get errorDivisionByZero => '0で割ることはできません';
 
   @override
-  String get errorNonIntegerDivision => 'このレベルでは整数にならない割り算は許可されていません';
+  String get errorNonIntegerDivision => 'このレベルでは整数にならない割り算は許可されません';
 
   @override
-  String get errorNotInteger => 'このレベルでは整数にならない結果は許可されていません';
+  String get errorNotInteger => 'このレベルでは整数以外の結果は許可されません';
 
   @override
-  String get errorBadFactorial => '階乗は非負の整数にのみ有効です';
+  String get errorBadFactorial => '階乗は0以上の整数にのみ適用されます';
 
   @override
   String get errorUndefined => 'この計算には有効な結果がありません';
@@ -313,7 +337,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String skipNumberMessage(int points) {
-    return '$points ポイント失い、別の数字が出題されます。';
+    return '$points ポイント減点され、別の数字が出題されます。';
   }
 
   @override
@@ -324,7 +348,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String timeoutMessage(int points) {
-    return '時間切れ：-$points ポイント';
+    return '時間切れ: -$points ポイント';
   }
 
   @override
@@ -349,7 +373,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'スープ内の演算子は最大 $maxOperators 個までです';
+    return 'スープに入れられる演算子は最大 $maxOperators 個です';
   }
 
   @override
@@ -357,7 +381,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return '麺の皿：スープへドラッグ（$usedCount/$maxOperators）';
+    return '具材プレート: スープへドラッグ（$usedCount/$maxOperators）';
   }
 
   @override
@@ -365,12 +389,12 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String timeRemaining(int seconds) {
-    return '残り時間：$seconds';
+    return '残り時間: $seconds';
   }
 
   @override
   String score(int points) {
-    return 'スコア：$points';
+    return 'スコア: $points';
   }
 
   @override

@@ -9,21 +9,49 @@ class AppLocalizationsFil extends AppLocalizations {
   AppLocalizationsFil([String locale = 'fil']) : super(locale);
 
   @override
-  String get loadingSoup => 'Inihahanda ang sopas...';
+  String get loadingSoup => 'Inihahanda ang sabaw...';
 
   @override
-  String get loadError => 'Hindi ma-load ang iyong mga nasagutang numero.';
+  String get loadError => 'Hindi ma-load ang mga numerong nasagutan mo na.';
 
   @override
-  String get tryAgain => 'Subukan ulit';
+  String get tryAgain => 'Subukan muli';
 
   @override
   String get alreadySolvedTitle => 'Nasagutan mo na ang numerong ito';
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'Nasagutan mo na ang numerong $digits. Gusto mo bang sagutan ulit?';
+    return 'Nasagutan mo na ang numerong $digits. Gusto mo bang sagutan ito ulit?';
   }
+
+  @override
+  String get randomEasy => 'Random - Madali';
+
+  @override
+  String get randomMedium => 'Random - Katamtaman';
+
+  @override
+  String get randomAdvanced => 'Random - Mas Mataas';
+
+  @override
+  String get randomHard => 'Random - Mahirap';
+
+  @override
+  String get gameChoosesFourDigitsEasy =>
+      'Pipili ang laro ng 4 na madadaling digit';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'Pipili ang laro ng 4 na katamtamang digit';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'Pipili ang laro ng 4 na mas matataas na digit';
+
+  @override
+  String get gameChoosesFourDigitsHard =>
+      'Pipili ang laro ng 4 na mahihirap na digit';
 
   @override
   String get solveAgain => 'Sagutan ulit';
@@ -32,10 +60,10 @@ class AppLocalizationsFil extends AppLocalizations {
   String get chooseAnother => 'Pumili ng iba';
 
   @override
-  String get account => 'Kuwenta';
+  String get account => 'Account';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'Email: ';
 
   @override
   String get language => 'Wika';
@@ -57,18 +85,18 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Layunin: gamitin ang 4 na digit, sa eksaktong pagkakasunod-sunod nila, upang makabuo ng pagkakapantay (equality). Narito ang mga digit: 2 3 3 3.';
+      'Layunin: gamitin ang 4 na digit, palaging ayon sa pagkakasunod-sunod ng paglabas nito, upang makabuo ng equation. Dito, ang mga digit ay 2 3 3 3.';
 
   @override
   String get example => 'Halimbawa:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'Parehong 6 ang magkabilang panig, kaya tama ang equality.';
+      'Parehong 6 ang sagot sa magkabilang panig, kaya tama ang equation.';
 
   @override
   String get tutorialStep1 =>
-      '• I-drag ang mga pansit mula sa plato papunta sa mga patlang sa pagitan ng mga digit.';
+      '• I-drag ang mga noodle mula sa plato papunta sa mga puwang sa pagitan ng mga digit.';
 
   @override
   String get tutorialStep2 =>
@@ -76,18 +104,18 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• Upang mag-alis ng pansit mula sa sopas, i-drag ito palabas.';
+      '• Para mag-alis ng noodle sa sabaw, i-drag ito palabas.';
 
   @override
   String get tutorialStep4 =>
-      '• Kapag sa tingin mo ay tama na, i-tap ang I-verify.';
+      '• Kapag sa tingin mo ay tama na, i-tap ang Suriin.';
 
   @override
   String get tutorialStep5 =>
-      '• Walang oras at walang puntos dito: huwag mag-atubiling mag-eksperimento.';
+      '• Walang oras o puntos dito: malaya kang mag-eksperimento.';
 
   @override
-  String get showExampleInSoup => 'Ipakita ang halimbawa sa sopas';
+  String get showExampleInSoup => 'Tingnan ang halimbawa sa sabaw';
 
   @override
   String get understood => 'Naintindihan ko';
@@ -129,8 +157,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get educational => 'Pang-edukasyon';
 
   @override
-  String get tutorialStepByStep =>
-      'Tutorial na may hakbang-hakbang na halimbawa';
+  String get tutorialStepByStep => 'Tutorial na may sunod-sunod na halimbawa';
 
   @override
   String get specific => 'Partikular';
@@ -190,21 +217,21 @@ class AppLocalizationsFil extends AppLocalizations {
   String get preview => 'Preview';
 
   @override
-  String get previewTitle => 'Handa na ang sopas ng mga kwenta!';
+  String get previewTitle => 'Handa na ang sabaw ng numero!';
 
   @override
   String get previewDescription =>
-      'Isa itong pagpapakita ng napiling tipograpiya.';
+      'Ito ay isang pagpapakita ng napiling tipograpiya.';
 
   @override
   String get appColors => 'Mga kulay ng app';
 
   @override
-  String get chooseSeedColor => 'Pumili ng base color';
+  String get chooseSeedColor => 'Pumili ng pangunahing kulay';
 
   @override
   String get seedColorDescription =>
-      'Gagamitin ang napiling kulay upang mabuo ang color palette ng app.';
+      'Ang napiling kulay ay gagamitin upang mabuo ang paleta ng kulay ng app.';
 
   @override
   String selectedColor(Object color) {
@@ -212,7 +239,7 @@ class AppLocalizationsFil extends AppLocalizations {
   }
 
   @override
-  String get custom => 'Custom';
+  String get custom => 'Pasadya';
 
   @override
   String get disableMusic => 'I-off ang musika';
@@ -224,10 +251,10 @@ class AppLocalizationsFil extends AppLocalizations {
   String get restoreDefaultSettings => 'Ibalik sa default na mga setting';
 
   @override
-  String get appTitle => 'Sopas ng Kwenta';
+  String get appTitle => 'Sabaw ng Numero';
 
   @override
-  String get levelPageTitle => 'Piliin ang antas';
+  String get levelPageTitle => 'Pumili ng antas';
 
   @override
   String get levelEasy => 'Madali';
@@ -236,7 +263,7 @@ class AppLocalizationsFil extends AppLocalizations {
   String get levelMedium => 'Katamtaman';
 
   @override
-  String get levelAdvanced => 'Advanced';
+  String get levelAdvanced => 'Mas Mataas';
 
   @override
   String get levelHard => 'Mahirap';
@@ -246,46 +273,46 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Layunin: bumuo ng equality gamit ang 4 na digit sa pagkakasunod-sunod na lumalabas ang mga ito. Halimbawa: 3 × 2 = 3 + 3.';
+      'Layunin: bumuo ng equation gamit ang 4 na digit ayon sa pagkakasunod-sunod ng paglabas nito. Halimbawa: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• I-drag ang mga pansit mula sa plato papunta sa sopas — bago, pagkatapos, o sa pagitan ng mga digit.';
+      '• I-drag ang mga noodle mula sa plato papunta sa sabaw—bago, pagkatapos, o sa pagitan ng mga digit.';
 
   @override
   String get helpRule2 =>
-      '• Upang mag-alis ng pansit, i-drag ito palabas ng sopas.';
+      '• Para mag-alis ng noodle, i-drag ito palabas ng sabaw.';
 
   @override
   String get helpRule3 =>
-      '• Maaari kang gumamit ng hanggang 9 na simbolo sa kabuuan, kasama ang mga panaklong at ang = sign.';
+      '• Maaari kang gumamit ng hanggang 9 na simbolo sa kabuuan, kasama ang mga panaklong at ang tandang =.';
 
   @override
   String get helpRule4 =>
-      '• Ang dalawang digit na magkatabi ay hindi bumubuo ng mas malaking numero: kailangan ng operator sa pagitan nila.';
+      '• Ang dalawang magkatabing digit ay hindi bumubuo ng mas malaking numero: kailangan ng operator sa pagitan ng mga ito.';
 
   @override
   String get helpRule5 =>
-      '• Sa mga antas na Madali at Katamtaman, ang dalawang magkasunod na × (× ×) ay katumbas ng exponent (power).';
+      '• Sa Madali at Katamtamang antas, ang dalawang magkasunod na × (× ×) ay katumbas ng exponent.';
 
   @override
   String get helpRule6 =>
-      '• Sa labas ng antas na Madali, hindi pinapayagan ang division at mga hindi buumbilang (non-integer) na sagot.';
+      '• Maliban sa Madaling antas, hindi pinapayagan ang paghahati (division) at mga resultang hindi buong numero.';
 
   @override
-  String get helpTimeAndPoints => 'Oras at mga puntos';
+  String get helpTimeAndPoints => 'Oras at puntos';
 
   @override
   String get helpTimeRule1 =>
-      '• Mayroon kang 30 segundo. I-tap ang I-verify upang subukan.';
+      '• Mayroon kang 30 segundo. I-tap ang Suriin upang subukan.';
 
   @override
   String get helpTimeRule2 =>
-      '• Kapag naubos ang oras, mawawalan ka ng 10 puntos at magre-reset ang timer.';
+      '• Kapag naubos ang oras, mababawasan ka ng 10 puntos at magsisimula ulit ang orasan.';
 
   @override
   String get helpTimeRule3 =>
-      '• May puntos ang bawat simbolo sa sopas: + − × ÷, floor at ceiling ay 10 puntos; exponent (× ×), roots ay 20 puntos; ! at modulo ay 30 puntos. Walang puntos ang mga panaklong.';
+      '• Ang bawat simbolo sa sabaw ay may puntos: ang + − × ÷ floor at ceiling ay 10 puntos; ang exponent (× ×) at mga root ay 20 puntos; ang ! at modulo ay 30 puntos. Walang puntos ang mga panaklong.';
 
   @override
   String get helpUnderstood => 'Naintindihan ko';
@@ -294,20 +321,20 @@ class AppLocalizationsFil extends AppLocalizations {
   String get digitsPageTitle => 'Piliin ang 4 na digit';
 
   @override
-  String get digitsPageStart => 'Magsimula';
+  String get digitsPageStart => 'Simulan';
 
   @override
-  String get errorNoEquals => 'KulAng ng = sign';
+  String get errorNoEquals => 'Kulang ng tandang =';
 
   @override
-  String get errorManyEquals => 'Gumamit lamang ng isang = sign';
+  String get errorManyEquals => 'Isang tandang = lang ang gamitin';
 
   @override
   String get errorEmptySide => 'Dapat may laman ang magkabilang panig ng =';
 
   @override
   String get errorMissingOperator =>
-      'May kulang na operator sa pagitan ng dalawang numero';
+      'Kulang ng operator sa pagitan ng dalawang numero';
 
   @override
   String get errorBadSyntax =>
@@ -318,25 +345,25 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get errorNonIntegerDivision =>
-      'Hindi pinapayagan ang hindi buumbilang na division sa antas na ito';
+      'Hindi pinapayagan sa antas na ito ang paghahating may butal';
 
   @override
   String get errorNotInteger =>
-      'Hindi pinapayagan ang hindi buumbilang na sagot sa antas na ito';
+      'Hindi pinapayagan sa antas na ito ang resultang hindi buong numero';
 
   @override
   String get errorBadFactorial =>
-      'Para lamang sa mga hindi negatibong buumbilang ang factorial';
+      'Ang factorial ay para lamang sa mga hindi negatibong buong numero';
 
   @override
-  String get errorUndefined => 'Walang wastong resulta ang kwentang ito';
+  String get errorUndefined => 'Walang wastong sagot ang kalkulasyong ito';
 
   @override
   String get skipNumberTitle => 'Laktawan ang numerong ito?';
 
   @override
   String skipNumberMessage(int points) {
-    return 'Mawawalan ka ng $points puntos at makakakuha ng ibang numero.';
+    return 'Mababawasan ka ng $points puntos at makakakuha ka ng ibang numero.';
   }
 
   @override
@@ -360,27 +387,27 @@ class AppLocalizationsFil extends AppLocalizations {
   String get wellDone => 'Magaling!';
 
   @override
-  String get correctEquality => 'Nakabuo ka ng tamang equality.';
+  String get correctEquality => 'Nakabuo ka ng tamang equation.';
 
   @override
   String get correctTitle => 'Tama!';
 
   @override
   String correctScoreMessage(int points) {
-    return 'Tama ang equality. +$points puntos';
+    return 'Tama ang equation. +$points puntos';
   }
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'Hanggang $maxOperators operator lang sa sopas';
+    return 'Limitado lang sa $maxOperators operator sa sabaw';
   }
 
   @override
-  String get differentSides => 'Magkaiba ang magkabilang panig';
+  String get differentSides => 'Magkaiba ang dalawang panig';
 
   @override
   String noodlePlate(int usedCount, int maxOperators) {
-    return 'Plato ng pansit: i-drag sa sopas ($usedCount/$maxOperators)';
+    return 'Plato ng noodle: i-drag sa sabaw ($usedCount/$maxOperators)';
   }
 
   @override
@@ -400,10 +427,10 @@ class AppLocalizationsFil extends AppLocalizations {
   String get explanation => 'Paliwanag';
 
   @override
-  String get clear => 'I-clear';
+  String get clear => 'Burahin';
 
   @override
-  String get verify => 'I-verify';
+  String get verify => 'Suriin';
 
   @override
   String skipWithPenalty(int points) {

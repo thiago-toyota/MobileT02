@@ -9,7 +9,7 @@ class AppLocalizationsPl extends AppLocalizations {
   AppLocalizationsPl([String locale = 'pl']) : super(locale);
 
   @override
-  String get loadingSoup => 'Przygotowuję zupę...';
+  String get loadingSoup => 'Przygotowywanie zupy...';
 
   @override
   String get loadError => 'Nie udało się wczytać rozwiązanych liczb.';
@@ -24,6 +24,30 @@ class AppLocalizationsPl extends AppLocalizations {
   String alreadySolvedMessage(String digits) {
     return 'Liczba $digits została już rozwiązana. Chcesz rozwiązać ją ponownie?';
   }
+
+  @override
+  String get randomEasy => 'Losowy – Łatwy';
+
+  @override
+  String get randomMedium => 'Losowy – Średni';
+
+  @override
+  String get randomAdvanced => 'Losowy – Zaawansowany';
+
+  @override
+  String get randomHard => 'Losowy – Trudny';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Gra losuje 4 łatwe cyfry';
+
+  @override
+  String get gameChoosesFourDigitsMedium => 'Gra losuje 4 średnie cyfry';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced => 'Gra losuje 4 zaawansowane cyfry';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Gra losuje 4 trudne cyfry';
 
   @override
   String get solveAgain => 'Rozwiąż ponownie';
@@ -53,11 +77,11 @@ class AppLocalizationsPl extends AppLocalizations {
   String get backgroundMusic => 'Muzyka w tle';
 
   @override
-  String get tutorialWelcome => 'Witamy w samouczku';
+  String get tutorialWelcome => 'Witaj w samouczku';
 
   @override
   String get tutorialObjective =>
-      'Cel: użyj 4 cyfr, zawsze w kolejności ich występowania, aby ułożyć równość. Tutaj cyfry to 2 3 3 3.';
+      'Cel: użyj 4 cyfr, zawsze w kolejności, w jakiej występują, aby ułożyć równość. Tutaj cyfry to 2 3 3 3.';
 
   @override
   String get example => 'Przykład:';
@@ -68,30 +92,30 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get tutorialStep1 =>
-      '• Przeciągnij makarony z talerza na miejsca między cyframi.';
+      '• Przeciągnij makaron z talerza w miejsca między cyframi.';
 
   @override
   String get tutorialStep2 => '• Umieść znak = oraz operatory: 2 ? 3 ? 3 ? 3.';
 
   @override
   String get tutorialStep3 =>
-      '• Aby usunąć makaron z zupy, przeciągnij go na zewnątrz.';
+      '• Aby wyjąć makaron z zupy, przeciągnij go na zewnątrz.';
 
   @override
   String get tutorialStep4 => '• Gdy uznasz, że jest dobrze, stuknij Sprawdź.';
 
   @override
   String get tutorialStep5 =>
-      '• Nie ma tu limitu czasu ani punktów: śmiało eksperymentuj.';
+      '• Nie ma tu czasu ani punktów: śmiało eksperymentuj.';
 
   @override
-  String get showExampleInSoup => 'Pokaż przykład w zupie';
+  String get showExampleInSoup => 'Zobacz przykład w zupie';
 
   @override
   String get understood => 'Rozumiem';
 
   @override
-  String get chickenBroth => 'Bulion z kurczaka';
+  String get chickenBroth => 'Rosół z kurczaka';
 
   @override
   String get blue => 'Niebieski';
@@ -130,10 +154,10 @@ class AppLocalizationsPl extends AppLocalizations {
   String get tutorialStepByStep => 'Samouczek z przykładem krok po kroku';
 
   @override
-  String get specific => 'Własny';
+  String get specific => 'Konkretny';
 
   @override
-  String get chooseFourDigits => 'Ty wybierasz 4 cyfry';
+  String get chooseFourDigits => 'Wybierasz 4 cyfry';
 
   @override
   String get random => 'Losowy';
@@ -178,7 +202,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get large => 'Duży';
 
   @override
-  String get fontFamily => 'Krój pisma';
+  String get fontFamily => 'Rodzina czcionek';
 
   @override
   String get font => 'Czcionka';
@@ -187,7 +211,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get preview => 'Podgląd';
 
   @override
-  String get previewTitle => 'Zupa rachunkowa jest gotowa!';
+  String get previewTitle => 'Zupa rachunków jest gotowa!';
 
   @override
   String get previewDescription => 'To jest podgląd wybranej typografii.';
@@ -220,7 +244,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get restoreDefaultSettings => 'Przywróć ustawienia domyślne';
 
   @override
-  String get appTitle => 'Zupa Rachunkowa';
+  String get appTitle => 'Zupa Rachunków';
 
   @override
   String get levelPageTitle => 'Wybierz poziom';
@@ -242,14 +266,14 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get helpObjective =>
-      'Cel: ułóż równość, używając 4 cyfr w kolejności ich występowania. Przykład: 3 × 2 = 3 + 3.';
+      'Cel: ułóż równość, używając 4 cyfr w kolejności, w jakiej występują. Przykład: 3 × 2 = 3 + 3.';
 
   @override
   String get helpRule1 =>
-      '• Przeciągnij makarony z talerza do zupy — przed cyframi, po nich lub między nimi.';
+      '• Przeciągnij makaron z talerza do zupy – przed cyframi, po nich lub między nimi.';
 
   @override
-  String get helpRule2 => '• Aby usunąć makaron, przeciągnij go poza zupę.';
+  String get helpRule2 => '• Aby wyjąć makaron, przeciągnij go poza zupę.';
 
   @override
   String get helpRule3 =>
@@ -257,15 +281,15 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get helpRule4 =>
-      '• Dwie cyfry obok siebie nie tworzą większej liczby: między nimi musi być operator.';
+      '• Dwie cyfry obok siebie nie tworzą większej liczby: między nimi musi znaleźć się operator.';
 
   @override
   String get helpRule5 =>
-      '• Na poziomach Łatwym i Średnim dwa znaki × pod rząd (× ×) oznaczają potęgowanie.';
+      '• Na poziomach Łatwym i Średnim dwa × pod rząd (× ×) oznaczają potęgowanie.';
 
   @override
   String get helpRule6 =>
-      '• Poza poziomem Łatwym dzielenie i wyniki niecałkowite są niedozwolone.';
+      '• Poza poziomem Łatwym dzielenie oraz wyniki niebędące liczbami całkowitymi są niedozwolone.';
 
   @override
   String get helpTimeAndPoints => 'Czas i punkty';
@@ -276,11 +300,11 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get helpTimeRule2 =>
-      '• Gdy czas się skończy, tracisz 10 punktów, a licznik uruchamia się ponownie.';
+      '• Jeśli czas się skończy, tracisz 10 punktów, a zegar rusza od nowa.';
 
   @override
   String get helpTimeRule3 =>
-      '• Każdy symbol w zupie daje punkty: + − × ÷, podłoga i sufit dają 10 pkt; potęga (× ×) i pierwiastki dają 20 pkt; ! oraz modulo dają 30 pkt. Nawiasy nie dają punktów.';
+      '• Każdy symbol w zupie daje punkty: + − × ÷ podłoga i sufit dają 10; potęga (× ×) i pierwiastki dają 20; ! oraz modulo dają 30. Nawiasy nie dają punktów.';
 
   @override
   String get helpUnderstood => 'Rozumiem';
@@ -316,11 +340,11 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get errorNotInteger =>
-      'Wynik niecałkowity jest niedozwolony na tym poziomie';
+      'Wynik niebędący liczbą całkowitą jest niedozwolony na tym poziomie';
 
   @override
   String get errorBadFactorial =>
-      'Silnia działa tylko dla liczb całkowitych nieujemnych';
+      'Silnia dotyczy tylko nieujemnych liczb całkowitych';
 
   @override
   String get errorUndefined => 'To działanie nie ma prawidłowego wyniku';
@@ -330,7 +354,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String skipNumberMessage(int points) {
-    return 'Tracisz $points pkt i otrzymujesz kolejną liczbę.';
+    return 'Tracisz $points punktów i otrzymujesz inną liczbę.';
   }
 
   @override
@@ -341,7 +365,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String timeoutMessage(int points) {
-    return 'Koniec czasu: -$points pkt';
+    return 'Koniec czasu: -$points punktów';
   }
 
   @override
@@ -354,19 +378,19 @@ class AppLocalizationsPl extends AppLocalizations {
   String get wellDone => 'Świetna robota!';
 
   @override
-  String get correctEquality => 'Równość jest prawidłowa.';
+  String get correctEquality => 'Ułożono prawidłową równość.';
 
   @override
   String get correctTitle => 'Brawo!';
 
   @override
   String correctScoreMessage(int points) {
-    return 'Równość jest prawidłowa. +$points pkt';
+    return 'Równość jest prawidłowa. +$points punktów';
   }
 
   @override
   String operatorLimitMessage(int maxOperators) {
-    return 'Limit w zupie: maks. $maxOperators operatorów';
+    return 'Limit $maxOperators operatorów w zupie';
   }
 
   @override
@@ -378,7 +402,7 @@ class AppLocalizationsPl extends AppLocalizations {
   }
 
   @override
-  String get backToStart => 'Wróć na początek';
+  String get backToStart => 'Powrót na początek';
 
   @override
   String timeRemaining(int seconds) {
@@ -401,7 +425,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String skipWithPenalty(int points) {
-    return 'Pomiń (-$points pkt)';
+    return 'Pomiń (-$points punktów)';
   }
 
   @override

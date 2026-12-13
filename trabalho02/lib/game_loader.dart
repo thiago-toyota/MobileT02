@@ -34,22 +34,21 @@ class _GameLoaderState extends ConsumerState<GameLoader> {
   }
 
   Future<void> _prepare() async {
-    if (ref.read(modeProvider) != GameMode.random) return;
+    final mode = ref.read(modeProvider);
+    if (!mode.isRandom) return;
 
     // 1) Lê os números já resolvidos.
-    //await ref.read(solvedProvider.notifier).load();
     await Future.wait([
-    ref.read(solvedProvider.notifier).load(),
-    Future<void>.delayed(const Duration(seconds: 1)),
-  ]);
+      ref.read(solvedProvider.notifier).load(),
+      Future<void>.delayed(const Duration(seconds: 1)),
+    ]);
 
-    // 2) Se ainda não há número (acabou de escolher o nível) ou o número
-    //    guardado já foi resolvido, sorteia um novo. Se o jogador só
-    //    recarregou a página no meio de uma partida, o número continua o mesmo.
+    // 2) Se ainda não há número ou já foi resolvido, sorteia respeitando o modo.
     final digits = ref.read(digitsProvider);
     final solved = ref.read(solvedProvider);
     if (digits.length != 4 || solved.contains(digits)) {
-      ref.read(digitsProvider.notifier).set(pickUnsolvedDigits(solved));
+      final nextDigits = await pickDigitsForMode(mode, solved);
+      ref.read(digitsProvider.notifier).set(nextDigits);
     }
   }
 

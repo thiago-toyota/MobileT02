@@ -26,6 +26,34 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get randomEasy => 'Aleatório - Fácil';
+
+  @override
+  String get randomMedium => 'Aleatório - Médio';
+
+  @override
+  String get randomAdvanced => 'Aleatório - Avançado';
+
+  @override
+  String get randomHard => 'Aleatório - Difícil';
+
+  @override
+  String get gameChoosesFourDigitsEasy =>
+      'O jogo sorteia os 4 algarismos fáceis';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'O jogo sorteia os 4 algarismos intermediários';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'O jogo sorteia os 4 algarismos avançados';
+
+  @override
+  String get gameChoosesFourDigitsHard =>
+      'O jogo sorteia os 4 algarismos difíceis';
+
+  @override
   String get solveAgain => 'Resolver de novo';
 
   @override

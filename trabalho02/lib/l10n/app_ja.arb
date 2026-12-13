@@ -5,7 +5,7 @@
   "loadError": "解いた数字を読み込めませんでした。",
   "tryAgain": "再試行",
   "alreadySolvedTitle": "この数字はすでに解いています",
-  "alreadySolvedMessage": "数字 {digits} はすでに解いています。もう一度解きますか？",
+  "alreadySolvedMessage": "{digits} はすでに解いています。もう一度解きますか？",
   "@alreadySolvedMessage": {
     "placeholders": {
       "digits": {
@@ -13,24 +13,32 @@
       }
     }
   },
+  "randomEasy": "ランダム - かんたん",
+  "randomMedium": "ランダム - ふつう",
+  "randomAdvanced": "ランダム - 上級",
+  "randomHard": "ランダム - むずかしい",
+  "gameChoosesFourDigitsEasy": "かんたんな4つの数字をゲームが選びます",
+  "gameChoosesFourDigitsMedium": "ふつうの4つの数字をゲームが選びます",
+  "gameChoosesFourDigitsAdvanced": "上級の4つの数字をゲームが選びます",
+  "gameChoosesFourDigitsHard": "むずかしい4つの数字をゲームが選びます",
   "solveAgain": "もう一度解く",
   "chooseAnother": "別の数字を選ぶ",
   "account": "アカウント",
-  "email": "メール:",
+  "email": "メール: ",
   "language": "言語", 
   "logout": "ログアウト",
   "systemLanguage": "システムの言語",
   "music": "音楽",
   "backgroundMusic": "BGM",
   "tutorialWelcome": "チュートリアルへようこそ",
-  "tutorialObjective": "目標：4つの数字を並んでいる順番のまま使って等式を作ること。今回の数字は 2 3 3 3 です。",
-  "example": "例：",
-  "tutorialEqualityCorrect": "両辺とも6になるので、この等式は正しいです。",
-  "tutorialStep1": "• 皿から麺（ヌードル）をドラッグして、数字の間のスペースに置きます。",
-  "tutorialStep2": "• = と演算子を配置します：2 ? 3 ? 3 ? 3。",
-  "tutorialStep3": "• スープから麺を取り除くには、外へドラッグします。",
+  "tutorialObjective": "目標: 4つの数字を並んでいる順番のまま使って、等式を作りましょう。ここでは数字は 2 3 3 3 です。",
+  "example": "例:",
+  "tutorialEqualityCorrect": "両辺とも6になるので、等式は正しいです。",
+  "tutorialStep1": "• お皿から具材（ヌードル）をドラッグして、数字の間のスペースに置きます。",
+  "tutorialStep2": "• = と演算子を置きます: 2 ? 3 ? 3 ? 3。",
+  "tutorialStep3": "• スープから具材を取り除くには、外へドラッグします。",
   "tutorialStep4": "• 正しいと思ったら「確認」をタップします。",
-  "tutorialStep5": "• ここでは制限時間やポイントはありません：自由に試してみてください。",
+  "tutorialStep5": "• ここでは時間制限もスコアもありません。自由に試してみてください。",
   "showExampleInSoup": "スープで例を見る",
   "understood": "わかった",
   "chickenBroth": "チキンスープ",
@@ -47,12 +55,12 @@
   "educational": "学習モード",
   "tutorialStepByStep": "ステップごとの例付きチュートリアル",
   "specific": "指定",
-  "chooseFourDigits": "4つの数字を自分で選ぶ",
+  "chooseFourDigits": "4つの数字を自分で選びます",
   "random": "ランダム",
-  "gameChoosesFourDigits": "ゲームが4つの数字を選ぶ",
+  "gameChoosesFourDigits": "4つの数字をゲームが選びます",
   "close": "閉じる",
   "settings": "設定",
-  "appearance": "外観",
+  "appearance": "表示",
   "appTheme": "アプリテーマ",
   "system": "システム",
   "light": "ライト",
@@ -66,11 +74,11 @@
   "font": "フォント",
   "preview": "プレビュー",
   "previewTitle": "計算スープの準備ができました！",
-  "previewDescription": "選択したフォントの表示サンプルです。",
+  "previewDescription": "選択したタイポグラフィのプレビューです。",
   "appColors": "アプリのカラー",
   "chooseSeedColor": "ベースカラーを選択",
-  "seedColorDescription": "選択した色を使ってアプリのカラーパレットを作成します。",
-  "selectedColor": "選択した色：{color}",
+  "seedColorDescription": "選択した色をもとにアプリのカラーパレットが作成されます。",
+  "selectedColor": "選択した色: {color}",
   "@selectedColor": {
     "placeholders": {
       "color": {}
@@ -80,15 +88,6 @@
   "disableMusic": "音楽をオフにする",
   "enableMusic": "音楽をオンにする",
   "restoreDefaultSettings": "デフォルト設定に戻す",
-  "@@locale": "ja",
-  "close": "閉じる",
-  "chooseMode": "モードを選択",
-  "educational": "学習モード",
-  "tutorialStepByStep": "ステップごとの例付きチュートリアル",
-  "specific": "指定",
-  "chooseFourDigits": "4つの数字を自分で選ぶ",
-  "random": "ランダム",
-  "gameChoosesFourDigits": "ゲームが4つの数字を選ぶ",
   "appTitle": "計算スープ",
   "levelPageTitle": "レベルを選択",
   "levelEasy": "かんたん",
@@ -96,33 +95,33 @@
   "levelAdvanced": "上級",
   "levelHard": "むずかしい",
   "helpTitle": "遊び方",
-  "helpObjective": "目標：4つの数字を並んでいる順番のまま使って等式を作ること。例：3 × 2 = 3 + 3。",
-  "helpRule1": "• 皿から麺をドラッグしてスープに入れます（数字の前・後ろ・間のいずれか）。",
-  "helpRule2": "• 麺を取り除くには、スープの外へドラッグします。",
-  "helpRule3": "• 括弧や = 記号を含め、合計で最大9個の記号を使えます。",
-  "helpRule4": "• 隣り合う2つの数字は大きな数になりません：間に演算子が必要です。",
-  "helpRule5": "• かんたん・ふつうレベルでは、連続する2つの ×（× ×）はべき乗として扱われます。",
-  "helpRule6": "• かんたんレベル以外では、割り算および整数にならない結果は許可されません。",
-  "helpTimeAndPoints": "時間とポイント",
+  "helpObjective": "目標: 4つの数字を並んでいる順番で使って等式を作ります。例: 3 × 2 = 3 + 3。",
+  "helpRule1": "• お皿から具材をドラッグしてスープに入れます（数字の前・後ろ・間のいずれか）。",
+  "helpRule2": "• 具材を取り除くには、スープの外へドラッグします。",
+  "helpRule3": "• 括弧と = を含め、合計で最大9個まで記号を使えます。",
+  "helpRule4": "• 隣り合った2つの数字をつなげて大きな数にはできません。間に演算子が必要です。",
+  "helpRule5": "• 「かんたん」と「ふつう」レベルでは、× を2つ続けた（× ×）ものは累乗として扱われます。",
+  "helpRule6": "• 「かんたん」以外のレベルでは、割り算や整数以外の結果は許可されません。",
+  "helpTimeAndPoints": "制限時間とスコア",
   "helpTimeRule1": "• 制限時間は30秒です。「確認」をタップして判定します。",
   "helpTimeRule2": "• 時間切れになると10ポイント減点され、タイマーがリセットされます。",
-  "helpTimeRule3": "• スープ内の各記号にはポイントがあります：+ − × ÷、切り捨て（floor）・切り上げ（ceiling）は10ポイント；べき乗（× ×）・累乗根は20ポイント；! と剰余（モジュロ）は30ポイントです。括弧にポイントはありません。",
+  "helpTimeRule3": "• スープ内の各記号にはポイントがあります: + − × ÷ 床関数・天井関数は10点、累乗（× ×）・累乗根は20点、! と剰余は30点です。括弧は0点です。",
   "helpUnderstood": "わかった",
   "digitsPageTitle": "4つの数字を選択",
   "digitsPageStart": "スタート",
-  "errorNoEquals": "= 記号がありません",
-  "errorManyEquals": "= 記号は1つだけ使ってください",
-  "errorEmptySide": "= の両側に式が必要です",
+  "errorNoEquals": "= がありません",
+  "errorManyEquals": "= は1つだけ使ってください",
+  "errorEmptySide": "= の両辺に何か入力する必要があります",
   "errorMissingOperator": "2つの数字の間に演算子がありません",
   "errorBadSyntax": "無効な式です（演算子と括弧を確認してください）",
   "errorDivisionByZero": "0で割ることはできません",
-  "errorNonIntegerDivision": "このレベルでは整数にならない割り算は許可されていません",
-  "errorNotInteger": "このレベルでは整数にならない結果は許可されていません",
-  "errorBadFactorial": "階乗は非負の整数にのみ有効です",
+  "errorNonIntegerDivision": "このレベルでは整数にならない割り算は許可されません",
+  "errorNotInteger": "このレベルでは整数以外の結果は許可されません",
+  "errorBadFactorial": "階乗は0以上の整数にのみ適用されます",
   "errorUndefined": "この計算には有効な結果がありません",
 
   "skipNumberTitle": "この数字をスキップしますか？",
-  "skipNumberMessage": "{points} ポイント失い、別の数字が出題されます。",
+  "skipNumberMessage": "{points} ポイント減点され、別の数字が出題されます。",
   "@skipNumberMessage": {
     "placeholders": {
       "points": {
@@ -133,7 +132,7 @@
 
   "cancel": "キャンセル",
   "skip": "スキップ",
-  "timeoutMessage": "時間切れ：-{points} ポイント",
+  "timeoutMessage": "時間切れ: -{points} ポイント",
   "@timeoutMessage": {
     "placeholders": {
       "points": {
@@ -156,7 +155,7 @@
     }
   },
 
-  "operatorLimitMessage": "スープ内の演算子は最大 {maxOperators} 個までです",
+  "operatorLimitMessage": "スープに入れられる演算子は最大 {maxOperators} 個です",
   "@operatorLimitMessage": {
     "placeholders": {
       "maxOperators": {
@@ -166,7 +165,7 @@
   },
 
   "differentSides": "両辺の値が異なります",
-  "noodlePlate": "麺の皿：スープへドラッグ（{usedCount}/{maxOperators}）",
+  "noodlePlate": "具材プレート: スープへドラッグ（{usedCount}/{maxOperators}）",
   "@noodlePlate": {
     "placeholders": {
       "usedCount": {
@@ -179,8 +178,7 @@
   },
 
   "backToStart": "最初に戻る",
-  "educational": "学習モード",
-  "timeRemaining": "残り時間：{seconds}",
+  "timeRemaining": "残り時間: {seconds}",
   "@timeRemaining": {
     "placeholders": {
       "seconds": {
@@ -188,7 +186,7 @@
       }
     }
   },
-  "score": "スコア：{points}",
+  "score": "スコア: {points}",
   "@score": {
     "placeholders": {
       "points": {

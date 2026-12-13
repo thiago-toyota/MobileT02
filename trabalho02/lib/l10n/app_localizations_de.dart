@@ -22,11 +22,37 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String alreadySolvedMessage(String digits) {
-    return 'Du hast die Zahl $digits bereits gelöst. Noch einmal lösen?';
+    return 'Du hast die Zahl $digits bereits gelöst. Möchtest du sie noch einmal lösen?';
   }
 
   @override
-  String get solveAgain => 'Noch einmal lösen';
+  String get randomEasy => 'Zufällig – Leicht';
+
+  @override
+  String get randomMedium => 'Zufällig – Mittel';
+
+  @override
+  String get randomAdvanced => 'Zufällig – Fortgeschritten';
+
+  @override
+  String get randomHard => 'Zufällig – Schwer';
+
+  @override
+  String get gameChoosesFourDigitsEasy => 'Das Spiel wählt 4 leichte Ziffern';
+
+  @override
+  String get gameChoosesFourDigitsMedium =>
+      'Das Spiel wählt 4 mittlere Ziffern';
+
+  @override
+  String get gameChoosesFourDigitsAdvanced =>
+      'Das Spiel wählt 4 fortgeschrittene Ziffern';
+
+  @override
+  String get gameChoosesFourDigitsHard => 'Das Spiel wählt 4 schwere Ziffern';
+
+  @override
+  String get solveAgain => 'Erneut lösen';
 
   @override
   String get chooseAnother => 'Andere wählen';
@@ -35,7 +61,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get account => 'Konto';
 
   @override
-  String get email => 'E-mail: ';
+  String get email => 'E-Mail: ';
 
   @override
   String get language => 'Sprache';
@@ -57,14 +83,14 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get tutorialObjective =>
-      'Ziel: Verwende die 4 Ziffern genau in der angegebenen Reihenfolge, um eine Gleichung zu bilden. Hier sind die Ziffern 2 3 3 3.';
+      'Ziel: Verwende die 4 Ziffern genau in der Reihenfolge, in der sie erscheinen, um eine Gleichung zu bilden. Hier sind die Ziffern 2 3 3 3.';
 
   @override
   String get example => 'Beispiel:';
 
   @override
   String get tutorialEqualityCorrect =>
-      'Beide Seiten ergeben 6, daher ist die Gleichung richtig.';
+      'Beide Seiten ergeben 6, also ist die Gleichung richtig.';
 
   @override
   String get tutorialStep1 =>
@@ -76,7 +102,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get tutorialStep3 =>
-      '• Um eine Nudel aus der Suppe zu nehmen, ziehe sie nach draußen.';
+      '• Um eine Nudel aus der Suppe zu entfernen, ziehe sie nach draußen.';
 
   @override
   String get tutorialStep4 =>
@@ -84,10 +110,10 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get tutorialStep5 =>
-      '• Hier gibt es weder Zeitlimit noch Punkte: Probier es einfach aus.';
+      '• Hier gibt es weder Zeit noch Punkte: Probier es in aller Ruhe aus.';
 
   @override
-  String get showExampleInSoup => 'Beispiel in der Suppe zeigen';
+  String get showExampleInSoup => 'Beispiel in der Suppe anzeigen';
 
   @override
   String get understood => 'Verstanden';
@@ -117,10 +143,10 @@ class AppLocalizationsDe extends AppLocalizations {
   String get brown => 'Braun';
 
   @override
-  String get blueGrey => 'Blaugrau';
+  String get blueGrey => 'Blauschwarz / Blaugrau';
 
   @override
-  String get pink => 'Rosa';
+  String get pink => 'Pink';
 
   @override
   String get chooseMode => 'Modus wählen';
@@ -151,7 +177,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get settings => 'Einstellungen';
 
   @override
-  String get appearance => 'Darstellung';
+  String get appearance => 'Erscheinungsbild';
 
   @override
   String get appTheme => 'App-Design';
@@ -194,13 +220,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get previewDescription =>
-      'Dies ist eine Vorschau der ausgewählten Schriftart.';
+      'Dies ist eine Vorschau der ausgewählten Typografie.';
 
   @override
   String get appColors => 'App-Farben';
 
   @override
-  String get chooseSeedColor => 'Grundfarbe wählen';
+  String get chooseSeedColor => 'Wähle eine Grundfarbe';
 
   @override
   String get seedColorDescription =>
@@ -254,19 +280,19 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get helpRule2 =>
-      '• Um eine Nudel zu entfernen, ziehe sie aus der Suppe.';
+      '• Um eine Nudel zu entfernen, ziehe sie aus der Suppe heraus.';
 
   @override
   String get helpRule3 =>
-      '• Du kannst insgesamt bis zu 9 Symbole verwenden, einschließlich Klammern und dem =-Zeichen.';
+      '• Du kannst insgesamt bis zu 9 Symbole verwenden, einschließlich Klammern und des =-Zeichens.';
 
   @override
   String get helpRule4 =>
-      '• Zwei Ziffern nebeneinander bilden keine größere Zahl: Dazwischen muss ein Operator stehen.';
+      '• Zwei Ziffern nebeneinander bilden keine größere Zahl; dazwischen muss ein Operator stehen.';
 
   @override
   String get helpRule5 =>
-      '• Auf den Stufen Leicht und Mittel zählen zwei aufeinanderfolgende × (× ×) als Potenz.';
+      '• Auf den Stufen Leicht und Mittel gelten zwei aufeinanderfolgende × (× ×) als Potenz.';
 
   @override
   String get helpRule6 =>
@@ -277,15 +303,15 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get helpTimeRule1 =>
-      '• Du hast 30 Sekunden. Tippe auf Prüfen, um zu testen.';
+      '• Du hast 30 Sekunden. Tippe auf Prüfen zum Testen.';
 
   @override
   String get helpTimeRule2 =>
-      '• Wenn die Zeit abläuft, verlierst du 10 Punkte und der Timer startet neu.';
+      '• Wenn die Zeit abläuft, verlierst du 10 Punkte und die Uhr startet neu.';
 
   @override
   String get helpTimeRule3 =>
-      '• Jedes Symbol in der Suppe bringt Punkte: + − × ÷, Abrunden und Aufrunden bringen 10; Potenz (× ×), Wurzeln bringen 20; ! und Modulo bringen 30. Klammern bringen keine Punkte.';
+      '• Jedes Symbol in der Suppe bringt Punkte: + − × ÷ Abrunden und Aufrunden geben 10; Potenz (× ×) und Wurzeln geben 20; ! und Modulo geben 30. Klammern geben nichts.';
 
   @override
   String get helpUnderstood => 'Verstanden';
@@ -304,7 +330,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get errorEmptySide =>
-      'Beide Seiten von = müssen einen Ausdruck enthalten';
+      'Beide Seiten des =-Zeichens müssen etwas enthalten';
 
   @override
   String get errorMissingOperator => 'Zwischen zwei Zahlen fehlt ein Operator';
@@ -318,7 +344,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get errorNonIntegerDivision =>
-      'Divisionen ohne ganzzahliges Ergebnis sind auf dieser Stufe nicht erlaubt';
+      'Nicht-ganzzahlige Division ist auf dieser Stufe nicht erlaubt';
 
   @override
   String get errorNotInteger =>
@@ -326,7 +352,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get errorBadFactorial =>
-      'Fakultät ist nur für nicht-negative ganze Zahlen definiert';
+      'Fakultät gilt nur für nicht-negative ganze Zahlen';
 
   @override
   String get errorUndefined => 'Diese Rechnung hat kein gültiges Ergebnis';
@@ -357,7 +383,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get ok => 'OK';
 
   @override
-  String get wellDone => 'Gut gemacht!';
+  String get wellDone => 'Sehr gut!';
 
   @override
   String get correctEquality => 'Du hast eine richtige Gleichung gebildet.';
